@@ -1,0 +1,241 @@
+{
+  "fob_dead": {"t": "Démarrer avec une télécommande à plat", "v": "Sans risque, à faire maintenant. La télécommande contient une puce de secours qui fonctionne sans pile lorsqu'elle touche le bouton Start.",
+    "s": [
+      ["Appuyez fermement sur le frein", "Asseyez-vous au volant, toutes portes fermées, et maintenez la pédale de frein enfoncée à fond avec le pied droit."],
+      ["Posez la télécommande contre le bouton Start", "Plaquez le dos de la télécommande (le côté portant le logo Honda) contre le bouton START/STOP. Quand le bouton clignote ou émet un bip, appuyez dessus avec la télécommande dans les 10 secondes environ."],
+      ["Remplacez vite la pile de la télécommande", "La plupart des télécommandes Honda utilisent une pile bouton CR2032. En attendant, la clé métallique intégrée déverrouille toujours la porte conducteur."]
+    ]},
+  "key_not_recognised": {"t": "La clé ne tourne pas ou n'est pas reconnue", "v": "Sans risque, à faire maintenant. Une colonne de direction verrouillée ou une puce de clé non lue sont les causes habituelles.",
+    "s": [
+      ["Libérez l'antivol de direction", "Faites doucement bouger le volant de gauche à droite tout en tournant la clé. Ne forcez pas la clé."],
+      ["Vérifiez la position P et appuyez sur le frein", "La clé ne tourne sur START que si le sélecteur est bien en P (ou l'embrayage enfoncé sur une boîte manuelle)."],
+      ["Voyant de clé vert clignotant ? Essayez le double", "Un voyant de clé clignotant signifie que l'antidémarrage n'a pas lu la puce. Retirez les autres clés et télécommandes du trousseau et réessayez, ou utilisez le double. Si votre finition a un bouton START, posez plutôt la télécommande contre celui-ci."]
+    ]},
+  "fuel_cap": {"t": "Resserrer le bouchon de réservoir", "v": "Sans risque, à faire maintenant, tant que le voyant est fixe. Un voyant moteur clignotant est un autre problème, qui impose l'arrêt immédiat.", "si": "Le voyant moteur se met à clignoter, ou le moteur tremble ou perd de la puissance.",
+    "s": [
+      ["Garez-vous et coupez le moteur", "Arrêtez-vous sur un sol plat et sûr, passez en P et coupez le moteur."],
+      ["Ouvrez la trappe à carburant", "La trappe se trouve sur l'aile arrière. Ouvrez-la avec le levier au plancher côté conducteur ou, sur les voitures récentes, en appuyant sur le bord de la trappe."],
+      ["Serrez jusqu'à 3 clics", "Retirez le bouchon, vérifiez que le joint en caoutchouc est propre, remettez-le et tournez dans le sens des aiguilles d'une montre jusqu'à entendre trois clics. Les goulottes sans bouchon (beaucoup de Honda depuis 2016) n'ont pas de bouchon : vérifiez simplement que le clapet se ferme bien et que rien n'y est coincé."],
+      ["Roulez normalement", "Le voyant ou le message peut mettre plusieurs trajets, sur quelques jours, à s'éteindre. S'il est toujours allumé ensuite, faites lire le code."]
+    ]},
+  "hood_open": {"t": "Ouvrir le capot en sécurité", "v": "Sans risque, à faire maintenant. Deux déverrouillages : un à l'intérieur, un sous le bord du capot. Si vous voyez de la vapeur, attendez qu'elle cesse avant d'ouvrir.",
+    "s": [
+      ["Tirez le levier près du plancher", "Cherchez en bas du tableau de bord, du côté {driverSide}, près de la porte conducteur. Tirez vers vous le levier portant le symbole du capot jusqu'à ce que le capot se soulève légèrement."],
+      ["Faites glisser le loquet de sécurité avant", "Allez à l'avant de la voiture. Glissez les doigts sous le centre du bord du capot entrouvert, trouvez le petit levier et poussez-le sur le côté tout en soulevant."],
+      ["Levez et bloquez le capot", "Levez complètement le capot. S'il a une béquille, déclipsez-la et placez son extrémité dans le trou repéré. Gardez les mains loin des ventilateurs et des courroies, qui peuvent démarrer tout seuls."]
+    ]},
+  "shift_park": {"t": "Sortir de la position P", "v": "Sans risque, à faire maintenant. Le verrouillage du levier ne se libère que contact mis et frein fermement enfoncé.", "si": "Il refuse toujours de bouger. Ne forcez pas le levier ; le déverrouillage de secours est du ressort de l'assistance routière.",
+    "s": [
+      ["Mettez le contact", "Démarrez la voiture ou mettez le contact sur ON. Le sélecteur est verrouillé tant que la voiture est éteinte."],
+      ["Appuyez fermement sur le frein", "Enfoncez la pédale de frein à fond et maintenez-la. Un appui léger ne suffit souvent pas à libérer le verrou."],
+      ["Déplacez le sélecteur", "Frein maintenu, pressez le bouton de déverrouillage et sortez le sélecteur de P. En pente, le poids de la voiture peut le coincer : gardez le frein enfoncé et réessayez sans forcer."],
+      ["Vérifiez vos feux stop", "S'il reste bloqué, demandez à quelqu'un de vérifier que les feux stop s'allument. Pas de feux stop signifie que le signal du verrouillage manque : c'est un travail de garagiste."]
+    ]},
+  "washer_fill": {"t": "Faire l'appoint de lave-glace", "v": "Sans risque, à faire maintenant. Le réservoir de lave-glace est le seul remplissage sous le capot que vous devriez ouvrir au bord de la route.",
+    "s": [
+      ["Ouvrez le capot", "Tirez le levier près du plancher du côté {driverSide}, puis libérez le loquet de sécurité avant."],
+      ["Trouvez le bouchon bleu", "Cherchez un bouchon bleu portant un symbole de pare-brise avec jet, près d'un coin avant du compartiment. Ne le confondez pas avec le vase d'expansion du liquide de refroidissement."],
+      ["Versez le liquide lave-glace", "Ouvrez le bouchon et remplissez de liquide lave-glace jusqu'à voir le niveau dans le goulot. De l'eau claire dépanne brièvement par temps chaud. Refermez le bouchon d'un clic."]
+    ]},
+  "fuse_socket": {"t": "Contrôler le fusible de la prise 12 V", "v": "Prudence. Vous pouvez examiner ce fusible d'accessoire et le remplacer une seule fois par un fusible de rechange d'ampérage identique.", "dl": "Vous pouvez rouler. Ne rebranchez pas le même chargeur s'il a fait griller le fusible.", "si": "Le fusible neuf grille, ou vous sentez une odeur de plastique brûlé près de la prise.",
+    "s": [
+      ["Débranchez tout et coupez le contact", "Retirez le chargeur de la prise, coupez le contact et sortez la clé ou la télécommande."],
+      ["Ouvrez la boîte à fusibles de l'habitacle", "Agenouillez-vous devant la porte conducteur ouverte et regardez sous le tableau de bord du côté {driverSide}. Déclipsez le petit cache s'il y en a un."],
+      ["Trouvez le fusible de la prise accessoires", "Sur l'étiquette, trouvez le fusible portant le nom de la prise accessoires. Dans la disposition de ce guide, c'est {fuse}. En cas de différence, le schéma de votre couvercle fait foi."],
+      ["Retirez-le et examinez le fil", "Utilisez la pince en plastique. Regardez le fusible à la lumière : un fusible intact a un fil en U continu ; un fusible grillé présente une coupure ou une trace sombre."],
+      ["Remplacez une fois, même ampérage", "S'il est grillé, montez un fusible de rechange portant le MÊME chiffre sur le dessus ({fuseAmp}). Jamais un chiffre plus élevé. Enfoncez-le à fond et testez la prise."]
+    ]},
+  "fuse_wipers": {"t": "Contrôler le fusible des essuie-glaces", "v": "Prudence. Vous pouvez examiner le fusible des essuie-glaces et le remplacer une seule fois par un fusible de rechange d'ampérage identique.", "dl": "Ne roulez pas sous la pluie tant que les essuie-glaces ne fonctionnent pas.", "si": "Le fusible neuf grille, les essuie-glaces sont gelés sur la vitre, ou le moteur bourdonne sans bouger.",
+    "s": [
+      ["Dégagez les balais et coupez tout", "Assurez-vous que les balais ne sont pas gelés ni bloqués par de la neige ou des feuilles. Coupez la commande d'essuie-glaces et le contact."],
+      ["Ouvrez le capot", "Tirez le levier près du plancher du côté {driverSide}, puis libérez le loquet de sécurité avant."],
+      ["Ouvrez la boîte à fusibles sous le capot", "Trouvez le boîtier noir à côté de la batterie 12 V. Appuyez sur les languettes et retirez le couvercle ; le schéma est à l'intérieur."],
+      ["Trouvez et examinez le fusible des essuie-glaces", "Repérez le nom du circuit d'essuie-glaces sur le couvercle. Dans la disposition de ce guide, c'est {fuse}. Retirez-le avec la pince en plastique et vérifiez le fil en U."],
+      ["Remplacez une fois, même ampérage", "S'il est grillé, montez un fusible de rechange portant le MÊME chiffre ({fuseAmp}). Remettez le couvercle, puis testez les essuie-glaces sur un pare-brise mouillé."]
+    ]},
+  "fuse_headlights": {"t": "Contrôler le fusible des phares", "v": "Prudence. Un seul phare éteint, c'est généralement une ampoule à faire changer en atelier. Si les deux se sont éteints, vous pouvez examiner le fusible et le remplacer une seule fois par un fusible de rechange d'ampérage identique.", "dl": "Ne roulez pas de nuit tant que les deux phares ne fonctionnent pas.", "si": "Le fusible neuf grille, ou les feux clignotent avec une odeur de plastique chaud.",
+    "s": [
+      ["Voyez quels feux sont éteints", "Allumez les feux de croisement et allez à l'avant. Un seul côté éteint évoque une ampoule ou un bloc LED. Les deux éteints évoquent un fusible ou la commande."],
+      ["Coupez tout et ouvrez le capot", "Éteignez les feux et coupez le contact. Tirez le levier près du plancher du côté {driverSide}, puis libérez le loquet avant."],
+      ["Ouvrez la boîte à fusibles sous le capot", "Boîtier noir à côté de la batterie 12 V. Appuyez sur les languettes, retirez le couvercle et lisez le schéma à l'intérieur."],
+      ["Trouvez et examinez le fusible de phare", "Repérez le circuit de phare du côté éteint. Dans la disposition de ce guide, le premier est {fuse}. Retirez-le avec la pince en plastique et vérifiez le fil."],
+      ["Remplacez une fois, même ampérage", "S'il est grillé, montez un fusible de rechange portant le MÊME chiffre ({fuseAmp}). Ne touchez pas aux ampoules ni aux blocs LED eux-mêmes."]
+    ]},
+  "look_only_fuse": {"t": "Vitres ou serrures : regarder, ne pas remplacer", "v": "Garagiste uniquement. Ces circuits voisinent avec des systèmes de sécurité dans la boîte à fusibles de l'habitacle : on regarde et on signale, sans remplacer de fusible.", "si": "Une vitre est bloquée ouverte par mauvais temps : couvrez-la et appelez de l'aide plutôt que de retirer des fusibles.",
+    "s": [
+      ["Vérifiez le bouton de verrouillage", "Assurez-vous que le bouton de blocage des vitres sur la porte conducteur n'est pas enfoncé. Essayez chaque vitre depuis la commande principale du conducteur."],
+      ["Regardez la boîte à fusibles de l'habitacle", "Contact coupé, regardez sous le tableau de bord du côté {driverSide}. Notez tout fusible qui paraît sombre ou fondu, mais laissez tous les fusibles en place."],
+      ["Signalez ce que vous avez vu", "Dites au garagiste quelles vitres ou serrures sont en panne et si elles ont lâché en même temps. C'est l'indice le plus utile."]
+    ]},
+  "single_click": {"t": "Un seul clac, le moteur ne tourne pas", "v": "Prudence. Un seul clac avec des voyants bien lumineux évoque le démarreur ou une mauvaise connexion de batterie. Vous pouvez regarder, mais pas réparer.", "dl": "Si elle démarre, roulez directement jusqu'à un garage sans couper le moteur en route.", "si": "Vous sentez une odeur de brûlé, voyez de la fumée près de la batterie, ou le clac devient un grincement.",
+    "s": [
+      ["Vérifiez la position P et le frein", "Assurez-vous que le sélecteur est bien en P et appuyez fort sur le frein. Réessayez une fois. Puis essayez une fois en N."],
+      ["Ouvrez le capot", "Tirez le levier près du plancher du côté {driverSide}, puis libérez le loquet de sécurité avant."],
+      ["Regardez les cosses de batterie", "Sans toucher de métal, cherchez une cosse visiblement desserrée ou couverte d'un dépôt blanc-vert. N'utilisez aucun outil et ne reliez jamais les deux bornes."],
+      ["Appelez l'assistance routière", "Indiquez : un seul clac, voyants bien lumineux. Ils sauront qu'il faut un test du démarreur, pas seulement des câbles de démarrage."]
+    ]},
+  "weak_battery": {"t": "Cliquetis rapide : batterie 12 V faible", "v": "Prudence. Un cliquetis rapide signifie presque toujours que la batterie 12 V est trop faible. Vous pouvez contrôler les connexions à l'œil ; le démarrage assisté est du ressort de l'assistance routière.", "dl": "Après un démarrage assisté, roulez au moins 30 minutes sans couper le moteur, directement vers un test de batterie.", "si": "Le boîtier de batterie est gonflé, fissuré, fuit ou sent l'œuf pourri. Reculez et appelez de l'aide.",
+    "s": [
+      ["Éteignez tout", "Éteignez les phares, la ventilation et les sièges chauffants, et débranchez les chargeurs. Attendez deux minutes, puis réessayez une fois."],
+      ["Ouvrez le capot", "Tirez le levier près du plancher du côté {driverSide}, puis libérez le loquet de sécurité avant."],
+      ["Regardez la batterie 12 V", "Cherchez à l'œil des cosses desserrées, une forte corrosion ou un boîtier gonflé. Ne touchez pas les bornes et n'utilisez aucun outil."],
+      ["Restez à l'écart des câbles orange", "Sur cette Honda électrifiée, seule la petite batterie 12 V peut être assistée, et uniquement aux points indiqués dans le manuel du propriétaire. Ne branchez jamais rien sur les câbles orange ni sur la batterie de traction."],
+      ["Demandez un démarrage assisté", "Appelez l'assistance routière et dites : cliquetis rapide, batterie 12 V faible. Laissez-les brancher les câbles."]
+    ]},
+  "dead_dash": {"t": "Silence et tableau de bord éteint", "v": "Prudence. Un tableau de bord totalement éteint signifie que la batterie 12 V est à plat ou débranchée. Vous pouvez en chercher la cause ; le démarrage assisté est du ressort de l'assistance routière.", "dl": "Après un démarrage assisté, roulez directement vers un test de batterie sans couper le moteur en route.", "si": "Vous voyez du plastique fondu, une batterie gonflée ou sentez une odeur de brûlé.",
+    "s": [
+      ["Vérifiez l'évidence", "Des feux sont-ils restés allumés ? Le sélecteur est-il en P ? Le plafonnier s'allume-t-il un peu ? Une faible lueur signifie tout de même une batterie à plat."],
+      ["Ouvrez le capot", "Tirez le levier près du plancher du côté {driverSide}, puis libérez le loquet de sécurité avant. Le levier est mécanique et fonctionne sans courant."],
+      ["Regardez les cosses de batterie", "Une cosse détachée ou posée lâchement sur sa borne explique une voiture totalement morte. Regardez seulement ; ne la remettez pas à mains nues ni avec des outils."],
+      ["Restez à l'écart des câbles orange", "La batterie de traction ne peut pas être assistée et ses câbles orange ne doivent jamais être touchés. Seule la batterie 12 V est concernée ici."],
+      ["Appelez l'assistance routière", "Indiquez : aucun voyant au tableau de bord, aucun bruit. Mentionnez tout ce que vous avez vu à la batterie."]
+    ]},
+  "ev_no_ready": {"t": "Tableau de bord allumé, mais pas de READY", "v": "Garagiste uniquement. Si les gestes de base ci-dessous ne font pas apparaître READY, le système haute tension refuse de se connecter et doit être diagnostiqué par un technicien formé.", "si": "Une alerte mentionne la batterie, le système de propulsion ou un défaut électrique.",
+    "s": [
+      ["Débranchez le connecteur de recharge", "La voiture ne passe pas en READY tant qu'un connecteur de recharge est verrouillé. Déverrouillez la voiture, libérez et retirez le connecteur, puis fermez la trappe."],
+      ["Frein enfoncé, puis appuyez sur Start", "Maintenez fermement la pédale de frein, appuyez une fois sur le bouton de mise en marche et attendez cinq secondes le témoin READY."],
+      ["Arrêtez-vous là et appelez", "Pas de READY après deux essais : arrêtez. N'ouvrez pas le capot pour chercher. Demandez un remorquage sur plateau et citez tout message affiché à l'écran."]
+    ]},
+  "battery_look": {"t": "Regarder la batterie 12 V", "v": "Prudence. Contrôle visuel uniquement : aucun outil, ne touchez pas les bornes.", "dl": "Si les cosses paraissent desserrées ou encroûtées, ne roulez que jusqu'à un garage.", "si": "Le boîtier est gonflé, fissuré ou humide, ou vous sentez une odeur d'œuf pourri.",
+    "s": [
+      ["Moteur coupé, capot ouvert", "Coupez le moteur, tirez le levier près du plancher du côté {driverSide} et libérez le loquet de sécurité avant."],
+      ["Trouvez la batterie 12 V", "Un boîtier rectangulaire avec deux cosses de câble, généralement sur un côté du compartiment. Sur certaines hybrides, elle se trouve dans le coffre."],
+      ["Contrôlez les cosses et le boîtier", "Les cosses doivent être bien droites et serrées sur les bornes, sans dépôt blanc, bleu ou vert. Le boîtier doit avoir des flancs plats et être sec."]
+    ]},
+  "oil_look": {"t": "Contrôler le niveau d'huile moteur", "v": "Prudence. Simple contrôle de niveau, moteur refroidi. Si le voyant d'huile rouge s'est allumé, passez cette étape et appelez une dépanneuse.", "dl": "Niveau sous le repère bas : roulez doucement, uniquement jusqu'au garage ou au magasin de pièces le plus proche.", "si": "Le voyant rouge de pression d'huile est allumé, ou la jauge ressort sèche.",
+    "s": [
+      ["Garez à plat, moteur coupé, attendez", "Garez-vous sur un sol plat, coupez le moteur et attendez environ trois minutes que l'huile redescende. Certaines parties du moteur restent chaudes."],
+      ["Ouvrez le capot", "Tirez le levier près du plancher du côté {driverSide}, puis libérez le loquet de sécurité avant."],
+      ["Tirez, essuyez, replongez, lisez", "Tirez l'anneau jaune ou orange, essuyez la jauge, renfoncez-la à fond, puis ressortez-la. Le film d'huile doit se situer entre les deux repères."],
+      ["Remettez la jauge en place", "Enfoncez-la jusqu'au bout. Un niveau bas justifie un passage rapide au garage ; inutile d'ajouter la mauvaise huile au bord de la route."]
+    ]},
+  "fusebox_look": {"t": "Regarder dans la boîte à fusibles sous le capot", "v": "Prudence. Regarder ne pose pas de problème. Seuls les fusibles d'accessoires, d'essuie-glaces et de phares peuvent être remplacés, une seule fois, avec exactement le même ampérage.", "dl": "Aucune limite liée au simple examen. Remettez le couvercle jusqu'au clic avant de rouler.", "si": "Vous voyez du plastique fondu, des bornes brûlées ou de l'eau dans la boîte.",
+    "s": [
+      ["Contact coupé, capot ouvert", "Coupez le contact et retirez la clé ou la télécommande. Tirez le levier près du plancher du côté {driverSide} et libérez le loquet de sécurité avant."],
+      ["Soulevez le couvercle", "Trouvez le boîtier noir à côté de la batterie 12 V, pincez les languettes et retirez le couvercle. Le schéma des circuits est moulé ou imprimé à l'intérieur."],
+      ["Lisez, ne retirez rien", "Comparez le schéma avec la platine. Les gros fusibles carrés et les relais ne se manipulent jamais au bord de la route. Touchez un fusible dans la platine à droite pour voir à quoi ressemble un fusible grillé."]
+    ]},
+  "coolant_look": {"t": "Lire le niveau de liquide de refroidissement", "v": "Garagiste uniquement, contrôle visuel à froid. Vous pouvez lire le niveau à travers le plastique. N'ouvrez jamais le bouchon de radiateur ni le vase d'expansion moteur chaud.", "si": "Le moteur est chaud, le niveau est sous MIN, ou vous voyez du liquide de refroidissement au sol.",
+    "s": [
+      ["Attendez qu'il soit froid", "Laissez la voiture éteinte au moins 30 minutes. La durite supérieure et le capot doivent pouvoir être touchés sans gêne de l'extérieur."],
+      ["Ouvrez le capot", "Tirez le levier près du plancher du côté {driverSide}, puis libérez le loquet de sécurité avant."],
+      ["Lisez MIN et MAX", "Trouvez le réservoir translucide avec les repères MIN et MAX. Le liquide coloré doit se situer entre les deux. Laissez tous les bouchons fermés."],
+      ["N'ouvrez pas le bouchon de radiateur", "Le bouchon métallique du radiateur retient un liquide brûlant sous pression. L'ouvrir n'est jamais une opération à faire au bord de la route."]
+    ]},
+  "brake_fluid_look": {"t": "Lire le niveau de liquide de frein", "v": "Garagiste uniquement, contrôle visuel. Lisez le niveau à travers le réservoir ; ne l'ouvrez pas et ne faites pas l'appoint.", "si": "Le niveau est à MIN ou en dessous, ou la pédale est molle ou s'enfonce.",
+    "s": [
+      ["Ouvrez le capot", "Tirez le levier près du plancher du côté {driverSide}, puis libérez le loquet de sécurité avant."],
+      ["Trouvez le petit réservoir au fond", "Le réservoir de liquide de frein se trouve en hauteur à l'arrière du compartiment, du côté {driverSide}, devant le conducteur."],
+      ["Lisez le niveau à travers le plastique", "Le liquide doit être entre MIN et MAX. Un niveau bas signifie des plaquettes usées ou une fuite. Dans les deux cas, un garagiste doit voir la voiture avant un long trajet."]
+    ]},
+  "hv_identify": {"t": "Repérer les éléments haute tension", "v": "Garagiste uniquement. C'est une visite à distance, pour savoir ce qu'il ne faut jamais toucher.", "si": "Un câble orange est endommagé, écrasé ou dénudé. Éloignez-vous et appelez de l'aide.",
+    "s": [
+      ["Coupez tout et ouvrez le capot", "Éteignez complètement la voiture et gardez la télécommande à quelques mètres au moins. Tirez le levier près du plancher du côté {driverSide}, puis le loquet avant."],
+      ["Repérez les câbles orange", "Les gros câbles orange vif et le boîtier métallique à ailettes où ils se branchent (l'onduleur) portent plusieurs centaines de volts. Regardez seulement. Tenez mains, outils et câbles de démarrage à l'écart."],
+      ["Sachez où se trouve le pack", "La batterie de traction est scellée sous le plancher ou derrière la banquette arrière. Rien n'y est réparable hors d'un atelier formé."]
+    ]},
+  "overheat": {"t": "Surchauffe", "v": "Stop. Ne continuez pas à rouler avec une voiture qui surchauffe, et n'ouvrez jamais un bouchon de radiateur chaud.", "si": "Toujours. Continuer à rouler peut déformer le moteur en quelques minutes.",
+    "s": [
+      ["Garez-vous et coupez la climatisation", "Feux de détresse allumés. Éloignez-vous bien de la chaussée. Si vous voyez de la vapeur ou des projections, coupez le moteur immédiatement."],
+      ["Restez à distance et attendez", "N'ouvrez pas le capot tant que de la vapeur s'échappe. Attendez qu'elle cesse complètement, puis encore au moins 30 minutes."],
+      ["N'ouvrez jamais le bouchon de radiateur", "Le liquide chaud est sous pression et jaillira. Le bouchon reste fermé, même une fois la jauge redescendue."],
+      ["Contrôle visuel à froid uniquement", "Une fois le moteur froid, vous pouvez lire le niveau du vase d'expansion à travers le plastique et chercher des flaques dessous. Signalez ce que vous voyez."],
+      ["Appelez une dépanneuse", "Dites que la voiture a surchauffé. Ne redémarrez pas pour « voir si ça va »."]
+    ]},
+  "oil_pressure": {"t": "Voyant rouge de pression d'huile", "v": "Stop. Un voyant d'huile rouge signifie que le moteur tourne sans lubrification. Ne le redémarrez pas.", "si": "Toujours. Redémarrer pour avancer de quelques mètres peut achever le moteur.",
+    "s": [
+      ["Coupez le moteur tout de suite", "Feux de détresse allumés, laissez-vous rouler jusqu'à un endroit sûr et coupez immédiatement."],
+      ["Ne redémarrez pas", "Même si le voyant s'éteint, laissez le moteur coupé. Ajouter de l'huile ne rend pas la conduite sûre."],
+      ["Contrôle visuel à froid, facultatif", "Après plusieurs minutes, vous pouvez lire la jauge et regarder sous la voiture s'il y a de l'huile fraîche. Notez ce que vous trouvez."],
+      ["Appelez une dépanneuse", "Dites : voyant rouge de pression d'huile, moteur coupé. Demandez un plateau ou un remorquage par levage des roues."]
+    ]},
+  "brake_warning": {"t": "Voyant de frein rouge", "v": "Stop. Si le voyant ne s'éteint pas une fois le frein de stationnement complètement desserré, la voiture n'est pas sûre à conduire.", "si": "Le voyant reste allumé, la pédale est molle, ou les distances d'arrêt paraissent plus longues.",
+    "s": [
+      ["Desserrez complètement le frein de stationnement", "Abaissez le levier ou relâchez la pédale à fond, ou actionnez la commande du frein de stationnement électrique, pied sur le frein. Voyant éteint ? C'est terminé."],
+      ["Arrêtez-vous en lieu sûr", "Si le voyant reste allumé, ralentissez tôt en appuyant doucement sur la pédale et garez-vous bien à l'écart de la chaussée."],
+      ["Lisez le niveau de liquide de frein", "Capot ouvert, lisez le petit réservoir du côté {driverSide} à travers le plastique. Ne l'ouvrez pas et ne faites pas l'appoint."],
+      ["Appelez une dépanneuse", "Ne roulez pas avec un voyant de frein rouge. Indiquez le niveau de liquide et la sensation à la pédale."]
+    ]},
+  "cel_blinking": {"t": "Voyant moteur clignotant", "v": "Stop. Un voyant moteur clignotant signale des ratés d'allumage en cours, qui surchauffent le catalyseur et peuvent déclencher un incendie.", "si": "Toujours. Ne roulez pas en charge jusqu'à la prochaine sortie.",
+    "s": [
+      ["Levez le pied immédiatement", "Relâchez l'accélérateur, allumez les feux de détresse et rejoignez un endroit sûr sans solliciter le moteur."],
+      ["Coupez le moteur", "Garez-vous, coupez le moteur et laissez-le reposer. Ne vous garez pas sur de l'herbe sèche : l'échappement peut être extrêmement chaud."],
+      ["Appelez une dépanneuse", "Dites : voyant moteur clignotant, ratés d'allumage. Resserrer le bouchon de réservoir ne règle pas un voyant qui clignote."]
+    ]},
+  "charging": {"t": "Alerte du circuit de charge", "v": "Stop. La voiture fonctionne sur une batterie 12 V qui se vide et s'arrêtera sans prévenir, en coupant la direction assistée et l'éclairage.", "si": "Arrêtez-vous toujours immédiatement si les feux faiblissent ou si des instruments s'éteignent.",
+    "s": [
+      ["Réduisez la consommation électrique", "Coupez la climatisation, les sièges chauffants, le dégivrage arrière et l'audio. Ne gardez les phares que s'il fait nuit."],
+      ["Quittez la route", "Visez le premier endroit sûr où vous arrêter, pas votre destination. Ne coupez pas le moteur avant d'être garé : il pourrait ne pas redémarrer."],
+      ["Regardez, ne touchez pas", "Moteur coupé, vous pouvez chercher une cosse de batterie desserrée ou une courroie cassée à l'avant du moteur. N'y mettez pas les mains."],
+      ["Appelez de l'aide", "Dites : voyant de batterie rouge, l'électricité faiblit. Un démarrage assisté seul ne règle pas un défaut de charge."]
+    ]},
+  "knocking": {"t": "Cognements forts ou détonation", "v": "Stop. De gros cognements mécaniques signifient que des pièces cèdent. Chaque seconde de fonctionnement aggrave les dégâts.", "si": "Toujours.",
+    "s": [
+      ["Coupez tout de suite", "Feux de détresse allumés, laissez-vous rouler jusqu'à un endroit sûr et coupez. Ne donnez pas de coups d'accélérateur pour réentendre le bruit."],
+      ["Regardez dessous, à distance", "Vérifiez si un liquide s'écoule ou si des pièces pendent. Ne vous glissez pas sous la voiture au bord de la route."],
+      ["Appelez une dépanneuse", "Décrivez le bruit (cognement, grincement, détonation) et le moment où il est survenu. Ne redémarrez pas."],
+      ["Demandez un remorquage sur plateau", "Décrivez le bruit et le moment où il est survenu. Ne remettez pas la voiture sous tension. Un groupe motopropulseur électrique doit être remorqué avec toutes les roues décollées du sol."]
+    ]},
+  "smoke": {"t": "Fumée ou odeur de brûlé", "v": "Arrêtez-vous et sortez. Traitez toute fumée ou odeur de brûlé comme un possible incendie.", "si": "Toujours. Appelez les secours si vous voyez des flammes ou une fumée épaisse.",
+    "s": [
+      ["Arrêtez-vous et coupez le contact", "Feux de détresse allumés, garez-vous bien à l'écart de la chaussée, passez en P et coupez le contact."],
+      ["Tout le monde dehors et à distance", "Faites sortir tous les passagers du côté opposé à la circulation et éloignez-vous d'au moins 30 mètres, face au vent."],
+      ["N'ouvrez pas le capot", "L'ouvrir alimente le feu en air. Si vous voyez des flammes, appelez les secours. Ne retournez pas chercher vos affaires."],
+      ["Dites aux secours que le véhicule est électrifié", "Dites clairement qu'il s'agit d'une Honda hybride ou électrique avec une batterie haute tension. Les feux de batterie peuvent reprendre."],
+      ["Organisez un remorquage", "Même si l'odeur s'estompe, ne roulez pas. Indiquez d'où venait la fumée : capot, tableau de bord ou une roue."]
+    ]},
+  "hv_warning": {"t": "Alerte du système de propulsion hybride / électrique", "v": "Stop. Un défaut haute tension ne se répare jamais au bord de la route. N'ouvrez aucun cache et ne touchez pas les câbles orange.", "si": "Toujours.",
+    "s": [
+      ["Arrêtez-vous et coupez le contact", "Feux de détresse allumés, garez-vous en sécurité, passez en P et éteignez complètement la voiture."],
+      ["Ne touchez à rien d'orange", "N'ouvrez pas le capot pour chercher. Les câbles orange, l'onduleur et le boîtier de batterie restent intouchés."],
+      ["Demandez un remorquage sur plateau", "Citez le message exact du tableau de bord. Demandez un plateau et précisez à l'opérateur que la voiture est hybride ou électrique."]
+    ]},
+  "ev_depleted": {"t": "Batterie de traction déchargée", "v": "Stop. Une batterie de traction à plat ne se dépanne pas comme une batterie 12 V. La voiture doit être transportée sur plateau jusqu'à une borne.", "si": "Toujours. Ne laissez personne la remorquer avec les roues motrices au sol.",
+    "s": [
+      ["Sécurisez la voiture", "Feux de détresse allumés. Passez en P et serrez le frein de stationnement tant qu'il reste du 12 V."],
+      ["Demandez un plateau", "Demandez à être conduit à la borne rapide en service la plus proche. Précisez qu'il s'agit d'un véhicule électrique à batterie."],
+      ["Repérez la prise de recharge", "En attendant, notez où se trouve la prise de recharge pour que la charge commence dès votre arrivée."]
+    ]},
+  "fuel_empty": {"t": "Panne de carburant", "v": "Prudence. Ajouter le bon carburant est sans risque. Si elle ne démarre toujours pas ensuite, cessez d'actionner le démarreur et appelez de l'aide.", "dl": "Roulez directement jusqu'à une station-service et faites le plein.", "si": "Elle a calé avec des voyants allumés, ou vous sentez une odeur de carburant autour de la voiture.",
+    "s": [
+      ["Confirmez que c'est le carburant", "Jauge sur E, voyant de réserve allumé et aucun voyant rouge avant le calage. Sinon, revenez en arrière et choisissez le symptôme correspondant."],
+      ["Ajoutez du carburant", "Ajoutez au moins 5 litres (1,5 gallon) du carburant indiqué à l'intérieur de la trappe. Les goulottes sans bouchon nécessitent l'entonnoir rangé avec la trousse à outils."],
+      ["Amorcez, puis démarrez", "Mettez le contact sur ON cinq secondes, coupez, puis remettez-le avant d'actionner le démarreur. Pas plus de dix secondes de démarreur à la fois."]
+    ]},
+  "flat_tire": {"t": "Pneu à plat ou endommagé", "v": "Prudence. Ne roulez pas sur un pneu à plat. Une roue de secours galette ou un kit anticrevaison est une solution courte, lente et provisoire.", "dl": "Avec une roue galette ou du produit anticrevaison : moins de 80 km/h (50 mph), directement chez un spécialiste du pneu. Ne changez pas une roue de nuit sur un accotement non éclairé ; appelez plutôt de l'aide.", "si": "Le flanc est déchiré, la jante est voilée, ou vous êtes sur un accotement étroit près d'une circulation rapide.",
+    "s": [
+      ["Arrêtez-vous sur un sol ferme et plat", "Feux de détresse allumés. Éloignez-vous le plus possible de la circulation, quitte à rouler lentement sur le pneu à plat sur une courte distance."],
+      ["Regardez les dégâts", "Un clou dans la bande de roulement se colmate souvent. Une coupure ou une hernie sur le flanc, non : ce pneu est fichu."],
+      ["Décidez : roue de secours, kit ou dépanneuse", "Si vous n'êtes pas totalement sûr de savoir utiliser le cric, ou si la circulation est proche, appelez l'assistance routière. C'est le choix sûr, pas le choix paresseux."]
+    ]},
+  "tpms": {"t": "Voyant de pression des pneus", "v": "Prudence. Si aucun pneu n'est visiblement à plat, vous pouvez rouler lentement jusqu'à une station de gonflage.", "dl": "Restez sous 80 km/h (50 mph) et évitez l'autoroute tant que les pressions ne sont pas réglées.", "si": "Un pneu paraît à plat, la direction tire, ou vous entendez des bruits sourds.",
+    "s": [
+      ["Faites le tour de la voiture", "Comparez les quatre pneus. Celui qui s'écrase nettement plus que les autres en bas est le pneu dégonflé."],
+      ["Trouvez l'étiquette de pression", "Les bonnes pressions figurent sur l'autocollant du montant de la porte conducteur, pas sur le flanc du pneu."],
+      ["Gonflez, puis recalibrez", "Réglez les quatre à la station la plus proche. Sur beaucoup de Honda, il faut ensuite lancer le calibrage TPMS dans le menu des réglages ; le voyant s'éteint après un peu de route."]
+    ]},
+  "drive_gently": {"t": "Rouler doucement jusqu'à un garage", "v": "Prudence. La voiture freine et tourne toujours, mais une aide à la sécurité est hors service. Conduisez comme si la route était verglacée.", "dl": "Ne roulez pas sous la pluie ni dans un trafic dense. Doublez la distance habituelle et prenez les virages lentement.", "si": "Le voyant rouge BRAKE s'y ajoute, ou la pédale se comporte différemment.",
+    "s": [
+      ["Redémarrez une fois", "Garez-vous en sécurité, coupez, attendez 30 secondes et redémarrez. Si le voyant reste éteint, c'était sans doute un défaut passager de capteur ; signalez-le quand même au prochain entretien."],
+      ["Regardez les pneus", "Un pneu très sous-gonflé ou dépareillé peut déclencher les alertes ABS et de stabilité."],
+      ["Allez directement dans un garage", "Freinez tôt et en douceur. Sans le système, les roues peuvent se bloquer ou glisser lors d'un freinage d'urgence."]
+    ]},
+  "stop_and_call": {"t": "S'arrêter et appeler de l'aide", "v": "Stop. Ce défaut peut rendre la voiture difficile à contrôler ou causer des dégâts coûteux. Il n'existe aucune réparation au bord de la route.", "si": "Toujours.",
+    "s": [
+      ["Arrêtez-vous en lieu sûr", "Feux de détresse allumés. Ralentissez progressivement et garez-vous bien à l'écart de la chaussée."],
+      ["Redémarrez une fois", "Coupez, attendez 30 secondes, redémarrez. Si l'alerte revient, laissez la voiture éteinte."],
+      ["Appelez une dépanneuse", "Citez le voyant ou le message exact et ce que faisait la voiture quand il est apparu."]
+    ]},
+  "book_mechanic": {"t": "Prendre rendez-vous chez un garagiste", "v": "Garagiste uniquement. Les circuits d'airbag peuvent se déclencher si on les perturbe : on ne touche ni fusibles, ni connecteurs, ni sièges au bord de la route.", "si": "Vous êtes tenté de retirer le fusible SRS pour éteindre le voyant. Ne le faites pas.",
+    "s": [
+      ["Ne touchez pas au fusible SRS", "Ne retirez et ne remplacez aucun fusible lié aux airbags, et ne débranchez pas les connecteurs jaunes sous les sièges."],
+      ["Regardez sous les sièges avant", "Cherchez, sans toucher, une bouteille ou un sac coincé contre le câblage sous le siège. Signalez-le au garagiste."],
+      ["Réservez un diagnostic", "Tout le monde doit porter sa ceinture. Prenez le premier rendez-vous possible ; les airbags risquent de ne pas se déclencher tant que ce n'est pas réparé."]
+    ]},
+  "service_visit": {"t": "Entretien programmé à faire", "v": "Prudence. C'est un rappel d'entretien, pas une panne. Vous pouvez rouler, mais prenez rendez-vous rapidement.", "dl": "Vous pouvez rouler normalement. Prenez rendez-vous avant que la durée de vie de l'huile n'atteigne 0 %.", "si": "Un voyant rouge apparaît en même temps que la clé plate.",
+    "s": [
+      ["Notez le code complet", "Écrivez la lettre et tous les chiffres affichés à côté de la clé plate, ainsi que le pourcentage de durée de vie de l'huile."],
+      ["Voyez où se fait l'intervention", "La zone mise en évidence sur la voiture est ce que l'atelier entretiendra pour ce code. Rien de tout cela n'est à faire au bord de la route."],
+      ["Prenez rendez-vous", "Donnez le code exact à l'atelier. Il réinitialise le Maintenance Minder une fois le travail effectué."]
+    ]}
+}

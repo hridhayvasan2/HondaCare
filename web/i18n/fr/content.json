@@ -1,0 +1,117 @@
+{
+  "fuseSwapWarning": "Remplacez UNE SEULE fois, UNIQUEMENT avec le même ampérage. S'il grille à nouveau, arrêtez et consultez un garagiste.",
+  "hvGuard": {
+    "badge": "PROTECTION HAUTE TENSION",
+    "text": "Cette Honda embarque une batterie haute tension. Ne touchez jamais les câbles ORANGE, l'onduleur ou le boîtier de batterie, ne les débranchez pas et n'y appuyez aucun outil. Sur cette voiture, les contrôles au bord de la route se limitent au 12 V et à l'examen visuel."
+  },
+  "parts": {
+    "hood_latch": ["Levier d'ouverture du capot", "En bas du tableau de bord côté conducteur, près de la porte. Tirez-le vers vous jusqu'à ce que le capot se soulève."],
+    "hood_catch": ["Loquet de sécurité avant", "Sous le bord avant du capot entrouvert, près du centre. Poussez-le sur le côté et soulevez."],
+    "start_button": ["Bouton de démarrage / contact", "Sur le tableau de bord, à côté du volant. Une télécommande à pile vide fonctionne encore si vous la posez contre le bouton."],
+    "brake_pedal": ["Pédale de frein", "Appuyez fermement avant de démarrer ou de quitter la position P. Le verrouillage du levier l'exige."],
+    "shifter": ["Sélecteur de vitesses", "Levier ou boutons sur la console centrale. Il ne quitte pas P tant que le frein n'est pas enfoncé."],
+    "socket_12v": ["Prise accessoires 12 V", "À l'avant de la console centrale. Un chargeur bon marché est la cause habituelle d'un fusible grillé."],
+    "cabin_fuse": ["Boîte à fusibles habitacle (MICU)", "Sous le tableau de bord côté conducteur. Les fusibles des accessoires se trouvent ici."],
+    "engine_fuse": ["Boîte à fusibles sous le capot", "Boîtier noir à couvercle, à côté de la batterie 12 V. Les fusibles d'essuie-glaces et de phares sont généralement ici."],
+    "battery_12v": ["Batterie 12 V", "Cherchez des cosses desserrées ou un dépôt blanc-vert. Regardez seulement : aucun outil, et ne reliez jamais les deux bornes."],
+    "washer_fluid": ["Remplissage du lave-glace", "Bouchon bleu avec un symbole de pare-brise. Le seul liquide sous le capot que vous pouvez compléter sans risque au bord de la route."],
+    "coolant_reservoir": ["Vase d'expansion du liquide de refroidissement", "Réservoir translucide avec repères MIN et MAX. Lisez le niveau à travers le plastique, moteur froid. Ne l'ouvrez jamais à chaud."],
+    "radiator_cap": ["Bouchon de radiateur", "Ne l'ouvrez jamais moteur chaud. Le liquide sous pression provoque de graves brûlures."],
+    "oil_dipstick": ["Jauge d'huile", "Anneau jaune ou orange sur le moteur. À contrôler uniquement moteur arrêté et refroidi quelques minutes."],
+    "engine": ["Moteur", "Cognements, fumée ou voyant d'huile rouge : coupez le moteur et ne le redémarrez pas."],
+    "brake_fluid": ["Réservoir de liquide de frein", "Petit réservoir au fond du compartiment, côté conducteur. Lisez le niveau à travers le plastique. Ne l'ouvrez pas."],
+    "hv_cables": ["Câbles HT orange / onduleur", "Tout ce qui est orange est sous haute tension. Ne jamais toucher, débrancher ni y poser d'outil."],
+    "hv_battery": ["Batterie haute tension", "Pack scellé sous le plancher ou derrière la banquette arrière. Aucune intervention possible hors d'un atelier formé."],
+    "charge_port": ["Prise de recharge", "Sur l'aile avant de la plupart des Honda rechargeables. La voiture ne passe pas en READY tant qu'un connecteur est verrouillé dedans."],
+    "gas_cap": ["Bouchon / trappe à carburant", "Aile arrière. Un bouchon mal serré est la cause la plus fréquente d'un voyant moteur allumé en continu."],
+    "headlights": ["Phares", "Un seul côté éteint, c'est généralement une ampoule. Les deux feux de croisement éteints évoquent un fusible."],
+    "wipers": ["Essuie-glaces", "S'ils s'arrêtent net, le fusible du moteur est le seul contrôle au bord de la route qui vaille la peine."],
+    "tires": ["Pneus", "Avant de rouler avec une alerte de pression, cherchez un pneu visiblement à plat ou déformé."]
+  },
+  "situations": {
+    "stopped": ["Voiture arrêtée sur la route", "Elle a calé, perdu de la puissance ou vous avez dû vous ranger. Commencez ici si vous êtes bloqué en ce moment.", "Que s'est-il passé juste avant l'arrêt ?"],
+    "no_start": ["La voiture ne démarre pas", "Vous appuyez sur Start ou tournez la clé et elle ne démarre pas.", "Qu'entendez-vous ou que voyez-vous quand vous essayez de démarrer ?"],
+    "stopped_working": ["Quelque chose ne fonctionne plus", "Prise de charge, essuie-glaces, phares, levier de vitesses ou capot ne répondent plus.", "Qu'est-ce qui ne fonctionne plus ?"],
+    "warning_light": ["Un voyant s'est allumé", "Un symbole ou un message est apparu au tableau de bord et vous voulez savoir si vous pouvez rouler.", "Quel voyant ou message est affiché ?"],
+    "under_hood": ["Contrôles visuels sous le capot", "Ouvrez le capot en sécurité et regardez les liquides, la batterie et les fusibles sans toucher à rien de risqué.", "Que voulez-vous regarder ?"]
+  },
+  "stopCauses": {
+    "smoke": ["Fumée, flammes ou odeur de brûlé", "Toute fumée venant du capot, du tableau de bord ou des roues, ou une forte odeur électrique ou de brûlé."],
+    "overheat": ["Surchauffe : jauge sur H ou vapeur", "Voyant thermomètre rouge, jauge bloquée au maximum ou vapeur à l'avant."],
+    "oil_stop": ["Voyant d'huile rouge, puis calage", "Le voyant rouge en forme de burette s'est allumé, peut-être avec des cliquetis ou un claquement."],
+    "knocking": ["Cognements forts ou détonation", "Gros cognement métallique, grincement ou une seule forte détonation avant la perte de puissance."],
+    "charging_stop": ["Voyant batterie allumé, puis l'électricité a faibli", "Symbole de batterie rouge, feux et instruments qui faiblissent, puis le moteur s'est coupé."],
+    "hv_stop": ["Alerte système hybride / électrique, puissance coupée", "Une alerte du système de propulsion est apparue et la voiture a ralenti ou a refusé de passer en READY."],
+    "ev_depleted": ["Batterie de traction à plat", "L'autonomie affichait zéro, la puissance a été réduite, puis la voiture s'est immobilisée."],
+    "fuel_empty": ["Panne de carburant", "Jauge à zéro, à-coups, puis calage en douceur sans voyant préalable."],
+    "flat_tire": ["Pneu à plat ou endommagé", "Bruits sourds, voiture qui tire d'un côté ou pneu visiblement à plat."]
+  },
+  "overrides": {
+    "stopCauses.knocking.EV": "Grincement, claquement ou détonation venant du groupe motopropulseur électrique avant la perte de puissance.",
+    "startMatcher.single_click.EV": "Un clac de relais, le tableau de bord s'allume, mais READY n'apparaît jamais.",
+    "startMatcher.rapid_click.EV": "Les relais cliquètent et les écrans clignotent ou redémarrent quand vous appuyez sur le bouton.",
+    "startMatcher.fob.NO_PUSH": "Démarrage à clé : la clé ne tourne pas, ou un voyant de clé vert clignote et le moteur se coupe."
+  },
+  "startMatcher": {
+    "intro": "Essayez de démarrer une fois, écoutez, puis choisissez ce qui s'en rapproche le plus. La bande montre le rythme à repérer.",
+    "single_click": ["Un seul clac", "Un clac franc sous le capot, puis plus rien. Les voyants du tableau de bord restent bien lumineux."],
+    "rapid_click": ["Cliquetis rapide", "Tic-tic-tic rapide comme une mitraillette tant que vous maintenez Start. Les voyants faiblissent ou clignotent."],
+    "silent": ["Silence / tableau de bord éteint", "Aucun bruit. Le tableau de bord et le plafonnier sont éteints ou très faibles."],
+    "fob": ["Télécommande non détectée", "Le tableau de bord est allumé mais affiche un symbole de clé ou « Télécommande non détectée »."]
+  },
+  "stoppedWorking": {
+    "socket": ["Prise 12 V / chargeur de téléphone hors service", "Rien de ce qui est branché sur la prise accessoires n'est alimenté."],
+    "wipers": ["Essuie-glaces arrêtés", "Les essuie-glaces avant ne bougent à aucune vitesse.", "Ne roulez pas sous la pluie tant que les essuie-glaces ne fonctionnent pas."],
+    "headlights": ["Phares éteints", "Les deux feux de croisement sont éteints, ou un côté ne s'allume plus.", "Ne roulez pas de nuit tant que les deux phares ne fonctionnent pas."],
+    "park": ["Bloqué en position P", "Le sélecteur ne veut pas quitter P."],
+    "hood": ["Impossible d'ouvrir le capot", "Vous avez tiré le levier mais le capot ne se soulève que d'un doigt."],
+    "fob_weak": ["Boutons de la télécommande hors service", "Les boutons de verrouillage et déverrouillage ne font rien ; la voiture ne détecte peut-être pas la télécommande."],
+    "windows": ["Vitres ou serrures électriques hors service", "Une ou toutes les vitres ou serrures ne répondent plus."]
+  },
+  "warningLights": {
+    "cel_blink": ["Voyant moteur : CLIGNOTANT", "Orange, clignotant", "Ratés d'allumage en cours. Le carburant imbrûlé endommage le catalyseur en ce moment même.", "Levez le pied, garez-vous en sécurité et coupez le moteur. Ne continuez pas à rouler."],
+    "cel_steady": ["Voyant moteur : fixe", "Orange, fixe", "Le calculateur moteur a enregistré un défaut. Un bouchon de réservoir mal serré est la cause bénigne la plus courante.", "Resserrez le bouchon de réservoir, roulez normalement et faites lire le code dans les jours qui viennent."],
+    "oil_pressure": ["Voyant de pression d'huile", "Rouge", "Le moteur a perdu sa pression d'huile. Quelques secondes de fonctionnement peuvent le détruire.", "Coupez immédiatement le moteur en lieu sûr. Ne le redémarrez pas."],
+    "coolant_temp": ["Surchauffe du liquide de refroidissement", "Rouge, ou jauge sur H", "Le moteur ou le système de propulsion surchauffe.", "Garez-vous et laissez refroidir. N'ouvrez jamais un bouchon de radiateur chaud."],
+    "brake": ["Voyant de frein", "Rouge", "Frein de stationnement serré, niveau de liquide de frein bas ou défaut du système de freinage.", "Desserrez complètement le frein de stationnement. Si le voyant reste allumé, arrêtez-vous et ne roulez pas."],
+    "charging": ["Voyant du circuit de charge", "Rouge", "La batterie 12 V n'est plus rechargée. La voiture ne fonctionne que sur l'énergie stockée.", "Éteignez tous les accessoires et arrêtez-vous en lieu sûr avant qu'elle ne s'arrête dans la circulation."],
+    "eps": ["Direction assistée (EPS)", "Orange", "L'assistance électrique de direction est en défaut. La direction peut soudain devenir très dure.", "Arrêtez-vous en sécurité. Redémarrez une fois ; si le voyant revient, ne roulez pas."],
+    "srs": ["Airbag / SRS", "Rouge ou orange", "Les airbags ou les prétensionneurs de ceinture risquent de ne pas se déclencher en cas d'accident.", "La voiture roule normalement, mais rien ne se répare ici au bord de la route. Prenez rendez-vous chez un garagiste sans attendre."],
+    "trans": ["D clignotant / transmission", "D vert clignotant, ou orange", "La transmission a détecté un défaut et peut patiner ou rester sur un seul rapport.", "Évitez les fortes accélérations et arrêtez-vous en sécurité. Ne poursuivez pas un long trajet."],
+    "hv_system": ["Système de propulsion hybride / électrique", "Rouge ou orange", "Un défaut de la batterie haute tension, de l'onduleur ou des moteurs.", "Arrêtez-vous en sécurité, coupez le contact, éloignez-vous de la voiture et appelez de l'aide."],
+    "abs": ["Antiblocage des roues (ABS)", "Orange", "Les freins normaux fonctionnent, mais les roues peuvent se bloquer en cas de freinage brusque.", "Roulez doucement en gardant de grandes distances, directement jusqu'à un garage.", "Ne roulez pas sous la pluie, la neige ou dans un trafic dense. Doublez la distance habituelle."],
+    "vsa": ["Contrôle de stabilité (VSA)", "Orange", "Le contrôle de stabilité et l'antipatinage sont désactivés ou en défaut.", "Vérifiez que vous n'avez pas appuyé sur VSA OFF. S'il reste allumé, roulez doucement jusqu'à un garage.", "Ne roulez pas sous la pluie ni sur sol meuble. Prenez les virages lentement."],
+    "tpms": ["Pression des pneus basse", "Orange", "Au moins un pneu est nettement en dessous de la pression recommandée.", "Regardez les quatre pneus. Si aucun n'est à plat, roulez lentement jusqu'à la station de gonflage la plus proche.", "Restez sous 80 km/h (50 mph) et évitez l'autoroute tant que les pressions ne sont pas réglées."],
+    "fuel_cap": ["Message « Serrer le bouchon de réservoir »", "Message orange", "Le circuit de carburant n'est pas étanche, généralement après un plein.", "Serrez le bouchon jusqu'à entendre trois clics. Le message disparaît après un peu de route."],
+    "fob_low": ["Télécommande sans clé non détectée", "Message orange", "La pile de la télécommande est faible ou la télécommande est hors de portée.", "Posez la télécommande contre le bouton Start, pied sur le frein."],
+    "washer": ["Niveau de lave-glace bas", "Orange", "Le réservoir de lave-glace est presque vide.", "Faites l'appoint de liquide lave-glace par le bouchon bleu."],
+    "minder": ["Clé plate Maintenance Minder", "Clé plate orange + code", "Un entretien programmé est dû. Le code affiché à côté (par exemple B12) indique lequel.", "Décodez-le dans l'onglet Maintenance Minder et prenez rendez-vous pour l'entretien.", "Vous pouvez rouler normalement. Prenez rendez-vous avant que la durée de vie de l'huile n'atteigne 0 %."]
+  },
+  "underHoodChecks": {
+    "open_hood": ["Ouvrir le capot", "D'abord le levier près du plancher, puis le loquet de sécurité sous le bord avant."],
+    "washer": ["Liquide lave-glace", "Bouchon bleu. Le seul liquide que vous pouvez compléter vous-même au bord de la route."],
+    "battery": ["Bornes de la batterie 12 V", "Cherchez des cosses desserrées et de la corrosion. Avec les yeux seulement, sans outil."],
+    "oil": ["Niveau d'huile moteur", "Contrôle à la jauge, moteur arrêté et refroidi quelques minutes."],
+    "fuses": ["Boîte à fusibles sous le capot", "Trouvez la boîte, lisez le schéma du couvercle, examinez un fusible sans le remplacer."],
+    "coolant": ["Niveau de liquide de refroidissement", "Lisez le vase d'expansion à travers le plastique. Moteur froid uniquement ; les bouchons restent fermés."],
+    "brake_fluid": ["Niveau de liquide de frein", "Lisez le niveau à travers le réservoir. Un niveau bas signifie une fuite ou des plaquettes usées."],
+    "hv_orange": ["Repérer les câbles HT orange", "Apprenez où se trouvent les éléments haute tension pour ne jamais les toucher."]
+  },
+  "maintenanceMinder": {
+    "intro": "Saisissez le code affiché à côté de la clé plate, par exemple B12 ou A137. Une lettre, puis d'éventuels sous-codes.",
+    "evNote": "Les véhicules 100 % électriques n'ont ni huile moteur ni bougies. Les opérations d'huile (A, vidange du B) et le sous-code 4 ne s'appliquent pas, et le Prologue suit son propre plan d'entretien indiqué dans le manuel du propriétaire.",
+    "main": {
+      "A": ["Remplacer l'huile moteur", "Vidange d'huile uniquement."],
+      "B": ["Remplacer l'huile moteur et le filtre, contrôler les freins", "Huile et filtre, contrôle des freins avant et arrière, réglage du frein de stationnement, plus vérification de la direction, de la suspension, des durites, des niveaux et de l'échappement.", "Contrôler les freins et le châssis"]
+    },
+    "sub": {
+      "1": ["Permuter les pneus", "Permuter les pneus et régler les pressions."],
+      "2": ["Remplacer le filtre à air et le filtre d'habitacle, contrôler la courroie d'accessoires", "Filtre à air moteur, filtre à poussière et pollen, contrôle de la courroie d'accessoires.", "Remplacer le filtre à poussière et pollen de l'habitacle"],
+      "3": ["Remplacer le liquide de transmission", "Liquide de transmission, et liquide de boîte de transfert le cas échéant."],
+      "4": ["Remplacer les bougies, contrôler le jeu aux soupapes", "Bougies, jeu aux soupapes, ainsi que courroie de distribution et pompe à eau sur les moteurs à courroie."],
+      "5": ["Remplacer le liquide de refroidissement moteur", "Vidanger et remplir le circuit de refroidissement."],
+      "6": ["Remplacer l'huile du différentiel arrière", "Modèles à transmission intégrale uniquement."],
+      "7": ["Remplacer le liquide de frein", "Purger et remplacer le liquide de frein."]
+    }
+  }
+}

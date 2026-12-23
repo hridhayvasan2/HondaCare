@@ -1,0 +1,117 @@
+{
+  "fuseSwapWarning": "Nur EINMAL und nur mit gleicher Ampere-Zahl ersetzen. Brennt sie erneut durch: aufhören und in die Werkstatt.",
+  "hvGuard": {
+    "badge": "HOCHVOLT-SCHUTZ",
+    "text": "Dieser Honda hat eine Hochvoltbatterie. ORANGEFARBENE Kabel, den Inverter und das Batteriegehäuse niemals berühren, abziehen oder Werkzeug daran anlehnen. Kontrollen am Straßenrand sind bei diesem Auto nur 12 V und nur Sichtprüfung."
+  },
+  "parts": {
+    "hood_latch": ["Motorhauben-Entriegelungshebel", "Unten an der Fahrerseite des Armaturenbretts, neben der Tür. Zu sich ziehen, bis die Haube aufspringt."],
+    "hood_catch": ["Vorderer Sicherungshaken", "Unter der Vorderkante der entriegelten Haube, nahe der Mitte. Zur Seite schieben und die Haube anheben."],
+    "start_button": ["Startknopf / Zündschloss", "Am Armaturenbrett neben dem Lenkrad. Ein Funkschlüssel mit leerer Batterie funktioniert trotzdem, wenn Sie ihn an den Knopf halten."],
+    "brake_pedal": ["Bremspedal", "Vor dem Starten oder dem Schalten aus P fest treten. Die Schaltsperre braucht das."],
+    "shifter": ["Wählhebel", "Hebel oder Tasten in der Mittelkonsole. Verlässt P nur bei getretener Bremse."],
+    "socket_12v": ["12-V-Steckdose", "Vorn in der Mittelkonsole. Ein billiges Ladegerät ist der häufigste Grund für eine durchgebrannte Sicherung."],
+    "cabin_fuse": ["Innenraum-Sicherungskasten (MICU)", "Unter dem Armaturenbrett auf der Fahrerseite. Hier sitzen die Zubehörsicherungen."],
+    "engine_fuse": ["Sicherungskasten im Motorraum", "Schwarzer Kasten mit Deckel neben der 12-V-Batterie. Wischer- und Scheinwerfersicherungen sitzen meist hier."],
+    "battery_12v": ["12-V-Batterie", "Auf lose Klemmen oder weißgrünen Belag achten. Nur schauen: kein Werkzeug, und die beiden Pole niemals überbrücken."],
+    "washer_fluid": ["Einfüllstutzen Scheibenwaschwasser", "Blauer Deckel mit Windschutzscheiben-Symbol. Die einzige Flüssigkeit unter der Haube, die Sie am Straßenrand gefahrlos nachfüllen können."],
+    "coolant_reservoir": ["Kühlmittel-Ausgleichsbehälter", "Durchscheinender Behälter mit MIN- und MAX-Marken. Den Stand im kalten Zustand durch den Kunststoff ablesen. Niemals heiß öffnen."],
+    "radiator_cap": ["Kühlerdeckel", "Bei heißem Motor niemals öffnen. Kühlmittel unter Druck verursacht schwere Verbrühungen."],
+    "oil_dipstick": ["Ölmessstab", "Gelbe oder orange Öse am Motor. Nur bei abgestelltem, einige Minuten abgekühltem Motor prüfen."],
+    "engine": ["Motor", "Klopfen, Rauch oder eine rote Ölleuchte bedeuten: abstellen und nicht wieder starten."],
+    "brake_fluid": ["Bremsflüssigkeitsbehälter", "Kleiner Behälter hinten im Motorraum auf der Fahrerseite. Den Stand durch den Kunststoff ablesen. Nicht öffnen."],
+    "hv_cables": ["Orange HV-Kabel / Inverter", "Alles Orangefarbene führt Hochspannung. Niemals berühren, abziehen oder Werkzeug darauf ablegen."],
+    "hv_battery": ["Hochvoltbatterie", "Versiegeltes Paket unter dem Boden oder hinter der Rückbank. Außerhalb einer geschulten Werkstatt nicht wartbar."],
+    "charge_port": ["Ladeanschluss", "Bei den meisten Plug-in-Hondas am vorderen Kotflügel. Solange ein Stecker eingerastet ist, geht das Auto nicht auf READY."],
+    "gas_cap": ["Tankdeckel / Tankklappe", "Hintere Seitenwand. Ein loser Deckel ist die häufigste Ursache für eine dauerhaft leuchtende Motorkontrollleuchte."],
+    "headlights": ["Scheinwerfer", "Eine Seite dunkel ist meist die Lampe. Beide Abblendlichter dunkel deutet auf eine Sicherung hin."],
+    "wipers": ["Scheibenwischer", "Bleiben sie plötzlich stehen, ist die Sicherung des Wischermotors die eine Kontrolle am Straßenrand, die sich lohnt."],
+    "tires": ["Reifen", "Bei einer Reifendruckwarnung vor dem Weiterfahren nach einem sichtbar platten oder ausgebeulten Reifen schauen."]
+  },
+  "situations": {
+    "stopped": ["Auto auf der Straße liegen geblieben", "Es ging aus, verlor Leistung oder Sie mussten anhalten. Beginnen Sie hier, wenn Sie gerade festsitzen.", "Was geschah kurz vor dem Stillstand?"],
+    "no_start": ["Auto springt nicht an", "Sie drücken Start oder drehen den Schlüssel, aber der Motor springt nicht an.", "Was hören oder sehen Sie beim Startversuch?"],
+    "stopped_working": ["Etwas funktioniert nicht mehr", "Ladesteckdose, Wischer, Scheinwerfer, Wählhebel oder Motorhaube machen nicht mit.", "Was funktioniert nicht mehr?"],
+    "warning_light": ["Warnleuchte ist angegangen", "Ein Symbol oder eine Meldung leuchtet im Cockpit und Sie wollen wissen, ob Weiterfahren sicher ist.", "Welche Leuchte oder Meldung wird angezeigt?"],
+    "under_hood": ["Sichtprüfungen im Motorraum", "Die Haube sicher öffnen und Flüssigkeiten, Batterie und Sicherungen ansehen, ohne etwas Riskantes zu berühren.", "Was möchten Sie ansehen?"]
+  },
+  "stopCauses": {
+    "smoke": ["Rauch, Flammen oder Brandgeruch", "Jeglicher Rauch aus Haube, Armaturenbrett oder Rädern oder ein stechender Elektro- bzw. Brandgeruch."],
+    "overheat": ["Überhitzt: Temperaturanzeige auf H oder Dampf", "Rote Thermometer-Leuchte, Anzeige am Anschlag oder Dampf von vorn."],
+    "oil_stop": ["Rote Ölleuchte, dann abgestorben", "Die rote Ölkannen-Leuchte ging an, eventuell mit Ticken oder Klappern."],
+    "knocking": ["Lautes Klopfen oder ein Knall", "Schweres metallisches Klopfen, Schleifen oder ein einzelner lauter Knall vor dem Leistungsverlust."],
+    "charging_stop": ["Batterieleuchte an, dann fiel die Elektrik aus", "Rotes Batteriesymbol, schwächer werdende Lichter und Anzeigen, dann ging der Motor aus."],
+    "hv_stop": ["Hybrid-/EV-Systemwarnung, Leistung weg", "Eine Warnung zum Antriebssystem erschien und das Auto wurde langsamer oder ging nicht auf READY."],
+    "ev_depleted": ["Antriebsbatterie leer gefahren", "Die Reichweite zeigte null, die Leistung wurde reduziert, dann rollte das Auto aus."],
+    "fuel_empty": ["Kraftstoff ausgegangen", "Anzeige auf leer, Stottern, dann ruhiges Absterben ohne vorherige Warnleuchten."],
+    "flat_tire": ["Platter oder beschädigter Reifen", "Poltern, Ziehen zu einer Seite oder ein sichtbar platter Reifen."]
+  },
+  "overrides": {
+    "stopCauses.knocking.EV": "Schleifen, Klacken oder ein Knall aus der Antriebseinheit vor dem Leistungsverlust.",
+    "startMatcher.single_click.EV": "Ein Relais-Klack, das Cockpit leuchtet auf, aber READY erscheint nie.",
+    "startMatcher.rapid_click.EV": "Relais rattern und die Bildschirme flackern oder starten neu, wenn Sie den Knopf drücken.",
+    "startMatcher.fob.NO_PUSH": "Zündschloss: Der Schlüssel lässt sich nicht drehen, oder eine grüne Schlüsselleuchte blinkt und der Motor geht aus."
+  },
+  "startMatcher": {
+    "intro": "Einmal zu starten versuchen, zuhören, dann die beste Übereinstimmung wählen. Der Streifen zeigt den Rhythmus, auf den Sie achten sollten.",
+    "single_click": ["Einzelnes Klacken", "Ein kräftiges Klack aus dem Motorraum, dann nichts. Die Cockpitleuchten bleiben hell."],
+    "rapid_click": ["Schnelles Klicken", "Schnelles Maschinengewehr-Ticken, solange Sie Start halten. Die Cockpitleuchten werden dunkler oder flackern."],
+    "silent": ["Stille / totes Cockpit", "Überhaupt kein Geräusch. Cockpit und Innenleuchte sind dunkel oder sehr schwach."],
+    "fob": ["Funkschlüssel nicht erkannt", "Das Cockpit ist an, zeigt aber ein Schlüsselsymbol oder „Funkschlüssel nicht erkannt“."]
+  },
+  "stoppedWorking": {
+    "socket": ["12-V-Steckdose / Handy-Ladegerät tot", "Nichts, was in der Zubehörsteckdose steckt, bekommt Strom."],
+    "wipers": ["Wischer stehen", "Die Frontwischer bewegen sich in keiner Stufe.", "Nicht bei Regen fahren, bis die Wischer funktionieren."],
+    "headlights": ["Scheinwerfer aus", "Beide Abblendlichter sind dunkel oder eine Seite ist ausgefallen.", "Nicht bei Dunkelheit fahren, bis beide Scheinwerfer funktionieren."],
+    "park": ["Hängt in P fest", "Der Wählhebel lässt sich nicht aus P bewegen."],
+    "hood": ["Motorhaube geht nicht auf", "Sie haben den Hebel gezogen, aber die Haube springt nur einen Fingerbreit auf."],
+    "fob_weak": ["Tasten am Funkschlüssel tot", "Ver- und Entriegeln reagieren nicht; das Auto erkennt den Schlüssel eventuell nicht."],
+    "windows": ["Fensterheber oder Zentralverriegelung tot", "Ein oder alle Fenster bzw. Türschlösser reagieren nicht mehr."]
+  },
+  "warningLights": {
+    "cel_blink": ["Motorkontrollleuchte: BLINKT", "Gelb, blinkend", "Aktive Zündaussetzer. Unverbrannter Kraftstoff beschädigt gerade den Katalysator.", "Gas wegnehmen, sicher anhalten und den Motor abstellen. Nicht weiterfahren."],
+    "cel_steady": ["Motorkontrollleuchte: dauerhaft", "Gelb, dauerhaft", "Das Motorsteuergerät hat einen Fehler gespeichert. Ein loser Tankdeckel ist die häufigste harmlose Ursache.", "Tankdeckel festziehen, normal weiterfahren und den Fehlercode in den nächsten Tagen auslesen lassen."],
+    "oil_pressure": ["Öldruckleuchte", "Rot", "Der Motor hat den Öldruck verloren. Schon Sekunden Laufzeit können ihn zerstören.", "Den Motor sofort an sicherer Stelle abstellen. Nicht wieder starten."],
+    "coolant_temp": ["Kühlmittel überhitzt", "Rot oder Anzeige auf H", "Motor oder Antriebssystem überhitzen.", "Anhalten und abkühlen lassen. Niemals einen heißen Kühlerdeckel öffnen."],
+    "brake": ["Bremswarnleuchte", "Rot", "Feststellbremse angezogen, Bremsflüssigkeit niedrig oder Fehler im Bremssystem.", "Feststellbremse ganz lösen. Bleibt die Leuchte an: anhalten und nicht weiterfahren."],
+    "charging": ["Ladekontrollleuchte", "Rot", "Die 12-V-Batterie wird nicht geladen. Das Auto läuft nur noch mit gespeichertem Strom.", "Alle Verbraucher ausschalten und an sicherer Stelle anhalten, bevor das Auto im Verkehr ausgeht."],
+    "eps": ["Servolenkung (EPS)", "Gelb", "Die elektrische Lenkunterstützung hat einen Fehler. Die Lenkung kann plötzlich sehr schwergängig werden.", "Sicher anhalten. Einmal neu starten; kommt die Leuchte wieder, nicht fahren."],
+    "srs": ["Airbag / SRS", "Rot oder gelb", "Airbags oder Gurtstraffer lösen bei einem Unfall möglicherweise nicht aus.", "Das Auto fährt normal, aber nichts davon lässt sich am Straßenrand beheben. Jetzt einen Werkstatttermin buchen."],
+    "trans": ["Blinkendes D / Getriebe", "Grünes D blinkt oder gelb", "Das Getriebe hat einen Fehler erkannt und kann durchrutschen oder in einem Gang bleiben.", "Starkes Beschleunigen vermeiden und sicher anhalten. Keine lange Fahrt fortsetzen."],
+    "hv_system": ["Hybrid-/EV-Antriebssystem", "Rot oder gelb", "Ein Fehler in Hochvoltbatterie, Inverter oder Motoren.", "Sicher anhalten, ausschalten, vom Auto weggehen und Hilfe rufen."],
+    "abs": ["Antiblockiersystem (ABS)", "Gelb", "Die normale Bremse funktioniert, aber die Räder können bei starkem Bremsen blockieren.", "Vorsichtig und mit großem Abstand direkt in eine Werkstatt fahren.", "Nicht bei Regen, Schnee oder dichtem Verkehr fahren. Doppelten Abstand halten."],
+    "vsa": ["Stabilitätskontrolle (VSA)", "Gelb", "Stabilitäts- und Traktionskontrolle sind aus oder gestört.", "Prüfen, ob Sie VSA OFF gedrückt haben. Bleibt die Leuchte an, vorsichtig in eine Werkstatt fahren.", "Nicht bei Regen oder auf losem Untergrund fahren. Langsam durch Kurven."],
+    "tpms": ["Reifendruck zu niedrig", "Gelb", "Mindestens ein Reifen liegt deutlich unter dem empfohlenen Druck.", "Alle vier Reifen ansehen. Ist keiner platt, langsam zur nächsten Luftstation fahren.", "Unter 80 km/h (50 mph) bleiben und Autobahnen meiden, bis der Druck stimmt."],
+    "fuel_cap": ["Meldung „Tankdeckel festziehen“", "Gelbe Meldung", "Das Kraftstoffsystem ist nicht dicht, meist nach dem Tanken.", "Den Deckel festdrehen, bis er dreimal klickt. Die Meldung erlischt nach etwas Fahrt."],
+    "fob_low": ["Funkschlüssel nicht erkannt", "Gelbe Meldung", "Die Batterie des Funkschlüssels ist schwach oder der Schlüssel ist außer Reichweite.", "Den Funkschlüssel bei getretener Bremse an den Startknopf halten."],
+    "washer": ["Waschwasser niedrig", "Gelb", "Der Waschwasserbehälter ist fast leer.", "Über den blauen Deckel Scheibenwaschwasser nachfüllen."],
+    "minder": ["Maintenance-Minder-Schraubenschlüssel", "Gelber Schraubenschlüssel + Code", "Eine planmäßige Wartung ist fällig. Der Code daneben (z. B. B12) sagt, welche.", "Im Reiter Maintenance Minder entschlüsseln und die Wartung buchen.", "Für normales Fahren in Ordnung. Die Wartung buchen, bevor die Öl-Lebensdauer 0 % erreicht."]
+  },
+  "underHoodChecks": {
+    "open_hood": ["Motorhaube öffnen", "Erst der Hebel im Fußraum, dann der Sicherungshaken unter der Vorderkante."],
+    "washer": ["Scheibenwaschwasser", "Blauer Deckel. Die eine Flüssigkeit, die Sie am Straßenrand selbst nachfüllen können."],
+    "battery": ["Pole der 12-V-Batterie", "Auf lose Klemmen und Korrosion achten. Nur mit den Augen, ohne Werkzeug."],
+    "oil": ["Motorölstand", "Kontrolle mit dem Messstab bei abgestelltem, einige Minuten abgekühltem Motor."],
+    "fuses": ["Sicherungskasten im Motorraum", "Den Kasten finden, das Deckeldiagramm lesen, eine Sicherung ansehen, ohne sie zu tauschen."],
+    "coolant": ["Kühlmittelstand", "Den Behälter durch den Kunststoff ablesen. Nur bei kaltem Motor; die Deckel bleiben zu."],
+    "brake_fluid": ["Bremsflüssigkeitsstand", "Den Stand durch den Behälter ablesen. Ein niedriger Stand bedeutet ein Leck oder verschlissene Beläge."],
+    "hv_orange": ["Die orangen HV-Kabel erkennen", "Lernen Sie, wo die Hochvoltteile sitzen, damit Sie sie nie berühren."]
+  },
+  "maintenanceMinder": {
+    "intro": "Geben Sie den Code neben dem Schraubenschlüssel ein, z. B. B12 oder A137. Ein Buchstabe, danach beliebige Unterpunkte.",
+    "evNote": "Reine Elektroautos haben weder Motoröl noch Zündkerzen. Die Öl-Punkte (A, Ölwechsel bei B) und Punkt 4 entfallen; der Prologue folgt seinem eigenen Wartungsplan in der Betriebsanleitung.",
+    "main": {
+      "A": ["Motoröl wechseln", "Nur Ölwechsel."],
+      "B": ["Motoröl und Filter wechseln, Bremsen prüfen", "Öl und Filter, Prüfung der Bremsen vorn und hinten, Einstellen der Feststellbremse sowie Kontrolle von Lenkung, Fahrwerk, Schläuchen, Flüssigkeitsständen und Auspuff.", "Bremsen und Fahrwerk prüfen"]
+    },
+    "sub": {
+      "1": ["Reifen umsetzen", "Räder umsetzen und den Reifendruck einstellen."],
+      "2": ["Luftfilter und Innenraumfilter wechseln, Antriebsriemen prüfen", "Motorluftfilter, Staub- und Pollenfilter, Sichtprüfung des Antriebsriemens.", "Staub- und Pollenfilter des Innenraums wechseln"],
+      "3": ["Getriebeöl wechseln", "Getriebeöl und, falls vorhanden, Öl des Verteilergetriebes."],
+      "4": ["Zündkerzen wechseln, Ventilspiel prüfen", "Zündkerzen, Ventilspiel sowie Zahnriemen und Wasserpumpe bei Motoren mit Zahnriemen."],
+      "5": ["Motorkühlmittel wechseln", "Das Kühlsystem ablassen und neu befüllen."],
+      "6": ["Öl des Hinterachsdifferenzials wechseln", "Nur Modelle mit Allradantrieb."],
+      "7": ["Bremsflüssigkeit wechseln", "Die Bremsflüssigkeit spülen und erneuern."]
+    }
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "fob_dead": {"t": "Starten mit leerem Funkschlüssel", "v": "Jetzt gefahrlos machbar. Der Funkschlüssel hat einen Notfall-Chip, der ohne Batterie funktioniert, wenn er den Startknopf berührt.",
+    "s": [
+      ["Bremse fest treten", "Setzen Sie sich bei geschlossenen Türen auf den Fahrersitz und halten Sie das Bremspedal mit dem rechten Fuß fest getreten."],
+      ["Funkschlüssel an den Startknopf halten", "Halten Sie die Rückseite des Funkschlüssels (die Seite mit dem Honda-Logo) flach an den START/STOP-Knopf. Wenn der Knopf blinkt oder piept, drücken Sie ihn innerhalb von etwa 10 Sekunden mit dem Schlüssel."],
+      ["Schlüsselbatterie bald ersetzen", "Die meisten Honda-Funkschlüssel brauchen eine Knopfzelle CR2032. Der eingebaute Metallschlüssel entriegelt bis dahin weiterhin die Fahrertür."]
+    ]},
+  "key_not_recognised": {"t": "Schlüssel dreht nicht oder wird nicht erkannt", "v": "Jetzt gefahrlos machbar. Ein eingerastetes Lenkradschloss oder ein nicht gelesener Schlüsselchip sind die üblichen Ursachen.",
+    "s": [
+      ["Lenkradschloss lösen", "Bewegen Sie das Lenkrad leicht nach links und rechts, während Sie den Schlüssel drehen. Den Schlüssel nicht mit Gewalt drehen."],
+      ["P prüfen und Bremse treten", "Der Schlüssel dreht nur auf START, wenn der Wählhebel ganz in P steht (oder bei Schaltgetriebe die Kupplung getreten ist)."],
+      ["Grüne Schlüsselleuchte blinkt? Ersatzschlüssel probieren", "Eine blinkende Schlüsselleuchte bedeutet, dass die Wegfahrsperre den Chip nicht gelesen hat. Entfernen Sie andere Schlüssel und Funkschlüssel vom Bund und versuchen Sie es erneut oder nehmen Sie den Ersatzschlüssel. Hat Ihre Ausstattung einen START-Knopf, halten Sie stattdessen den Funkschlüssel daran."]
+    ]},
+  "fuel_cap": {"t": "Tankdeckel festziehen", "v": "Jetzt gefahrlos machbar, solange die Leuchte dauerhaft leuchtet. Eine blinkende Motorkontrollleuchte ist ein anderes Problem, bei dem Sie sofort anhalten müssen.", "si": "Die Motorkontrollleuchte beginnt zu blinken, oder der Motor ruckelt oder verliert Leistung.",
+    "s": [
+      ["Parken und abstellen", "Halten Sie an einer ebenen, sicheren Stelle, schalten Sie auf P und stellen Sie den Motor ab."],
+      ["Tankklappe öffnen", "Die Tankklappe sitzt an der hinteren Seitenwand. Entriegeln Sie sie mit dem Hebel am Fahrerboden oder, bei neueren Autos, durch Druck auf die Kante der Klappe."],
+      ["Festziehen bis 3 Klicks", "Deckel abnehmen, prüfen, ob die Gummidichtung sauber ist, wieder aufsetzen und im Uhrzeigersinn drehen, bis Sie drei Klicks hören. Tankstutzen ohne Deckel (viele Hondas ab 2016) haben keinen Deckel: Prüfen Sie nur, ob die Klappe ganz schließt und nichts darin steckt."],
+      ["Normal weiterfahren", "Es kann mehrere Fahrten über einige Tage dauern, bis die Leuchte oder Meldung erlischt. Leuchtet sie danach noch, lassen Sie den Fehlercode auslesen."]
+    ]},
+  "hood_open": {"t": "Motorhaube sicher öffnen", "v": "Jetzt gefahrlos machbar. Zwei Entriegelungen: eine innen, eine unter der Haubenkante. Sehen Sie Dampf, warten Sie mit dem Öffnen, bis er aufhört.",
+    "s": [
+      ["Hebel im Fußraum ziehen", "Greifen Sie unten auf der {driverSide} Seite des Armaturenbretts nahe der Fahrertür nach unten. Ziehen Sie den Hebel mit dem Haubensymbol zu sich, bis die Haube leicht aufspringt."],
+      ["Vorderen Sicherungshaken schieben", "Gehen Sie vor das Auto. Schieben Sie die Finger unter die Mitte der angehobenen Haubenkante, ertasten Sie den kleinen Hebel und drücken Sie ihn zur Seite, während Sie die Haube anheben."],
+      ["Haube anheben und sichern", "Heben Sie die Haube ganz an. Hat sie eine Haltestange, clipsen Sie sie aus und setzen Sie die Spitze in das markierte Loch. Hände von Lüftern und Riemen fernhalten, sie können von selbst anlaufen."]
+    ]},
+  "shift_park": {"t": "Aus P schalten", "v": "Jetzt gefahrlos machbar. Die Schaltsperre löst sich nur bei eingeschalteter Zündung und fest getretener Bremse.", "si": "Er bewegt sich weiterhin nicht. Den Hebel nicht mit Gewalt bewegen; die Notentriegelung der Schaltsperre ist Sache der Pannenhilfe.",
+    "s": [
+      ["Zündung einschalten", "Starten Sie das Auto oder schalten Sie die Zündung auf ON. Bei ausgeschaltetem Auto ist der Wählhebel immer gesperrt."],
+      ["Bremse fest treten", "Treten Sie das Bremspedal ganz durch und halten Sie es. Eine leichte Berührung reicht oft nicht, um die Sperre zu lösen."],
+      ["Wählhebel bewegen", "Drücken Sie bei gehaltener Bremse die Entriegelungstaste und bewegen Sie den Wählhebel aus P. Am Hang kann das Gewicht des Autos ihn verklemmen: Bremse getreten halten und es ohne Gewalt erneut versuchen."],
+      ["Bremslichter prüfen", "Hängt er weiterhin fest, bitten Sie jemanden zu prüfen, ob die Bremslichter aufleuchten. Keine Bremslichter bedeutet, dass das Signal für die Sperre fehlt, und das ist ein Fall für die Werkstatt."]
+    ]},
+  "washer_fill": {"t": "Scheibenwaschwasser nachfüllen", "v": "Jetzt gefahrlos machbar. Der Waschwasserbehälter ist der einzige Einfüllstutzen unter der Haube, den Sie am Straßenrand öffnen sollten.",
+    "s": [
+      ["Motorhaube öffnen", "Ziehen Sie den Hebel im Fußraum auf der {driverSide} Seite und lösen Sie dann den vorderen Sicherungshaken."],
+      ["Blauen Deckel finden", "Suchen Sie einen blauen Deckel mit Windschutzscheiben- und Sprühsymbol nahe einer vorderen Ecke des Motorraums. Nicht mit dem Kühlmittelbehälter verwechseln."],
+      ["Waschwasser einfüllen", "Klappen Sie den Deckel auf und füllen Sie Scheibenwaschwasser ein, bis Sie den Stand im Einfüllhals sehen. Bei warmem Wetter geht kurzfristig auch klares Wasser. Deckel zudrücken, bis er einrastet."]
+    ]},
+  "fuse_socket": {"t": "Sicherung der 12-V-Steckdose prüfen", "v": "Vorsicht. Sie dürfen diese Zubehörsicherung ansehen und einmal gegen eine Ersatzsicherung mit identischer Ampere-Zahl tauschen.", "dl": "Fahren ist sicher. Stecken Sie dasselbe Ladegerät nicht wieder ein, wenn es die Sicherung ausgelöst hat.", "si": "Die neue Sicherung brennt durch, oder es riecht an der Steckdose nach verschmortem Kunststoff.",
+    "s": [
+      ["Alles ausstecken und ausschalten", "Ziehen Sie das Ladegerät aus der Steckdose, schalten Sie die Zündung AUS und nehmen Sie Schlüssel oder Funkschlüssel heraus."],
+      ["Innenraum-Sicherungskasten öffnen", "Knien Sie sich an die offene Fahrertür und schauen Sie auf der {driverSide} Seite unter das Armaturenbrett. Clipsen Sie die kleine Abdeckung aus, falls vorhanden."],
+      ["Sicherung der Zubehörsteckdose finden", "Suchen Sie auf dem Etikett die Sicherung, die nach der Zubehörsteckdose benannt ist. In der Anordnung dieser Anleitung ist es {fuse}. Weicht Ihr Deckeldiagramm ab, gilt das Diagramm."],
+      ["Herausziehen und den Draht prüfen", "Verwenden Sie den Kunststoffzieher. Halten Sie die Sicherung gegen das Licht: Eine intakte Sicherung hat einen durchgehenden U-förmigen Draht; eine durchgebrannte hat eine Lücke oder einen dunklen Fleck."],
+      ["Einmal tauschen, gleiche Ampere-Zahl", "Ist sie durchgebrannt, setzen Sie eine Ersatzsicherung mit DERSELBEN aufgedruckten Zahl ein ({fuseAmp}). Niemals eine höhere. Ganz hineindrücken und die Steckdose testen."]
+    ]},
+  "fuse_wipers": {"t": "Wischersicherung prüfen", "v": "Vorsicht. Sie dürfen die Wischersicherung ansehen und einmal gegen eine Ersatzsicherung mit identischer Ampere-Zahl tauschen.", "dl": "Nicht bei Regen fahren, bis die Wischer funktionieren.", "si": "Die neue Sicherung brennt durch, die Wischer sind an der Scheibe festgefroren, oder der Motor brummt, ohne sich zu bewegen.",
+    "s": [
+      ["Wischerblätter lösen und ausschalten", "Stellen Sie sicher, dass die Blätter nicht festgefroren oder durch Schnee oder Laub blockiert sind. Schalten Sie Wischerschalter und Zündung AUS."],
+      ["Motorhaube öffnen", "Ziehen Sie den Hebel im Fußraum auf der {driverSide} Seite und lösen Sie dann den vorderen Sicherungshaken."],
+      ["Sicherungskasten im Motorraum öffnen", "Suchen Sie den schwarzen Kasten neben der 12-V-Batterie. Drücken Sie die Laschen und heben Sie den Deckel ab; das Diagramm befindet sich innen."],
+      ["Wischersicherung finden und prüfen", "Suchen Sie den Namen des Wischer-Stromkreises im Deckel. In der Anordnung dieser Anleitung ist es {fuse}. Ziehen Sie sie mit dem Kunststoffzieher und prüfen Sie den U-förmigen Draht."],
+      ["Einmal tauschen, gleiche Ampere-Zahl", "Ist sie durchgebrannt, setzen Sie eine Ersatzsicherung mit DERSELBEN Zahl ein ({fuseAmp}). Deckel wieder aufsetzen und die Wischer dann auf nasser Scheibe testen."]
+    ]},
+  "fuse_headlights": {"t": "Scheinwerfersicherung prüfen", "v": "Vorsicht. Ein einzelner dunkler Scheinwerfer ist meist eine Lampe für die Werkstatt. Sind beide ausgefallen, dürfen Sie die Sicherung ansehen und einmal gegen eine Ersatzsicherung mit identischer Ampere-Zahl tauschen.", "dl": "Nicht bei Dunkelheit fahren, bis beide Scheinwerfer funktionieren.", "si": "Die neue Sicherung brennt durch, oder die Lichter flackern und es riecht nach heißem Kunststoff.",
+    "s": [
+      ["Prüfen, welche Lichter aus sind", "Schalten Sie das Abblendlicht ein und gehen Sie nach vorn. Eine dunkle Seite deutet auf eine Lampe oder LED-Einheit. Beide dunkel deutet auf Sicherung oder Schalter."],
+      ["Ausschalten und Motorhaube öffnen", "Schalten Sie Licht und Zündung AUS. Ziehen Sie den Hebel im Fußraum auf der {driverSide} Seite und lösen Sie dann den vorderen Haken."],
+      ["Sicherungskasten im Motorraum öffnen", "Schwarzer Kasten neben der 12-V-Batterie. Laschen drücken, Deckel abheben und das Diagramm darin lesen."],
+      ["Scheinwerfersicherung finden und prüfen", "Suchen Sie den Scheinwerfer-Stromkreis der dunklen Seite. In der Anordnung dieser Anleitung ist die erste {fuse}. Ziehen Sie sie mit dem Kunststoffzieher und prüfen Sie den Draht."],
+      ["Einmal tauschen, gleiche Ampere-Zahl", "Ist sie durchgebrannt, setzen Sie eine Ersatzsicherung mit DERSELBEN Zahl ein ({fuseAmp}). Scheinwerferlampen oder LED-Einheiten selbst nicht anfassen."]
+    ]},
+  "look_only_fuse": {"t": "Fenster oder Schlösser: ansehen, nicht tauschen", "v": "Nur Werkstatt. Diese Stromkreise liegen im Innenraum-Sicherungskasten neben Sicherheitssystemen, daher gilt hier: ansehen und berichten. Kein Sicherungstausch.", "si": "Ein Fenster steht bei schlechtem Wetter offen: abdecken und Hilfe rufen, statt Sicherungen zu ziehen.",
+    "s": [
+      ["Sperrschalter prüfen", "Stellen Sie sicher, dass die Fenstersperrtaste an der Fahrertür nicht gedrückt ist. Probieren Sie jedes Fenster über den Hauptschalter des Fahrers."],
+      ["Innenraum-Sicherungskasten ansehen", "Schauen Sie bei Zündung AUS auf der {driverSide} Seite unter das Armaturenbrett. Notieren Sie jede Sicherung, die dunkel oder geschmolzen aussieht, lassen Sie aber alle Sicherungen an ihrem Platz."],
+      ["Beobachtung weitergeben", "Sagen Sie der Werkstatt, welche Fenster oder Schlösser ausgefallen sind und ob sie gleichzeitig ausfielen. Dieses Muster ist der nützlichste Hinweis."]
+    ]},
+  "single_click": {"t": "Einzelnes Klacken, Motor dreht nicht", "v": "Vorsicht. Ein Klack bei hellen Cockpitleuchten deutet auf den Anlasser oder einen schlechten Batteriekontakt. Sie können nachsehen, aber nicht reparieren.", "dl": "Springt er doch an, fahren Sie direkt in eine Werkstatt und stellen Sie unterwegs nicht ab.", "si": "Sie riechen Verbranntes, sehen Rauch an der Batterie, oder das Klacken wird zu einem Schleifgeräusch.",
+    "s": [
+      ["P und Bremse prüfen", "Stellen Sie sicher, dass der Wählhebel ganz in P steht, und treten Sie fest auf die Bremse. Noch einmal versuchen. Dann einmal in N versuchen."],
+      ["Motorhaube öffnen", "Ziehen Sie den Hebel im Fußraum auf der {driverSide} Seite und lösen Sie dann den vorderen Sicherungshaken."],
+      ["Batterieklemmen ansehen", "Schauen Sie, ohne Metall zu berühren, ob eine Klemme sichtbar lose ist oder weißgrünen Belag hat. Kein Werkzeug benutzen und die beiden Pole niemals überbrücken."],
+      ["Pannenhilfe rufen", "Melden Sie: einzelnes Klacken, Cockpitleuchten hell. So wissen sie, dass ein Anlassertest nötig ist und nicht nur Starthilfekabel."]
+    ]},
+  "weak_battery": {"t": "Schnelles Klicken: schwache 12-V-Batterie", "v": "Vorsicht. Schnelles Klicken bedeutet fast immer, dass die 12-V-Batterie zu schwach ist. Sie können die Anschlüsse ansehen; Starthilfe ist Sache der Pannenhilfe.", "dl": "Fahren Sie nach einer Starthilfe mindestens 30 Minuten ohne abzustellen, direkt zu einem Batterietest.", "si": "Das Batteriegehäuse ist aufgebläht, gerissen, undicht oder riecht nach faulen Eiern. Zurücktreten und Hilfe rufen.",
+    "s": [
+      ["Alles ausschalten", "Schalten Sie Scheinwerfer, Heizungsgebläse und Sitzheizung aus und stecken Sie Ladegeräte ab. Zwei Minuten warten, dann noch einmal versuchen."],
+      ["Motorhaube öffnen", "Ziehen Sie den Hebel im Fußraum auf der {driverSide} Seite und lösen Sie dann den vorderen Sicherungshaken."],
+      ["12-V-Batterie ansehen", "Prüfen Sie mit den Augen auf lose Klemmen, starke Korrosion oder ein aufgeblähtes Gehäuse. Die Pole nicht berühren und kein Werkzeug benutzen."],
+      ["Abstand von orangen Kabeln halten", "Bei diesem elektrifizierten Honda bekommt nur die kleine 12-V-Batterie Starthilfe, und nur an den Punkten aus der Betriebsanleitung. Niemals etwas an orange Kabel oder die Antriebsbatterie anschließen."],
+      ["Um Starthilfe bitten", "Rufen Sie die Pannenhilfe und sagen Sie: schnelles Klicken, schwache 12-V-Batterie. Lassen Sie die Helfer die Kabel anschließen."]
+    ]},
+  "dead_dash": {"t": "Stille bei totem Cockpit", "v": "Vorsicht. Ein völlig dunkles Cockpit bedeutet, dass die 12-V-Batterie leer oder abgeklemmt ist. Sie können nach der Ursache sehen; Starthilfe ist Sache der Pannenhilfe.", "dl": "Fahren Sie nach einer Starthilfe direkt zu einem Batterietest und stellen Sie unterwegs nicht ab.", "si": "Sie sehen geschmolzenen Kunststoff, eine aufgeblähte Batterie oder riechen Verbranntes.",
+    "s": [
+      ["Das Naheliegende prüfen", "Wurde Licht angelassen? Steht der Wählhebel in P? Funktioniert die Innenleuchte überhaupt? Auch ein schwaches Glimmen bedeutet eine leere Batterie."],
+      ["Motorhaube öffnen", "Ziehen Sie den Hebel im Fußraum auf der {driverSide} Seite und lösen Sie dann den vorderen Sicherungshaken. Der Hebel ist mechanisch und funktioniert ohne Strom."],
+      ["Batterieklemmen ansehen", "Eine abgefallene oder lose auf dem Pol sitzende Klemme erklärt ein völlig totes Auto. Nur schauen; nicht mit bloßen Händen oder Werkzeug wieder aufsetzen."],
+      ["Abstand von orangen Kabeln halten", "Die Antriebsbatterie kann keine Starthilfe bekommen und ihre orangen Kabel dürfen niemals berührt werden. Hier geht es nur um die 12-V-Batterie."],
+      ["Pannenhilfe rufen", "Melden Sie: keine Cockpitleuchten, keine Geräusche. Erwähnen Sie alles, was Sie an der Batterie gesehen haben."]
+    ]},
+  "ev_no_ready": {"t": "Cockpit an, aber kein READY", "v": "Nur Werkstatt. Bringen die Grundschritte unten kein READY, verweigert das Hochvoltsystem die Verbindung und muss von einer geschulten Fachkraft diagnostiziert werden.", "si": "Irgendeine Warnung erwähnt Batterie, Antriebssystem oder einen elektrischen Fehler.",
+    "s": [
+      ["Ladestecker abziehen", "Solange ein Ladestecker eingerastet ist, geht das Auto nicht auf READY. Auto entriegeln, Stecker lösen und abziehen und die Ladeklappe schließen."],
+      ["Bremse treten, dann Start drücken", "Halten Sie das Bremspedal fest getreten, drücken Sie den Startknopf einmal und warten Sie fünf Sekunden auf die READY-Anzeige."],
+      ["Hier aufhören und anrufen", "Kein READY nach zwei Versuchen heißt aufhören. Öffnen Sie nicht die Haube, um nachzuforschen. Fordern Sie einen Plateau-Abschleppwagen an und nennen Sie jede Meldung auf dem Bildschirm."]
+    ]},
+  "battery_look": {"t": "12-V-Batterie ansehen", "v": "Vorsicht. Nur eine Sichtprüfung: kein Werkzeug, die Pole nicht berühren.", "dl": "Sehen die Klemmen lose oder verkrustet aus, fahren Sie nur bis zu einer Werkstatt.", "si": "Das Gehäuse ist aufgebläht, gerissen oder feucht, oder es riecht nach faulen Eiern.",
+    "s": [
+      ["Motor aus, Haube auf", "Abstellen, den Hebel im Fußraum auf der {driverSide} Seite ziehen und den vorderen Sicherungshaken lösen."],
+      ["12-V-Batterie finden", "Ein rechteckiger Kasten mit zwei Kabelklemmen, meist an einer Seite des Motorraums. Bei manchen Hybriden sitzt sie stattdessen im Kofferraum."],
+      ["Klemmen und Gehäuse prüfen", "Die Klemmen sollten gerade und fest auf den Polen sitzen, ohne weißen, blauen oder grünen Belag. Das Gehäuse sollte flache Seiten haben und trocken sein."]
+    ]},
+  "oil_look": {"t": "Motorölstand prüfen", "v": "Vorsicht. Nur eine Füllstandskontrolle bei abgekühltem Motor. War die rote Ölleuchte an, überspringen Sie dies und rufen Sie einen Abschleppdienst.", "dl": "Stand unter der unteren Marke: nur vorsichtig bis zur nächsten Werkstatt oder zum Teilehandel fahren.", "si": "Die rote Öldruckleuchte leuchtet, oder der Messstab kommt trocken heraus.",
+    "s": [
+      ["Eben parken, Motor aus, warten", "Parken Sie auf ebenem Grund, stellen Sie ab und warten Sie etwa drei Minuten, bis das Öl zurückgelaufen ist. Teile des Motors bleiben heiß."],
+      ["Motorhaube öffnen", "Ziehen Sie den Hebel im Fußraum auf der {driverSide} Seite und lösen Sie dann den vorderen Sicherungshaken."],
+      ["Ziehen, abwischen, eintauchen, ablesen", "Ziehen Sie an der gelben oder orangen Öse, wischen Sie den Stab sauber, schieben Sie ihn ganz hinein und ziehen Sie ihn erneut. Der Ölfilm sollte zwischen den beiden Marken liegen."],
+      ["Messstab einsetzen", "Schieben Sie ihn ganz hinein. Wenig Öl ist ein Grund, bald eine Werkstatt aufzusuchen; das falsche Öl am Straßenrand nachzufüllen ist nicht nötig."]
+    ]},
+  "fusebox_look": {"t": "In den Sicherungskasten im Motorraum schauen", "v": "Vorsicht. Ansehen ist in Ordnung. Nur Zubehör-, Wischer- und Scheinwerfersicherungen dürfen überhaupt getauscht werden, einmal, mit exakt gleicher Ampere-Zahl.", "dl": "Keine Einschränkung durch das Ansehen. Vor der Fahrt den Deckel wieder aufsetzen, bis er einrastet.", "si": "Sie sehen geschmolzenen Kunststoff, verschmorte Kontakte oder Wasser im Kasten.",
+    "s": [
+      ["Zündung aus, Haube auf", "Abstellen und Schlüssel oder Funkschlüssel herausnehmen. Den Hebel im Fußraum auf der {driverSide} Seite ziehen und den vorderen Sicherungshaken lösen."],
+      ["Deckel abheben", "Suchen Sie den schwarzen Kasten neben der 12-V-Batterie, drücken Sie die Laschen zusammen und heben Sie den Deckel ab. Das Schaltdiagramm ist innen eingeprägt oder aufgedruckt."],
+      ["Lesen, nicht ziehen", "Vergleichen Sie das Diagramm mit dem Träger. Große quadratische Sicherungen und Relais sind niemals etwas für den Straßenrand. Tippen Sie rechts im Träger auf eine Sicherung, um zu sehen, wie eine durchgebrannte aussieht."]
+    ]},
+  "coolant_look": {"t": "Kühlmittelstand ablesen", "v": "Nur Werkstatt, Sichtprüfung im kalten Zustand. Sie dürfen den Stand durch den Kunststoff ablesen. Kühlerdeckel oder Behälter bei heißem Motor niemals öffnen.", "si": "Der Motor ist heiß, der Stand liegt unter MIN, oder Sie sehen Kühlmittel auf dem Boden.",
+    "s": [
+      ["Warten, bis er kalt ist", "Lassen Sie das Auto mindestens 30 Minuten ausgeschaltet. Der obere Schlauch und die Haube sollten sich von außen angenehm anfassen lassen."],
+      ["Motorhaube öffnen", "Ziehen Sie den Hebel im Fußraum auf der {driverSide} Seite und lösen Sie dann den vorderen Sicherungshaken."],
+      ["MIN und MAX ablesen", "Suchen Sie den durchscheinenden Behälter mit MIN- und MAX-Marken. Die farbige Flüssigkeit sollte dazwischen stehen. Alle Deckel geschlossen lassen."],
+      ["Kühlerdeckel nicht öffnen", "Der Metalldeckel am Kühler hält kochend heißes Kühlmittel unter Druck. Ihn zu öffnen ist niemals eine Arbeit für den Straßenrand."]
+    ]},
+  "brake_fluid_look": {"t": "Bremsflüssigkeitsstand ablesen", "v": "Nur Werkstatt, Sichtprüfung. Den Stand durch den Behälter ablesen; nicht öffnen und nicht nachfüllen.", "si": "Der Stand liegt bei oder unter MIN, oder das Pedal fühlt sich weich an oder sinkt durch.",
+    "s": [
+      ["Motorhaube öffnen", "Ziehen Sie den Hebel im Fußraum auf der {driverSide} Seite und lösen Sie dann den vorderen Sicherungshaken."],
+      ["Den kleinen Behälter hinten finden", "Der Bremsflüssigkeitsbehälter sitzt hoch im hinteren Teil des Motorraums auf der {driverSide} Seite, vor dem Fahrer."],
+      ["Stand durch den Kunststoff ablesen", "Die Flüssigkeit sollte zwischen MIN und MAX stehen. Wenig Flüssigkeit bedeutet verschlissene Beläge oder ein Leck. So oder so muss eine Werkstatt das sehen, bevor Sie weit fahren."]
+    ]},
+  "hv_identify": {"t": "Hochvoltteile erkennen", "v": "Nur Werkstatt. Dies ist ein Rundgang aus sicherem Abstand, damit Sie wissen, was niemals berührt werden darf.", "si": "Ein oranges Kabel ist beschädigt, gequetscht oder liegt frei. Zurücktreten und Hilfe rufen.",
+    "s": [
+      ["Ausschalten und Motorhaube öffnen", "Schalten Sie das Auto vollständig aus und halten Sie den Funkschlüssel einige Meter entfernt. Ziehen Sie den Hebel im Fußraum auf der {driverSide} Seite, dann den vorderen Haken."],
+      ["Die orangen Kabel erkennen", "Dicke, leuchtend orange Kabel und der gerippte Metallkasten, in den sie führen (der Inverter), stehen unter mehreren Hundert Volt. Nur ansehen. Hände, Werkzeug und Starthilfekabel fernhalten."],
+      ["Wissen, wo das Batteriepaket sitzt", "Die Antriebsbatterie ist unter dem Boden oder hinter der Rückbank versiegelt. Nichts daran ist außerhalb einer geschulten Werkstatt wartbar."]
+    ]},
+  "overheat": {"t": "Überhitzung", "v": "Stopp. Fahren Sie mit einem überhitzenden Auto nicht weiter und öffnen Sie niemals einen heißen Kühlerdeckel.", "si": "Immer. Weiterfahren kann den Motor innerhalb von Minuten verziehen.",
+    "s": [
+      ["Anhalten und Klimaanlage ausschalten", "Warnblinker an. Fahren Sie weit von der Fahrbahn weg. Sehen Sie Dampf oder Spritzer, stellen Sie den Motor sofort ab."],
+      ["Abstand halten und warten", "Öffnen Sie die Haube nicht, solange Dampf austritt. Warten Sie, bis er ganz aufhört, und dann mindestens weitere 30 Minuten."],
+      ["Niemals den Kühlerdeckel öffnen", "Heißes Kühlmittel steht unter Druck und spritzt heraus. Der Deckel bleibt zu, auch wenn die Anzeige gefallen ist."],
+      ["Nur Sichtprüfung im kalten Zustand", "Nach dem Abkühlen dürfen Sie den Stand im Behälter durch den Kunststoff ablesen und unter dem Auto nach Pfützen schauen. Geben Sie weiter, was Sie sehen."],
+      ["Abschleppdienst rufen", "Sagen Sie, dass das Auto überhitzt ist. Starten Sie nicht neu, um zu „sehen, ob es geht“."]
+    ]},
+  "oil_pressure": {"t": "Rote Öldruckleuchte", "v": "Stopp. Eine rote Ölleuchte bedeutet, dass der Motor ohne Schmierung läuft. Nicht wieder starten.", "si": "Immer. Ein Neustart, um ein paar Meter zu fahren, kann dem Motor den Rest geben.",
+    "s": [
+      ["Motor jetzt abstellen", "Warnblinker an, an eine sichere Stelle rollen und sofort abstellen."],
+      ["Nicht wieder starten", "Lassen Sie den Motor aus, auch wenn die Leuchte erlischt. Öl nachzufüllen macht das Fahren nicht sicher."],
+      ["Optionale Sichtprüfung im kalten Zustand", "Nach einigen Minuten können Sie den Messstab ablesen und unter dem Auto nach frischem Öl schauen. Notieren Sie, was Sie finden."],
+      ["Abschleppdienst rufen", "Sagen Sie: rote Öldruckleuchte, Motor abgestellt. Fordern Sie einen Plateau- oder Hubbrillen-Abschleppwagen an."]
+    ]},
+  "brake_warning": {"t": "Rote Bremswarnleuchte", "v": "Stopp. Erlischt die Leuchte nicht, wenn die Feststellbremse ganz gelöst ist, ist das Auto nicht fahrsicher.", "si": "Die Leuchte bleibt an, das Pedal fühlt sich weich an, oder der Bremsweg wirkt länger.",
+    "s": [
+      ["Feststellbremse ganz lösen", "Drücken Sie Hebel oder Pedal ganz in die gelöste Stellung oder betätigen Sie den Schalter der elektrischen Feststellbremse mit dem Fuß auf der Bremse. Leuchte aus? Dann sind Sie fertig."],
+      ["An sicherer Stelle anhalten", "Bleibt die Leuchte an, bremsen Sie frühzeitig mit sanftem Pedaldruck und parken Sie weit von der Fahrbahn entfernt."],
+      ["Bremsflüssigkeitsstand ablesen", "Lesen Sie bei geöffneter Haube den kleinen Behälter auf der {driverSide} Seite durch den Kunststoff ab. Nicht öffnen und nicht nachfüllen."],
+      ["Abschleppdienst rufen", "Fahren Sie nicht mit roter Bremswarnleuchte. Melden Sie den Flüssigkeitsstand und wie sich das Pedal anfühlt."]
+    ]},
+  "cel_blinking": {"t": "Blinkende Motorkontrollleuchte", "v": "Stopp. Eine blinkende Motorkontrollleuchte bedeutet aktive Zündaussetzer, die den Katalysator überhitzen und einen Brand auslösen können.", "si": "Immer. Fahren Sie nicht unter Last bis zur nächsten Ausfahrt weiter.",
+    "s": [
+      ["Sofort Gas wegnehmen", "Fuß vom Gas, Warnblinker an, und mit wenig Last an eine sichere Stelle fahren."],
+      ["Abstellen", "Parken, den Motor abstellen und stehen lassen. Nicht über trockenem Gras parken: Der Auspuff kann extrem heiß sein."],
+      ["Abschleppdienst rufen", "Sagen Sie: Motorkontrollleuchte blinkt, Motor hat Zündaussetzer. Den Tankdeckel festzuziehen behebt eine blinkende Leuchte nicht."]
+    ]},
+  "charging": {"t": "Warnung des Ladesystems", "v": "Stopp. Das Auto läuft mit einer sich entleerenden 12-V-Batterie und geht ohne Vorwarnung aus, samt Servolenkung und Licht.", "si": "Immer als Sofort-Stopp behandeln, wenn Lichter schwächer werden oder Anzeigen ausfallen.",
+    "s": [
+      ["Stromverbraucher abschalten", "Schalten Sie Klimaanlage, Sitzheizung, Heckscheibenheizung und Audio aus. Scheinwerfer nur anlassen, wenn es dunkel ist."],
+      ["Runter von der Straße", "Steuern Sie die erste sichere Haltemöglichkeit an, nicht Ihr Ziel. Stellen Sie erst ab, wenn Sie geparkt haben: Er springt vielleicht nicht wieder an."],
+      ["Ansehen, nicht anfassen", "Bei abgestelltem Motor dürfen Sie nach einer losen Batterieklemme oder einem gerissenen Riemen vorn am Motor schauen. Nicht hineingreifen."],
+      ["Hilfe rufen", "Sagen Sie: rote Batterieleuchte, Elektrik fällt aus. Starthilfe allein behebt keinen Ladefehler."]
+    ]},
+  "knocking": {"t": "Lautes Klopfen oder ein Knall", "v": "Stopp. Schweres mechanisches Klopfen bedeutet, dass Teile versagen. Jede weitere Sekunde Laufzeit vergrößert den Schaden.", "si": "Immer.",
+    "s": [
+      ["Sofort abstellen", "Warnblinker an, in Sicherheit rollen und abstellen. Nicht hochdrehen, um das Geräusch noch einmal zu hören."],
+      ["Aus der Entfernung unter das Auto schauen", "Prüfen Sie, ob Flüssigkeit ausläuft oder Teile herunterhängen. Kriechen Sie am Straßenrand nicht unter das Auto."],
+      ["Abschleppdienst rufen", "Beschreiben Sie das Geräusch (Klopfen, Schleifen, Knall) und wann es auftrat. Nicht wieder starten."],
+      ["Plateau-Abschleppwagen rufen", "Beschreiben Sie das Geräusch und wann es auftrat. Schalten Sie das Auto nicht wieder ein. Elektrische Antriebe müssen mit allen Rädern vom Boden abgeschleppt werden."]
+    ]},
+  "smoke": {"t": "Rauch oder Brandgeruch", "v": "Anhalten und aussteigen. Behandeln Sie jeden Rauch oder Brandgeruch als möglichen Brand.", "si": "Immer. Rufen Sie den Notruf, wenn Sie Flammen oder dichten Rauch sehen.",
+    "s": [
+      ["Anhalten und abstellen", "Warnblinker an, weit von der Fahrbahn weg, auf P schalten und abstellen."],
+      ["Alle raus und weg", "Lassen Sie alle Mitfahrenden auf der verkehrsabgewandten Seite aussteigen und gehen Sie mindestens 30 Meter gegen den Wind weg."],
+      ["Motorhaube nicht öffnen", "Das Öffnen führt einem Feuer Luft zu. Sehen Sie Flammen, rufen Sie den Notruf. Gehen Sie nicht zurück, um Sachen zu holen."],
+      ["Rettungskräften sagen, dass es elektrifiziert ist", "Sagen Sie deutlich, dass dies ein Hybrid- oder Elektro-Honda mit Hochvoltbatterie ist. Batteriebrände können sich erneut entzünden."],
+      ["Abschleppen organisieren", "Fahren Sie nicht, auch wenn der Geruch nachlässt. Melden Sie, woher der Rauch kam: Haube, Armaturenbrett oder ein Rad."]
+    ]},
+  "hv_warning": {"t": "Warnung des Hybrid-/EV-Antriebssystems", "v": "Stopp. Hochvoltfehler lassen sich niemals am Straßenrand beheben. Keine Abdeckungen öffnen und orange Kabel nicht berühren.", "si": "Immer.",
+    "s": [
+      ["Anhalten und ausschalten", "Warnblinker an, sicher parken, auf P schalten und das Auto vollständig ausschalten."],
+      ["Hände weg von allem Orangen", "Öffnen Sie nicht die Haube, um nachzuforschen. Orange Kabel, Inverter und Batteriegehäuse bleiben unberührt."],
+      ["Plateau-Abschleppwagen rufen", "Nennen Sie die genaue Meldung im Cockpit. Fordern Sie einen Plateau-Abschleppwagen an und sagen Sie, dass das Auto ein Hybrid oder Elektroauto ist."]
+    ]},
+  "ev_depleted": {"t": "Antriebsbatterie leer", "v": "Stopp. Eine leere Antriebsbatterie kann keine Starthilfe bekommen wie eine 12-V-Batterie. Das Auto muss auf einem Plateau-Abschleppwagen zu einer Ladesäule.", "si": "Immer. Lassen Sie niemanden das Auto mit den angetriebenen Rädern auf dem Boden abschleppen.",
+    "s": [
+      ["Auto sichern", "Warnblinker an. Auf P schalten und die Feststellbremse anziehen, solange noch 12-V-Strom da ist."],
+      ["Plateau-Abschleppwagen rufen", "Bitten Sie darum, zur nächsten funktionierenden Schnellladesäule gebracht zu werden. Sagen Sie, dass es ein batterieelektrisches Fahrzeug ist."],
+      ["Ladeanschluss finden", "Merken Sie sich beim Warten, wo der Ladeanschluss ist, damit das Laden bei der Ankunft sofort beginnen kann."]
+    ]},
+  "fuel_empty": {"t": "Kein Kraftstoff mehr", "v": "Vorsicht. Den richtigen Kraftstoff nachzufüllen ist sicher. Springt er danach trotzdem nicht an, hören Sie auf zu starten und rufen Sie Hilfe.", "dl": "Fahren Sie direkt zu einer Tankstelle und tanken Sie voll.", "si": "Er ging mit leuchtenden Warnleuchten aus, oder es riecht rund um das Auto nach Kraftstoff.",
+    "s": [
+      ["Bestätigen, dass es am Kraftstoff liegt", "Anzeige auf E, Reserveleuchte an und keine roten Warnleuchten vor dem Absterben. Andernfalls gehen Sie zurück und wählen das passende Symptom."],
+      ["Kraftstoff nachfüllen", "Füllen Sie mindestens 5 Liter (1,5 Gallonen) des Kraftstoffs ein, der innen an der Tankklappe steht. Tankstutzen ohne Deckel brauchen den Trichter aus dem Bordwerkzeug."],
+      ["Vorfördern, dann starten", "Schalten Sie die Zündung fünf Sekunden auf ON, dann AUS, dann wieder ON, bevor Sie starten. Nie länger als zehn Sekunden am Stück starten."]
+    ]},
+  "flat_tire": {"t": "Platter oder beschädigter Reifen", "v": "Vorsicht. Fahren Sie nicht auf einem platten Reifen. Notrad oder Dichtmittel-Set sind eine kurze, langsame Notlösung.", "dl": "Mit Notrad oder Dichtmittel: unter 80 km/h (50 mph), direkt zu einem Reifenhändler. Fahren Sie nachts nicht auf einen unbeleuchteten Seitenstreifen, um ein Rad zu wechseln; rufen Sie stattdessen Hilfe.", "si": "Die Reifenflanke ist aufgerissen, die Felge verbogen, oder Sie stehen auf einem schmalen Seitenstreifen neben schnellem Verkehr.",
+    "s": [
+      ["Auf festem, ebenem Grund anhalten", "Warnblinker an. Entfernen Sie sich so weit wie möglich vom Verkehr, auch wenn Sie dafür ein kurzes Stück langsam auf dem Platten rollen müssen."],
+      ["Schaden ansehen", "Ein Nagel in der Lauffläche lässt sich oft abdichten. Ein Schnitt oder eine Beule in der Flanke nicht: Dieser Reifen ist hinüber."],
+      ["Entscheiden: Notrad, Set oder Abschleppen", "Sind Sie sich beim Wagenheber nicht völlig sicher oder ist der Verkehr nah, rufen Sie die Pannenhilfe. Das ist die sichere Wahl, nicht die bequeme."]
+    ]},
+  "tpms": {"t": "Reifendruck-Warnleuchte", "v": "Vorsicht. Ist kein Reifen sichtbar platt, können Sie langsam zu einer Luftstation fahren.", "dl": "Unter 80 km/h (50 mph) bleiben und Autobahnen meiden, bis der Druck stimmt.", "si": "Ein Reifen sieht platt aus, die Lenkung zieht, oder Sie hören ein Poltern.",
+    "s": [
+      ["Ums Auto gehen", "Vergleichen Sie alle vier Reifen. Ein Reifen, der sich unten deutlich stärker ausbeult als die anderen, hat zu wenig Luft."],
+      ["Druckaufkleber finden", "Die richtigen Drücke stehen auf dem Aufkleber im Türrahmen der Fahrertür, nicht auf der Reifenflanke."],
+      ["Aufpumpen, dann neu kalibrieren", "Stellen Sie alle vier an der nächsten Luftstation ein. Bei vielen Hondas starten Sie danach die TPMS-Kalibrierung im Einstellungsmenü; die Leuchte erlischt nach etwas Fahrt."]
+    ]},
+  "drive_gently": {"t": "Vorsichtig in die Werkstatt fahren", "v": "Vorsicht. Das Auto bremst und lenkt noch, aber ein Sicherheitssystem ist ausgefallen. Fahren Sie, als wäre die Straße vereist.", "dl": "Nicht bei Regen oder dichtem Verkehr fahren. Doppelten Abstand halten und langsam durch Kurven fahren.", "si": "Die rote BRAKE-Leuchte kommt hinzu, oder das Pedal fühlt sich anders an.",
+    "s": [
+      ["Einmal neu starten", "Sicher parken, abstellen, 30 Sekunden warten und neu starten. Bleibt die Leuchte aus, war es vermutlich eine kurze Sensorstörung; erwähnen Sie es trotzdem bei der nächsten Wartung."],
+      ["Reifen ansehen", "Ein stark zu wenig aufgepumpter oder nicht passender Reifen kann ABS- und Stabilitätswarnungen auslösen."],
+      ["Direkt in eine Werkstatt fahren", "Bremsen Sie früh und sanft. Ohne das System können die Räder bei einer Notbremsung blockieren oder rutschen."]
+    ]},
+  "stop_and_call": {"t": "Anhalten und Hilfe rufen", "v": "Stopp. Dieser Fehler kann das Auto schwer beherrschbar machen oder teure Schäden verursachen. Am Straßenrand lässt er sich nicht beheben.", "si": "Immer.",
+    "s": [
+      ["An sicherer Stelle anhalten", "Warnblinker an. Langsam abbremsen und weit von der Fahrbahn entfernt parken."],
+      ["Einmal neu starten", "Abstellen, 30 Sekunden warten, neu starten. Kommt die Warnung wieder, lassen Sie das Auto ausgeschaltet."],
+      ["Abschleppdienst rufen", "Nennen Sie die genaue Leuchte oder Meldung und was das Auto gerade tat, als sie erschien."]
+    ]},
+  "book_mechanic": {"t": "Werkstatttermin buchen", "v": "Nur Werkstatt. Airbag-Stromkreise können auslösen, wenn man sie stört, daher werden am Straßenrand keine Sicherungen, Stecker oder Sitze angefasst.", "si": "Sie sind versucht, die SRS-Sicherung zu ziehen, um die Leuchte zu löschen. Tun Sie es nicht.",
+    "s": [
+      ["SRS-Sicherung in Ruhe lassen", "Ziehen oder tauschen Sie keine Airbag-Sicherung und stecken Sie keine gelben Stecker unter den Sitzen ab."],
+      ["Unter die Vordersitze schauen", "Schauen Sie, ohne etwas zu berühren, ob eine Flasche oder Tasche gegen die Kabel unter dem Sitz gedrückt ist. Erwähnen Sie es in der Werkstatt."],
+      ["Diagnose buchen", "Alle müssen angeschnallt sein. Buchen Sie den frühesten Termin; die Airbags lösen möglicherweise nicht aus, bis es behoben ist."]
+    ]},
+  "service_visit": {"t": "Planmäßige Wartung fällig", "v": "Vorsicht. Dies ist eine Wartungserinnerung, keine Panne. Fahren ist in Ordnung, aber buchen Sie die Arbeit bald.", "dl": "Für normales Fahren in Ordnung. Die Wartung buchen, bevor die Öl-Lebensdauer 0 % erreicht.", "si": "Neben dem Schraubenschlüssel erscheint eine rote Warnleuchte.",
+    "s": [
+      ["Vollständigen Code notieren", "Schreiben Sie den Buchstaben und jede Zahl neben dem Schraubenschlüssel auf, dazu die Öl-Lebensdauer in Prozent."],
+      ["Sehen, wo gearbeitet wird", "Der markierte Bereich am Auto ist das, was die Werkstatt bei diesem Punkt wartet. Nichts davon muss am Straßenrand erledigt werden."],
+      ["Wartung buchen", "Nennen Sie der Werkstatt den genauen Code. Sie setzt den Maintenance Minder zurück, sobald die Arbeit erledigt ist."]
+    ]}
+}

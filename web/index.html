@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="en" data-theme="carbon">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="doc.title">HondaCare 3D </title>
+  <meta name="description" data-i18n-attr="content:meta.desc"
+    content="Pick your Honda (1996–2026), find out what is safe to do at the roadside, and see where every part and fuse sits in 3D.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="build" content="local">
+  <meta name="theme-color" content="#09090b">
+  <link rel="icon" href="favicon.ico?v=6" sizes="32x32">
+  <link rel="icon" href="favicon.svg?v=6" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=6">
+  <link rel="manifest" href="manifest.json">
+  <script>
+    (function () {
+      try {
+        var t = null, at = 0, c = null;
+        try { t = localStorage.getItem('hondacare.theme'); at = +localStorage.getItem('hondacare.themeAt') || 0; } catch (e) { /* storage blocked */ }
+        if (!at && t && t !== 'carbon') at = 1; // chosen before choices were time-stamped
+        try { c = /(?:^|; )hc_theme=([a-z]+)\.(\d+)/.exec(document.cookie); } catch (e) { /* cookies blocked */ }
+        if (c && +c[2] > at) { t = c[1]; at = +c[2]; } // a newer choice made in another view of this site (a preview panel, another tab) wins
+        var localAt = at;
+        if (t === 'auto') { document.documentElement.setAttribute('data-theme-pref', 'auto'); t = matchMedia('(prefers-color-scheme: light)').matches ? 'paper' : 'carbon'; }
+        if (t === 'paper' || t === 'carbon' || t === 'night') document.documentElement.setAttribute('data-theme', t);
+        if (t === 'paper' || t === 'night') document.querySelector('meta[name="theme-color"]').content = t === 'paper' ? '#f4f4f5' : '#020a05';
+      } catch (e) { /* storage blocked: keep default */ }
+      // Ask the server straight away which mode was chosen last on this device (in a preview panel, say), and hold the page back
+      // until it answers, 0.7 s at the very most, so a new tab opens in that mode instead of switching a moment after it appears.
+      var root = document.documentElement;
+      try {
+        window.__modeTag = [screen.width, screen.height, Intl.DateTimeFormat().resolvedOptions().timeZone, navigator.language].join('|');
+        root.setAttribute('data-mode-wait', '');
+        window.__modePull = fetch('/api/mode?' + new URLSearchParams({ d: window.__modeTag }), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+        window.__modePull.then(function (got) { // applied right here, without waiting for the app's own script to load
+          try {
+            var m = got && got.pref, when = (got && +got.at) || 0;
+            if ((m === 'carbon' || m === 'paper' || m === 'night' || m === 'auto') && when > (localAt || 0) && root.hasAttribute('data-mode-wait')) {
+              var show = m === 'auto' ? (matchMedia('(prefers-color-scheme: light)').matches ? 'paper' : 'carbon') : m;
+              root.setAttribute('data-theme-pref', m); root.setAttribute('data-theme', show);
+              document.querySelector('meta[name="theme-color"]').content = show === 'paper' ? '#f4f4f5' : show === 'night' ? '#020a05' : '#09090b';
+              window.__modeAdopted = { pref: m, at: when };
+            }
+          } catch (e) { /* leave the mode as it is */ }
+          root.removeAttribute('data-mode-wait');
+        });
+        setTimeout(function () { root.removeAttribute('data-mode-wait'); }, 700);
+      } catch (e) { root.removeAttribute('data-mode-wait'); }
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="top">
+    <button type="button" class="brand" id="brandHome" data-i18n-attr="aria-label:brand.home"
+      aria-label="HondaCare 3D: back to the front page">
+      <svg class="brand-mark" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
+        <path data-logo="lid" fill-rule="evenodd"
+          d="M32 3 L54.9 16.2 L32 29.4 L9.1 16.2 Z M32 26.76 L50.32 16.2 L44.82 13.03 L32 20.42 L24.67 16.2 L37.5 8.81 L32 5.64 L13.68 16.2 Z" />
+        <path data-logo="body" fill-rule="evenodd"
+          d="M6.9 19 L32 33.5 L57.1 19 L57.1 46.5 L32 61 L6.9 46.5 Z M13 28 L13 45.5 L19.5 49.25 L19.5 43.75 L32 51 L44.5 43.75 L44.5 49.25 L51 45.5 L51 28 L44.5 31.75 L44.5 37.25 L32 44.5 L19.5 37.25 L19.5 31.75 Z" />
+      </svg>
+      <span class="brand-name">HondaCare <span class="mono">3D</span></span>
+    </button>
+    <div class="top-actions">
+      <nav class="top-nav" data-i18n-attr="aria-label:menu.title" aria-label="Menu">
+        <button type="button" class="btn" id="guideBtn" disabled data-i18n="hdr.guide">Car Safety Guide</button>
+        <button type="button" class="btn" id="handoffBtn" disabled><span><span data-i18n="hdr.handoff">Mechanic
+              Handoff</span> (<span id="handoffCount" class="mono">0</span>)</span></button>
+        <button type="button" class="btn" id="searchBtn" disabled data-i18n="hdr.search">Quick Search</button>
+      </nav>
+      <label class="sr-only" for="langSelect" data-i18n="hdr.lang">Language</label>
+      <select id="langSelect" class="lang-switch"></select>
+    </div>
+  </header>
+
+  <div class="rail">
+    <div class="vehicle-badge" id="vehicleBadge" data-locked="true">
+      <span class="vb-key mono" data-i18n="rail.vehicle">VEHICLE</span>
+      <span class="vb-val" id="vehicleBadgeText">Not selected yet</span>
+      <span class="hv-chip mono" id="hvChip" hidden></span>
+    </div>
+    <nav data-i18n-attr="aria-label:rail.navAria" aria-label="Triage wizard pages">
+      <ol class="wizard" id="wizard">
+        <li><button type="button" data-page="1"><span class="mono">01</span><span class="wl" data-i18n="wiz.1">Your
+              Honda</span></button></li>
+        <li><button type="button" data-page="2" disabled><span class="mono">02</span><span class="wl"
+              data-i18n="wiz.2">Situation</span></button></li>
+        <li><button type="button" data-page="3" disabled><span class="mono">03</span><span class="wl"
+              data-i18n="wiz.3">Details</span></button></li>
+        <li><button type="button" data-page="4" disabled><span class="mono">04</span><span class="wl"
+              data-i18n="wiz.4">3D Guide</span></button></li>
+        <li><button type="button" data-page="5" disabled><span class="mono">05</span><span class="wl"
+              data-i18n="wiz.5">Result</span></button></li>
+      </ol>
+    </nav>
+    <button type="button" class="mode-btn" id="themeToggle" aria-label="Switch to night vision"
+      title="Switch to night vision">
+      <svg class="mode-ico" viewBox="0 0 24 24" aria-hidden="true">
+        <g class="mode-sun">
+          <circle cx="12" cy="12" r="4.6" fill="currentColor" />
+          <path
+            d="M12 1.6v3.2M12 19.2v3.2M1.6 12h3.2M19.2 12h3.2M4.6 4.6l2.3 2.3M17.1 17.1l2.3 2.3M4.6 19.4l2.3-2.3M17.1 6.9l2.3-2.3"
+            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </g>
+        <path class="mode-moon" d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a8.6 8.6 0 1 0 11 11Z" fill="currentColor" />
+        <g class="mode-night">
+          <circle cx="12" cy="12" r="7" fill="none" stroke="currentColor" stroke-width="2" />
+          <path d="M12 1.6v4.6M12 17.8v4.6M1.6 12h4.6M17.8 12h4.6" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" />
+          <circle cx="12" cy="12" r="1.9" fill="currentColor" />
+        </g>
+      </svg>
+    </button>
+    <button type="button" class="menu-btn" id="menuBtn" aria-haspopup="dialog" aria-expanded="false"
+      aria-controls="menuDialog">
+      <svg class="menu-ico" viewBox="0 0 16 12" aria-hidden="true">
+        <path d="M0 1h16M0 6h16M0 11h16" fill="none" stroke="currentColor" stroke-width="2" />
+      </svg>
+      <span data-i18n="menu.title">Menu</span>
+      <span class="menu-count mono" id="menuCount" hidden></span>
+    </button>
+  </div>
+
+  <main id="main">
+    <p class="app-error" id="appError" role="alert" hidden></p>
+
+    <!-- FRONT PAGE -->
+    <section class="page home" id="homePage" aria-labelledby="homeTitle">
+      <div class="home-hero">
+        <div class="home-copy">
+          <p class="eyebrow mono" data-i18n="home.eyebrow">UNOFFICIAL ROADSIDE HELPER FOR HONDA OWNERS</p>
+          <h1 id="homeTitle" tabindex="-1" data-i18n="home.title">Know what's safe to do yourself, and when to stop.
+          </h1>
+          <p class="lede" data-i18n="home.lede">A warning light, a dead socket, a car that won't start: HondaCare 3D
+            turns it into one clear answer and shows every step on a 3D model of your exact Honda.</p>
+          <div class="home-cta">
+            <button type="button" class="btn primary btn-big" id="homeStart" data-i18n="home.start">Select my Honda
+              →</button>
+            <p class="home-stat mono" id="homeStat" hidden></p>
+          </div>
+        </div>
+        <div class="home-art card">
+          <div class="viewport home-viewport" aria-hidden="true">
+            <svg class="home-mark" viewBox="0 0 64 64">
+              <path class="hm-line hm-hex" pathLength="1"
+                d="M32 3 L57.1 17.5 L57.1 46.5 L32 61 L6.9 46.5 L6.9 17.5 Z" />
+              <path class="hm-line hm-roof" pathLength="1" d="M6.9 17.5 L32 32 L57.1 17.5" />
+              <path class="hm-line hm-edge" pathLength="1" d="M32 32 L32 61" />
+              <path class="hm-solid hm-lid" data-logo="lid" fill-rule="evenodd"
+                d="M32 3 L54.9 16.2 L32 29.4 L9.1 16.2 Z M32 26.76 L50.32 16.2 L44.82 13.03 L32 20.42 L24.67 16.2 L37.5 8.81 L32 5.64 L13.68 16.2 Z" />
+              <path class="hm-solid hm-body" data-logo="body" fill-rule="evenodd"
+                d="M6.9 19 L32 33.5 L57.1 19 L57.1 46.5 L32 61 L6.9 46.5 Z M13 28 L13 45.5 L19.5 49.25 L19.5 43.75 L32 51 L44.5 43.75 L44.5 49.25 L51 45.5 L51 28 L44.5 31.75 L44.5 37.25 L32 44.5 L19.5 37.25 L19.5 31.75 Z" />
+            </svg>
+          </div>
+          <div class="home-tiers">
+            <p class="legend-title mono" data-i18n="home.tiers">EVERY ANSWER IS ONE OF THREE</p>
+            <div class="home-tier-row">
+              <span class="tier sev-safe"><span class="g" aria-hidden="true">✓</span><span
+                  data-i18n="tier.DIY_NOW.short">SAFE</span></span>
+              <span class="tier sev-caution"><span class="g" aria-hidden="true">!</span><span
+                  data-i18n="tier.TEMP_GET_HOME.short">CAUTION</span></span>
+              <span class="tier sev-stop"><span class="g" aria-hidden="true">✕</span><span
+                  data-i18n="tier.MECHANIC_ONLY.short">STOP</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="home-steps">
+        <p class="legend-title mono" data-i18n="home.how">HOW IT WORKS</p>
+        <ol>
+          <li><span class="hs-num mono" aria-hidden="true">01</span>
+            <h2 data-i18n="home.s1.title">Pick your Honda</h2>
+            <p data-i18n="home.s1.text">Year first, then model. Only the cars built that year are offered.</p>
+          </li>
+          <li><span class="hs-num mono" aria-hidden="true">02</span>
+            <h2 data-i18n="home.s2.title">Say what's wrong</h2>
+            <p data-i18n="home.s2.text">Plain-English cards and a sound matcher. No part names needed.</p>
+          </li>
+          <li><span class="hs-num mono" aria-hidden="true">03</span>
+            <h2 data-i18n="home.s3.title">Follow safe steps in 3D</h2>
+            <p data-i18n="home.s3.text">Each step points at the part on your car and carries a verdict: safe, caution or
+              stop.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PAGE 1 -->
+    <section class="page" id="page1" aria-labelledby="p1Title" hidden>
+      <div class="page-head">
+        <p class="eyebrow mono">01 / 05</p>
+        <h1 id="p1Title" tabindex="-1" data-i18n="p1.title">Your Honda</h1>
+        <p class="lede" data-i18n="p1.lede">Lock in the exact car first. Every warning, fuse location and 3D view after
+          this is built for that one vehicle.</p>
+      </div>
+      <div class="p1-grid">
+        <form class="lock-form card" id="lockForm" novalidate>
+          <div class="field" id="yearField">
+            <label for="yearSelect"><span class="num mono">1</span><span data-i18n="f.year">Model year</span></label>
+            <select id="yearSelect" class="mono">
+              <option value="" data-i18n="opt.year">-- Select Model Year --</option>
+            </select>
+          </div>
+          <div class="field" id="modelField" hidden>
+            <label for="modelSelect"><span class="num mono">2</span><span data-i18n="f.model">Model</span></label>
+            <select id="modelSelect">
+              <option value="">-- Select Model --</option>
+            </select>
+          </div>
+          <div class="field" id="variantField" hidden>
+            <label for="variantSelect"><span class="num mono">3</span><span data-i18n="f.variant">Engine /
+                Powertrain</span></label>
+            <select id="variantSelect"></select>
+          </div>
+          <fieldset class="field" id="driveSideField" hidden>
+            <legend><span class="num mono">4</span><span data-i18n="f.side">Steering side</span></legend>
+            <div class="seg seg-wide" id="driveSideSeg">
+              <button type="button" data-side="LHD" aria-pressed="true"><span class="mono">LHD</span> <span
+                  data-i18n="side.lhd">wheel on the left</span></button>
+              <button type="button" data-side="RHD" aria-pressed="false"><span class="mono">RHD</span> <span
+                  data-i18n="side.rhd">wheel on the right</span></button>
+            </div>
+          </fieldset>
+          <p class="status mono" id="lockStatus" role="status" aria-live="polite"></p>
+          <div class="gen-summary" id="genSummary" hidden></div>
+        </form>
+
+        <div class="preview card">
+          <div class="viewport viewport-preview">
+            <canvas id="previewCanvas" role="img" data-i18n-attr="aria-label:preview.aria"
+              aria-label="3D wireframe preview of the selected Honda"></canvas>
+            <p class="viewport-empty mono" id="previewEmpty" data-i18n="preview.empty">NO VEHICLE LOADED</p>
+          </div>
+          <p class="preview-cap mono" id="previewCap"></p>
+        </div>
+      </div>
+
+      <div class="paths" id="pathCards" hidden>
+        <h2 id="pathQuestion"></h2>
+        <div class="path-grid">
+          <button type="button" class="path primary" id="pathFix">
+            <span class="path-title" data-i18n="path.fix.title">Fix / Check My Car →</span>
+            <span class="path-sub" data-i18n="path.fix.sub">Something is wrong right now. Five short pages from symptom
+              to a safe next step.</span>
+          </button>
+          <button type="button" class="path" id="pathGuide">
+            <span class="path-title" data-i18n="path.guide.title">Car Safety Guide →</span>
+            <span class="path-sub" data-i18n="path.guide.sub">Nothing is wrong. Look up warning lights, why cars stop,
+              under-hood checks and service codes.</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="legend" data-i18n-attr="aria-label:legend.aria" aria-label="How safety levels are shown">
+        <p class="legend-title mono" data-i18n="legend.title">HOW TO READ THIS APP</p>
+        <ul>
+          <li><span class="tier sev-safe"><span class="g">✓</span><span
+                data-i18n="tier.DIY_NOW.short">SAFE</span></span> <span data-i18n="legend.safe">Solid border. Zero-risk,
+              do it now.</span></li>
+          <li><span class="tier sev-caution"><span class="g">!</span><span
+                data-i18n="tier.TEMP_GET_HOME.short">CAUTION</span></span> <span data-i18n="legend.caution">Dashed
+              border. A look or one exact-amp fuse swap, then get home.</span></li>
+          <li><span class="tier sev-stop"><span class="g">✕</span><span
+                data-i18n="tier.MECHANIC_ONLY.short">STOP</span></span> <span data-i18n="legend.stop">Double border.
+              Mechanic only. Cool visual check at most.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PAGE 2 -->
+    <section class="page" id="page2" aria-labelledby="p2Title" hidden>
+      <div class="page-head">
+        <p class="eyebrow mono">02 / 05</p>
+        <h1 id="p2Title" tabindex="-1" data-i18n="p2.title">Identify the situation</h1>
+        <p class="lede" data-i18n="p2.lede">Pick the card that sounds most like what is happening. Plain English, no
+          part names needed.</p>
+      </div>
+      <div class="situations" id="situationCards"></div>
+      <div class="page-nav"><button type="button" class="btn" data-go="1" data-i18n="nav.changeVehicle">← Change
+          vehicle</button></div>
+    </section>
+
+    <!-- PAGE 3 -->
+    <section class="page" id="page3" aria-labelledby="p3Title" hidden>
+      <div class="page-head">
+        <p class="eyebrow mono">03 / 05</p>
+        <h1 id="p3Title" tabindex="-1">Specific details</h1>
+        <p class="lede" id="p3Lede">Choose the closest match to get a safety verdict.</p>
+      </div>
+      <div class="p3-grid">
+        <div class="p3-options">
+          <div class="matcher card" id="matcher" hidden>
+            <div class="matcher-head">
+              <h2 data-i18n="matcher.title">Sound / behaviour matcher</h2>
+              <button type="button" class="btn btn-small" id="soundToggle" aria-pressed="false"></button>
+            </div>
+            <p class="matcher-intro" id="matcherIntro"></p>
+            <div class="cadence" id="cadence" aria-hidden="true">
+              <div class="cadence-lamp" id="cadenceLamp"></div>
+              <div class="cadence-strip" id="cadenceStrip"></div>
+              <span class="cadence-label mono" id="cadenceLabel"></span>
+            </div>
+          </div>
+          <div class="options" id="optionList" role="radiogroup" aria-labelledby="p3Title"></div>
+          <p class="empty" id="p3Empty" hidden data-i18n="p3.empty">Pick a situation on page 2 first.</p>
+        </div>
+        <aside class="p3-verdict">
+          <div class="verdict" id="verdictBox" aria-live="polite"></div>
+          <div class="verdict-actions">
+            <button type="button" class="btn primary" id="open3d" disabled data-i18n="btn.open3d">Open 3D Guided Helper
+              →</button>
+            <button type="button" class="btn" id="openText" disabled data-i18n="btn.openText">View Text / 2D Steps
+              Only</button>
+          </div>
+          <div class="nearby card" id="nearby3" hidden></div>
+        </aside>
+      </div>
+      <div class="page-nav"><button type="button" class="btn" data-go="2" data-i18n="nav.diffSituation">← Different
+          situation</button></div>
+    </section>
+
+    <!-- PAGE 4 -->
+    <section class="page" id="page4" aria-labelledby="p4Title" hidden>
+      <div class="page-head page-head-row">
+        <div>
+          <p class="eyebrow mono">04 / 05</p>
+          <h1 id="p4Title" tabindex="-1">3D guide</h1>
+        </div>
+        <div class="head-tools">
+          <button type="button" class="btn btn-small" id="backToGuide" hidden data-i18n="nav.backGuide">← Back to Car
+            Safety Guide</button>
+          <div class="seg" role="group" data-i18n-attr="aria-label:view.aria" aria-label="View mode">
+            <button type="button" id="view3d" aria-pressed="true" data-i18n="view.3d">3D Mode</button>
+            <button type="button" id="viewText" aria-pressed="false" data-i18n="view.text">Text / 2D Mode</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="workspace" id="workspace" data-view="3d">
+        <div class="ws-left">
+          <div class="viewer card" id="viewerPanel">
+            <div class="viewer-bar">
+              <span class="bar-label mono" data-i18n="cam.label">CAMERA</span>
+              <div class="seg seg-scroll" id="camPresets" role="group" data-i18n-attr="aria-label:cam.aria"
+                aria-label="Camera presets">
+                <button type="button" data-cam="overview" aria-pressed="true" data-i18n="cam.overview">Overview</button>
+                <button type="button" data-cam="hood" aria-pressed="false" data-i18n="cam.hood">Under Hood</button>
+                <button type="button" data-cam="cabin" aria-pressed="false" data-i18n="cam.cabin">Cabin
+                  Footwell</button>
+                <button type="button" data-cam="rear" aria-pressed="false" data-i18n="cam.rear">Rear/Fuel</button>
+              </div>
+            </div>
+            <div class="viewport" id="viewport">
+              <canvas id="carCanvas" role="img" data-i18n-attr="aria-label:canvas.aria"
+                aria-label="Interactive 3D wireframe of your Honda. Use the camera buttons and the part list below as keyboard alternatives."></canvas>
+              <div class="hud mono" id="hud" hidden></div>
+              <p class="viewport-hint mono" data-i18n="view.hint">DRAG ORBIT · WHEEL ZOOM · DOUBLE-CLICK RESET</p>
+              <div class="zoom-btns">
+                <button type="button" class="btn btn-icon mono" id="zoomOut" data-i18n-attr="aria-label:zoom.out"
+                  aria-label="Zoom out">−</button>
+                <button type="button" class="btn btn-icon mono" id="zoomIn" data-i18n-attr="aria-label:zoom.in"
+                  aria-label="Zoom in">+</button>
+                <button type="button" class="btn btn-icon mono" id="zoomReset" data-i18n-attr="aria-label:zoom.reset"
+                  aria-label="Reset view">⟲</button>
+                <button type="button" class="btn btn-icon mono" id="rebuildBtn"
+                  data-i18n-attr="aria-label:build.replay;title:build.replay" aria-label="Replay the build animation"
+                  title="Replay the build animation">▶</button>
+              </div>
+            </div>
+            <div class="viewer-controls">
+              <label class="bar-label mono" for="cutaway" data-i18n="cut.label">X-RAY CUTAWAY</label>
+              <input type="range" id="cutaway" min="0" max="100" step="1" value="45">
+              <output class="mono" id="cutawayValue" for="cutaway">45%</output>
+              <div class="seg" id="cutPresets" role="group" data-i18n-attr="aria-label:cut.aria"
+                aria-label="Cutaway presets">
+                <button type="button" data-cut="0" aria-pressed="false" data-i18n="cut.full">Full</button>
+                <button type="button" data-cut="60" aria-pressed="false" data-i18n="cut.xray">X-Ray</button>
+                <button type="button" data-cut="100" aria-pressed="false" data-i18n="cut.parts">Parts Only</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-panel card" id="textPanel" hidden>
+            <h2 data-i18n="text.title">All steps, text only</h2>
+            <ol class="text-steps" id="textSteps"></ol>
+            <div id="textBoxInfo"></div>
+          </div>
+
+          <div class="explore card">
+            <div class="explore-head">
+              <h2 data-i18n="explore.title">Free Explore</h2>
+              <p class="mono" id="exploreCount"></p>
+            </div>
+            <div class="part-bar" id="partBar" role="group" data-i18n-attr="aria-label:explore.aria"
+              aria-label="Parts on this vehicle"></div>
+            <div class="part-info" id="partInfo" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="ws-right">
+          <div class="verdict verdict-mini" id="verdictMini"></div>
+
+          <div class="step-card card" id="stepCard">
+            <div class="step-top">
+              <span class="step-counter mono" id="stepCounter"></span>
+              <span class="step-keys mono" aria-hidden="true" data-i18n="step.keys">← → keys</span>
+            </div>
+            <h2 id="stepTitle"></h2>
+            <p id="stepText"></p>
+            <div class="step-meta" id="stepMeta"></div>
+            <button type="button" class="btn check" id="stepCheck" aria-pressed="false" hidden></button>
+            <div class="step-nav">
+              <button type="button" class="btn" id="stepPrev" disabled data-i18n="step.prev">← Prev</button>
+              <button type="button" class="btn primary" id="stepNext" disabled data-i18n="step.next">Next →</button>
+            </div>
+          </div>
+
+          <div class="nearby card" id="nearby4" hidden></div>
+
+          <div class="fuse-panel card" id="fusePanel">
+            <div class="fuse-head">
+              <h2 data-i18n="fuse.title">Fuse tray</h2>
+              <div class="seg" id="fuseTabs" role="group" data-i18n-attr="aria-label:fuse.aria" aria-label="Fuse box">
+                <button type="button" data-box="ENGINE_BAY" aria-pressed="true" data-i18n="fuse.engine">Engine
+                  Bay</button>
+                <button type="button" data-box="CABIN_MICU" aria-pressed="false" data-i18n="fuse.cabin">Cabin
+                  MICU</button>
+              </div>
+            </div>
+            <p class="fuse-loc" id="fuseLocation"></p>
+            <div class="fuse-stage" id="fuseStage">
+              <canvas id="fuseCanvas" tabindex="0" role="application" data-i18n-attr="aria-label:fuse.canvasAria"
+                aria-label="3D fuse tray. Arrow keys move between fuses, Enter selects."></canvas>
+              <div class="hud mono" id="fuseHud" hidden></div>
+            </div>
+            <div class="fuse-grid2d" id="fuseGrid2d" hidden></div>
+            <p class="fuse-note" data-i18n="fuse.note">Representative layout for this generation. The diagram on your
+              fuse box lid is the authority: match the circuit name, not just the slot number.</p>
+            <p class="sr-only" id="fuseLive" aria-live="polite"></p>
+            <div class="comparator" id="comparator" hidden></div>
+          </div>
+
+          <div class="solved card" id="solvedCard">
+            <h2 id="solvedQuestion"></h2>
+            <div class="solved-btns">
+              <button type="button" class="btn primary" id="solvedYes" data-i18n="solved.yes">Yes</button>
+              <button type="button" class="btn" id="solvedNo" data-i18n="solved.no">No</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 5 -->
+    <section class="page" id="page5" aria-labelledby="p5Title" hidden>
+      <div class="page-head">
+        <p class="eyebrow mono">05 / 05</p>
+        <h1 id="p5Title" tabindex="-1" data-i18n="p5.title">Result &amp; mechanic handoff</h1>
+      </div>
+      <div class="p5-grid">
+        <div class="p5-left">
+          <div class="verdict" id="outcome"></div>
+          <div class="nearby card" id="nearby5" hidden></div>
+        </div>
+        <div class="report card">
+          <div class="report-head">
+            <h2 data-i18n="rep.heading">Mechanic Handoff Report</h2>
+            <div class="report-actions">
+              <span class="mono copy-status" id="copyStatus" role="status" aria-live="polite"></span>
+              <button type="button" class="btn primary" id="copyReport" data-i18n="btn.copy">Copy report</button>
+            </div>
+          </div>
+          <label class="sr-only" for="reportText" data-i18n="rep.aria">Plain-text mechanic handoff report</label>
+          <textarea id="reportText" class="mono" readonly rows="18" spellcheck="false"></textarea>
+        </div>
+      </div>
+      <div class="page-nav">
+        <button type="button" class="btn" data-go="4" data-i18n="nav.backSteps">← Back to steps</button>
+        <button type="button" class="btn" id="anotherIssue" data-i18n="nav.another">Check something else</button>
+        <button type="button" class="btn" id="startOver" data-i18n="nav.startOver">Start over with a different
+          car</button>
+      </div>
+    </section>
+
+    <!-- CAR SAFETY GUIDE -->
+    <section class="page" id="guidePage" aria-labelledby="guideTitle" hidden>
+      <div class="page-head">
+        <p class="eyebrow mono" data-i18n="guide.eyebrow">REFERENCE MODE</p>
+        <h1 id="guideTitle" tabindex="-1" data-i18n="hdr.guide">Car Safety Guide</h1>
+        <p class="lede" id="guideLede"></p>
+      </div>
+      <div class="tabs" role="tablist" data-i18n-attr="aria-label:guide.tabsAria" aria-label="Guide sections"
+        id="guideTabs">
+        <button type="button" role="tab" id="tabbtn-lights" data-tab="lights" aria-controls="tab-lights"
+          aria-selected="true" data-i18n="tab.lights">Warning Lights</button>
+        <button type="button" role="tab" id="tabbtn-stops" data-tab="stops" aria-controls="tab-stops"
+          aria-selected="false" tabindex="-1" data-i18n="tab.stops">Why Cars Stop</button>
+        <button type="button" role="tab" id="tabbtn-hood" data-tab="hood" aria-controls="tab-hood" aria-selected="false"
+          tabindex="-1" data-i18n="tab.hood">Under-Hood Checks</button>
+        <button type="button" role="tab" id="tabbtn-minder" data-tab="minder" aria-controls="tab-minder"
+          aria-selected="false" tabindex="-1" data-i18n="tab.minder">Maintenance Minder Decoder</button>
+      </div>
+      <div class="tab-panel" role="tabpanel" id="tab-lights" aria-labelledby="tabbtn-lights" tabindex="0"></div>
+      <div class="tab-panel" role="tabpanel" id="tab-stops" aria-labelledby="tabbtn-stops" tabindex="0" hidden></div>
+      <div class="tab-panel" role="tabpanel" id="tab-hood" aria-labelledby="tabbtn-hood" tabindex="0" hidden></div>
+      <div class="tab-panel" role="tabpanel" id="tab-minder" aria-labelledby="tabbtn-minder" tabindex="0" hidden>
+        <div class="minder card">
+          <label for="minderInput" data-i18n="minder.label">Code shown next to the wrench</label>
+          <p class="field-hint" id="minderHint"></p>
+          <input id="minderInput" class="mono" type="text" inputmode="text" autocomplete="off"
+            autocapitalize="characters" spellcheck="false" maxlength="8" placeholder="B12"
+            aria-describedby="minderHint">
+          <div class="minder-quick">
+            <span class="mono" data-i18n="minder.try">TRY</span>
+            <button type="button" class="btn btn-small mono" data-minder="B12">B12</button>
+            <button type="button" class="btn btn-small mono" data-minder="A137">A137</button>
+            <button type="button" class="btn btn-small mono" data-minder="A1">A1</button>
+          </div>
+        </div>
+        <div class="minder-out" id="minderOutput" aria-live="polite"></div>
+      </div>
+      <div class="page-nav"><button type="button" class="btn" data-go="1" data-i18n="nav.backHonda">← Back to Your
+          Honda</button></div>
+    </section>
+  </main>
+
+  <p class="sr-only" id="nearbyLive" role="status" aria-live="polite"></p>
+
+  <div class="update-bar" id="updateBar" role="status" hidden>
+    <span data-i18n="update.text">A newer version of this site is available.</span>
+    <button type="button" class="btn btn-small primary" id="updateReload" data-i18n="update.btn">Reload</button>
+  </div>
+
+  <dialog id="downloadDialog" aria-labelledby="downloadTitle">
+    <div class="dlg-head">
+      <h2 id="downloadTitle" data-i18n="dl.title">Download the project</h2>
+      <button type="button" class="btn btn-small" data-close><span data-i18n="dlg.close">Close</span> <span
+          class="mono">Esc</span></button>
+    </div>
+    <p class="dlg-scope" data-i18n="dl.lede">The whole project as one ZIP file, ready to upload to GitHub. This
+      deployment's database keys are not in it.</p>
+    <p class="dl-file mono" id="downloadFile">hondacare-3d.zip</p>
+    <a class="btn primary btn-big" id="downloadGet" href="download/hondacare-3d.zip" download="hondacare-3d.zip"
+      data-i18n="dl.get">Download ZIP</a>
+    <div class="dl-missing" id="downloadMissing" hidden>
+      <p data-i18n="dl.missing">This copy of the site has no ZIP yet. Create it by running:</p>
+      <p class="mono">python3 scripts/package_zip.py</p>
+    </div>
+    <p class="dl-frame" id="downloadFrameNote" hidden data-i18n="dl.frame">This page is showing inside a preview frame,
+      and preview frames often block downloads. If nothing was saved, open this site in its own browser tab and press
+      the button again, or copy the link below and paste it into a new tab.</p>
+    <div class="dl-link">
+      <label class="mono" for="downloadLink" data-i18n="nb.frame.label">LINK TO COPY</label>
+      <input type="text" class="mono" id="downloadLink" readonly>
+      <button type="button" class="btn btn-small" id="downloadCopy" data-i18n="nb.frame.copy">Copy link</button>
+      <span class="mono copy-status" id="downloadCopyStatus" role="status" aria-live="polite"></span>
+    </div>
+  </dialog>
+
+  <dialog id="menuDialog" class="drawer" aria-labelledby="menuTitle">
+    <div class="dlg-head">
+      <h2 id="menuTitle" data-i18n="menu.title">Menu</h2>
+      <button type="button" class="btn btn-small" data-close><span data-i18n="dlg.close">Close</span> <span
+          class="mono">Esc</span></button>
+    </div>
+    <div class="menu-scroll">
+      <div class="menu-car" id="menuCar" data-locked="true">
+        <span class="vb-key mono" data-i18n="rail.vehicle">VEHICLE</span>
+        <span class="menu-car-name" id="menuCarName"></span>
+        <button type="button" class="btn btn-small" id="menuCarBtn" data-menu="page" data-goto="1"></button>
+      </div>
+      <p class="menu-lock" id="menuLock" data-i18n="menu.lock">Choose your Honda first to unlock the rest of the menu.
+      </p>
+      <nav class="menu-nav" id="menuNav" data-i18n-attr="aria-label:menu.title" aria-label="Menu">
+        <button type="button" class="menu-item" data-menu="home"><span class="mi-num mono"
+            aria-hidden="true">00</span><span data-i18n="menu.home">Home</span></button>
+        <p class="menu-kicker mono" data-i18n="menu.fix">Fix / Check My Car</p>
+        <button type="button" class="menu-item" data-menu="page" data-goto="1"><span class="mi-num mono"
+            aria-hidden="true">01</span><span data-i18n="wiz.1">Your Honda</span></button>
+        <button type="button" class="menu-item" data-menu="page" data-goto="2"><span class="mi-num mono"
+            aria-hidden="true">02</span><span data-i18n="wiz.2">Situation</span></button>
+        <button type="button" class="menu-item" data-menu="page" data-goto="3"><span class="mi-num mono"
+            aria-hidden="true">03</span><span data-i18n="wiz.3">Details</span></button>
+        <button type="button" class="menu-item" data-menu="page" data-goto="4"><span class="mi-num mono"
+            aria-hidden="true">04</span><span data-i18n="wiz.4">3D Guide</span></button>
+        <button type="button" class="menu-item" data-menu="page" data-goto="5"><span class="mi-num mono"
+            aria-hidden="true">05</span><span data-i18n="wiz.5">Result</span></button>
+        <p class="menu-kicker mono" data-i18n="hdr.guide">Car Safety Guide</p>
+        <button type="button" class="menu-item" data-menu="guide" data-goto="lights"><span class="mi-num mono"
+            aria-hidden="true">→</span><span data-i18n="tab.lights">Warning Lights</span></button>
+        <button type="button" class="menu-item" data-menu="guide" data-goto="stops"><span class="mi-num mono"
+            aria-hidden="true">→</span><span data-i18n="tab.stops">Why Cars Stop</span></button>
+        <button type="button" class="menu-item" data-menu="guide" data-goto="hood"><span class="mi-num mono"
+            aria-hidden="true">→</span><span data-i18n="tab.hood">Under-Hood Checks</span></button>
+        <button type="button" class="menu-item" data-menu="guide" data-goto="minder"><span class="mi-num mono"
+            aria-hidden="true">→</span><span data-i18n="tab.minder">Maintenance Minder Decoder</span></button>
+        <p class="menu-kicker mono" data-i18n="menu.tools">Tools</p>
+        <button type="button" class="menu-item" data-menu="search"><span class="mi-num mono"
+            aria-hidden="true">?</span><span data-i18n="hdr.search">Quick Search</span></button>
+        <button type="button" class="menu-item" data-menu="handoff"><span class="mi-num mono" aria-hidden="true"
+            id="menuHandoffCount">0</span><span data-i18n="hdr.handoff">Mechanic Handoff</span></button>
+        <button type="button" class="menu-item" data-menu="credits"><span class="mi-num mono"
+            aria-hidden="true">©</span><span data-i18n="cr.btn">Credits</span></button>
+        <button type="button" class="menu-item" data-menu="download"><span class="mi-num mono"
+            aria-hidden="true">↓</span><span data-i18n="dl.btn">Download project (ZIP)</span></button>
+      </nav>
+      <p class="menu-kicker mono" data-i18n="menu.display">Display</p>
+      <div class="seg theme-switch" role="group" data-i18n-attr="aria-label:hdr.themeAria" aria-label="Colour theme">
+        <button type="button" data-theme-set="carbon" aria-pressed="true"><svg class="th-ico" viewBox="0 0 16 16"
+            aria-hidden="true">
+            <path d="M13.6 10.2A6 6 0 0 1 5.8 2.4a6 6 0 1 0 7.8 7.8Z" fill="currentColor" />
+          </svg><span data-i18n="theme.dark">Dark mode</span></button>
+        <button type="button" data-theme-set="paper" aria-pressed="false"><svg class="th-ico" viewBox="0 0 16 16"
+            aria-hidden="true">
+            <circle cx="8" cy="8" r="3.2" fill="currentColor" />
+            <path
+              d="M8 .8v2.2M8 13v2.2M.8 8H3M13 8h2.2M2.9 2.9l1.6 1.6M11.5 11.5l1.6 1.6M2.9 13.1l1.6-1.6M11.5 4.5l1.6-1.6"
+              fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg><span data-i18n="theme.light">Light mode</span></button>
+        <button type="button" data-theme-set="night" aria-pressed="false"><svg class="th-ico" viewBox="0 0 16 16"
+            aria-hidden="true">
+            <circle cx="8" cy="8" r="4.8" fill="none" stroke="currentColor" stroke-width="1.5" />
+            <path d="M8 .8v3.2M8 12v3.2M.8 8H4M12 8h3.2" fill="none" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" />
+            <circle cx="8" cy="8" r="1.3" fill="currentColor" />
+          </svg><span data-i18n="theme.night">Night vision</span></button>
+      </div>
+      <button type="button" class="theme-auto" data-theme-set="auto" aria-pressed="false"
+        aria-describedby="themeAutoHint">
+        <span class="ta-box" aria-hidden="true"></span><svg class="th-ico" viewBox="0 0 16 16" aria-hidden="true">
+          <circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5" />
+          <path d="M8 1.8a6.2 6.2 0 0 1 0 12.4Z" fill="currentColor" />
+        </svg><span data-i18n="theme.auto">Match device</span>
+      </button>
+      <p class="theme-hint" id="themeAutoHint" data-i18n="theme.autoHint">Follows your phone or computer's own light /
+        dark setting.</p>
+    </div>
+  </dialog>
+
+  <dialog id="searchDialog" aria-labelledby="searchTitle">
+    <div class="dlg-head">
+      <h2 id="searchTitle" data-i18n="hdr.search">Quick Search</h2>
+      <button type="button" class="btn btn-small" data-close><span data-i18n="dlg.close">Close</span> <span
+          class="mono">Esc</span></button>
+    </div>
+    <p class="dlg-scope mono" id="searchScope"></p>
+    <label class="sr-only" for="searchInput" data-i18n="search.aria">Search fuses and warning lights for this
+      vehicle</label>
+    <input id="searchInput" type="search" data-i18n-attr="placeholder:search.ph"
+      placeholder="Try: wiper, 20A, socket, oil" autocomplete="off" spellcheck="false">
+    <div class="search-results" id="searchResults" aria-live="polite"></div>
+  </dialog>
+
+  <dialog id="handoffDialog" aria-labelledby="handoffTitle">
+    <div class="dlg-head">
+      <h2 id="handoffTitle" data-i18n="hdr.handoff">Mechanic Handoff</h2>
+      <button type="button" class="btn btn-small" data-close><span data-i18n="dlg.close">Close</span> <span
+          class="mono">Esc</span></button>
+    </div>
+    <p class="dlg-scope" data-i18n="handoff.scope">Everything you have checked off so far, ready to read out or paste to
+      a mechanic.</p>
+    <label class="sr-only" for="handoffText" data-i18n="rep.aria">Plain-text mechanic handoff report</label>
+    <textarea id="handoffText" class="mono" readonly rows="16" spellcheck="false"></textarea>
+    <div class="dlg-foot">
+      <span class="mono copy-status" id="handoffCopyStatus" role="status" aria-live="polite"></span>
+      <button type="button" class="btn primary" id="handoffCopy" data-i18n="btn.copy">Copy report</button>
+    </div>
+  </dialog>
+
+  <dialog id="creditsDialog" aria-labelledby="creditsTitle">
+    <div class="dlg-head">
+      <h2 id="creditsTitle" data-i18n="cr.title">Credits</h2>
+      <button type="button" class="btn btn-small" data-close><span data-i18n="dlg.close">Close</span> <span
+          class="mono">Esc</span></button>
+    </div>
+    <p class="dlg-scope" data-i18n="cr.lede">Who made HondaCare 3D, and what it was made with.</p>
+    <div class="cr-scroll">
+      <h3 class="cr-group" data-i18n="cr.group.maker">Who made it</h3>
+      <dl class="credits">
+        <div class="cr-row" data-credit="made">
+          <dt data-i18n="cr.made.k">Made by</dt>
+          <dd>
+            <strong class="cr-name" id="creditName">Hridhay S Vasan</strong>
+            <ul class="cr-list" data-i18n-list="cr.made.v">
+              <li>Idea, direction, testing and every design decision.</li>
+              <li>HondaCare 3D is a portfolio project.</li>
+            </ul>
+          </dd>
+        </div>
+        <div class="cr-row" data-credit="about">
+          <dt data-i18n="cr.about.k">About</dt>
+          <dd>
+            <ul class="cr-list" data-i18n-list="cr.about.v">
+              <li>B.Tech student in Computer Science (AI &amp; ML) at Vellore Institute of Technology, Bhopal, expected
+                to graduate in 2027.</li>
+              <li>Works in machine learning, data science and data analytics.</li>
+              <li>Based in Bhilai, Chhattisgarh, India.</li>
+            </ul>
+          </dd>
+        </div>
+        <div class="cr-row" data-credit="exp">
+          <dt data-i18n="cr.exp.k">Experience</dt>
+          <dd>
+            <ul class="cr-list" data-i18n-list="cr.exp.v">
+              <li>AI/ML Research Intern at ADRIN, Department of Space, Government of India (Jul–Sep 2026).</li>
+              <li>Benchmarked detection and tracking models for RecognizeLIVE, a cross-camera person re-identification
+                system.</li>
+              <li>The comparison led to replacing the baseline model, cutting compute cost 18x with no loss in accuracy.
+              </li>
+            </ul>
+          </dd>
+        </div>
+        <div class="cr-row" data-credit="proj">
+          <dt data-i18n="cr.proj.k">Other projects</dt>
+          <dd>
+            <ul class="cr-list" data-i18n-list="cr.proj.v">
+              <li>StockPilot (2024–present): a stock prediction engine with LSTM forecasting and a FastAPI data
+                pipeline.</li>
+              <li>Pillars of the Economy (2025): an economic data dashboard built with Pandas, NumPy and Tableau.</li>
+            </ul>
+          </dd>
+        </div>
+        <div class="cr-row" data-credit="skills">
+          <dt data-i18n="cr.skills.k">Skills</dt>
+          <dd>
+            <ul class="cr-list" data-i18n-list="cr.skills.v">
+              <li>Python, SQL (MySQL, PostgreSQL, BigQuery), Pandas, NumPy, TensorFlow, PyTorch, scikit-learn, OpenCV,
+                FastAPI, Tableau and Excel</li>
+              <li>Also C++, Java, JavaScript, R and MATLAB</li>
+            </ul>
+          </dd>
+        </div>
+        <div class="cr-row" data-credit="cert">
+          <dt data-i18n="cr.cert.k">Certifications</dt>
+          <dd>
+            <ul class="cr-list" data-i18n-list="cr.cert.v">
+              <li>Google Data Analytics Professional Certificate</li>
+              <li>Google IT Support Certificate</li>
+              <li>NPTEL Cloud Computing (Elite) and Intro to IoT (Silver)</li>
+              <li>Computer Vision &amp; Machine Learning, VIT Bhopal</li>
+            </ul>
+          </dd>
+        </div>
+        <div class="cr-row" data-credit="contact">
+          <dt data-i18n="cr.contact.k">Contact</dt>
+          <dd>
+            <ul class="cr-list">
+              <li><a class="cr-link mono" href="mailto:vhridhay23@gmail.com">vhridhay23@gmail.com</a></li>
+              <li><a class="cr-link mono" href="tel:+916266638242">+91-6266638242</a></li>
+              <li><a class="cr-link mono" href="https://www.linkedin.com/in/hridhayv-senthil-7bb31428a" target="_blank"
+                  rel="noopener noreferrer">linkedin.com/in/hridhayv-senthil-7bb31428a</a></li>
+              <li><a class="cr-link mono" href="https://github.com/hridhayvasan2" target="_blank"
+                  rel="noopener noreferrer">github.com/hridhayvasan2</a></li>
+            </ul>
+          </dd>
+        </div>
+      </dl>
+      <h3 class="cr-group" data-i18n="cr.group.with">What it was made with</h3>
+      <dl class="credits">
+        <div class="cr-row" data-credit="ai">
+          <dt data-i18n="cr.ai.k">Built with AI help</dt>
+          <dd>
+            <ul class="cr-list" data-i18n-list="cr.ai.v">
+              <li>The code, the 3D viewer, the logo artwork, the tests and the Hindi, German, French and Japanese
+                translations were written with Design Arena Agent, an AI coding assistant, working to the owner's
+                instructions.</li>
+              <li>The translations have not been reviewed by native speakers.</li>
+            </ul>
+          </dd>
+        </div>
+        <div class="cr-row" data-credit="data">
+          <dt data-i18n="cr.data.k">Vehicle and safety information</dt>
+          <dd>
+            <ul class="cr-list" data-i18n-list="cr.data.v">
+              <li>Model years, fuse layouts and roadside steps were compiled with AI help from general knowledge.</li>
+              <li>They are representative and have not been checked against Honda's own publications.</li>
+            </ul>
+          </dd>
+        </div>
+        <div class="cr-row" data-credit="map">
+          <dt data-i18n="cr.map.k">Map data</dt>
+          <dd>
+            <ul class="cr-list" data-i18n-list="cr.map.v">
+              <li>Nearby service places come from © OpenStreetMap contributors, under the Open Database License,
+                searched through the Nominatim service.</li>
+              <li>Map links open Google Maps.</li>
+            </ul>
+            <a class="cr-link mono" href="https://www.openstreetmap.org/copyright" target="_blank"
+              rel="noopener noreferrer">openstreetmap.org/copyright</a>
+          </dd>
+        </div>
+        <div class="cr-row" data-credit="fonts">
+          <dt data-i18n="cr.fonts.k">Typefaces</dt>
+          <dd>
+            <ul class="cr-list" data-i18n-list="cr.fonts.v">
+              <li>Barlow and Barlow Condensed by Jeremy Tribby, and Noto Sans Devanagari by Google.</li>
+              <li>All under the SIL Open Font License.</li>
+            </ul>
+          </dd>
+        </div>
+        <div class="cr-row" data-credit="tech">
+          <dt data-i18n="cr.tech.k">Technology</dt>
+          <dd>
+            <ul class="cr-list" data-i18n-list="cr.tech.v">
+              <li>Python standard library (http.server and sqlite3) with plain HTML, CSS and JavaScript, and no
+                frameworks.</li>
+              <li>The hosted copy runs on Vercel with a Supabase database.</li>
+              <li>Checked with Playwright.</li>
+            </ul>
+          </dd>
+        </div>
+        <div class="cr-row" data-credit="honda">
+          <dt data-i18n="cr.honda.k">Honda</dt>
+          <dd>
+            <ul class="cr-list" data-i18n-list="cr.honda.v">
+              <li>An unofficial project, not affiliated with or endorsed by Honda.</li>
+              <li>Honda and its model names are trademarks of Honda Motor Co., Ltd.</li>
+              <li>The cube logo is original artwork made for this site, not a Honda logo.</li>
+            </ul>
+          </dd>
+        </div>
+      </dl>
+    </div>
+  </dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+
+</html>

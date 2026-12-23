@@ -1,0 +1,375 @@
+{
+  "version": 3,
+  "fuseSwapWarning": "Replace once ONLY with matching amps. If it blows again, stop and see a mechanic.",
+  "hvGuard": {
+    "badge": "HIGH-VOLTAGE GUARD",
+    "text": "This Honda carries a high-voltage battery. Never touch, unplug or lean tools on ORANGE cables, the inverter or the battery case. Roadside checks on this car are 12V and visual only."
+  },
+  "tiers": {
+    "DIY_NOW": {"label": "Safe to do now", "short": "SAFE", "glyph": "✓", "border": "solid", "summary": "Zero-risk action you can do yourself, right now."},
+    "TEMP_GET_HOME": {"label": "Caution: temporary, get home", "short": "CAUTION", "glyph": "!", "border": "dashed", "summary": "A look, or one exact-amp fuse swap. Then drive gently to home or a shop."},
+    "MECHANIC_ONLY": {"label": "Stop: mechanic only", "short": "STOP", "glyph": "✕", "border": "double", "summary": "Do not drive. Look from a distance once cool, then call for help."}
+  },
+  "shells": {
+    "classes": {
+      "SEDAN": {"length": 4.65, "width": 1.8, "height": 1.42, "wheelbase": 2.7, "wheelRadius": 0.33, "groundClearance": 0.15, "frontOverhang": 0.92, "hoodLength": 1.2, "hoodHeight": 0.93, "noseHeight": 0.72, "roofFront": 1.95, "roofRear": 3.3, "deckStart": 4.05, "deckHeight": 1.0, "tailHeight": 0.92},
+      "HATCHBACK": {"length": 4.1, "width": 1.72, "height": 1.5, "wheelbase": 2.55, "wheelRadius": 0.31, "groundClearance": 0.15, "frontOverhang": 0.85, "hoodLength": 0.95, "hoodHeight": 0.95, "noseHeight": 0.72, "roofFront": 1.65, "roofRear": 3.55, "deckStart": 3.98, "deckHeight": 1.02, "tailHeight": 0.95},
+      "SUV": {"length": 4.65, "width": 1.86, "height": 1.68, "wheelbase": 2.7, "wheelRadius": 0.36, "groundClearance": 0.2, "frontOverhang": 0.92, "hoodLength": 1.15, "hoodHeight": 1.1, "noseHeight": 0.86, "roofFront": 1.85, "roofRear": 4.2, "deckStart": 4.53, "deckHeight": 1.15, "tailHeight": 1.08},
+      "MINIVAN": {"length": 5.15, "width": 2.0, "height": 1.75, "wheelbase": 3.0, "wheelRadius": 0.35, "groundClearance": 0.16, "frontOverhang": 0.98, "hoodLength": 0.95, "hoodHeight": 1.08, "noseHeight": 0.82, "roofFront": 1.75, "roofRear": 4.75, "deckStart": 5.03, "deckHeight": 1.15, "tailHeight": 1.08},
+      "TRUCK": {"length": 5.33, "width": 2.0, "height": 1.8, "wheelbase": 3.18, "wheelRadius": 0.38, "groundClearance": 0.21, "frontOverhang": 0.95, "hoodLength": 1.2, "hoodHeight": 1.15, "noseHeight": 0.9, "roofFront": 1.9, "roofRear": 3.42, "deckStart": 3.55, "deckHeight": 1.22, "tailHeight": 1.22}
+    },
+    "modelScale": {"civic": 0.98, "accord": 1.05, "cr-v": 1.0, "hr-v": 0.93, "fit": 0.97, "pilot": 1.08, "odyssey": 1.0, "ridgeline": 1.0, "passport": 1.04, "insight": 1.0, "clarity": 1.05, "prologue": 1.05}
+  },
+  "parts": [
+    {"id": "hood_latch", "name": "Hood release lever", "tier": "DIY_NOW", "zone": "cabin", "mirrored": true, "exterior": false, "blurb": "Low on the driver's side of the dash, by the door. Pull it toward you until the hood pops."},
+    {"id": "hood_catch", "name": "Front safety catch", "tier": "DIY_NOW", "zone": "hood", "mirrored": false, "exterior": true, "blurb": "Under the front lip of the popped hood, near the centre. Slide it sideways and lift."},
+    {"id": "start_button", "name": "Start button / ignition", "tier": "DIY_NOW", "zone": "cabin", "mirrored": true, "exterior": false, "blurb": "On the dash beside the steering wheel. A dead key fob still works if you touch it to the button."},
+    {"id": "brake_pedal", "name": "Brake pedal", "tier": "DIY_NOW", "zone": "cabin", "mirrored": true, "exterior": false, "blurb": "Press firmly before starting or shifting out of Park. The shift interlock needs it."},
+    {"id": "shifter", "name": "Gear selector", "tier": "DIY_NOW", "zone": "cabin", "mirrored": false, "exterior": false, "blurb": "Centre console lever or buttons. It will not leave Park unless the brake is pressed."},
+    {"id": "socket_12v", "name": "12V accessory socket", "tier": "TEMP_GET_HOME", "zone": "cabin", "mirrored": false, "exterior": false, "blurb": "Front of the centre console. A cheap charger is the usual reason its fuse blows."},
+    {"id": "cabin_fuse", "name": "Cabin fuse box (MICU)", "tier": "TEMP_GET_HOME", "zone": "cabin", "mirrored": true, "exterior": false, "blurb": "Under the dash on the driver's side. Accessory fuses live here."},
+    {"id": "engine_fuse", "name": "Under-hood fuse box", "tier": "TEMP_GET_HOME", "zone": "hood", "mirrored": false, "exterior": false, "blurb": "Black lidded box next to the 12V battery. Wiper and headlight fuses are usually here."},
+    {"id": "battery_12v", "name": "12V battery", "tier": "TEMP_GET_HOME", "zone": "hood", "mirrored": false, "exterior": false, "blurb": "Look for loose clamps or white-green crust. Look only: no tools, and never bridge the two posts."},
+    {"id": "washer_fluid", "name": "Washer fluid filler", "tier": "DIY_NOW", "zone": "hood", "mirrored": false, "exterior": false, "blurb": "Blue cap with a windshield symbol. The only under-hood fluid that is safe to top up at the roadside."},
+    {"id": "coolant_reservoir", "name": "Coolant reservoir", "tier": "MECHANIC_ONLY", "zone": "hood", "mirrored": false, "exterior": false, "blurb": "Translucent tank with MIN and MAX lines. Read the level through the plastic once cool. Never open it hot."},
+    {"id": "radiator_cap", "name": "Radiator cap", "tier": "MECHANIC_ONLY", "zone": "hood", "mirrored": false, "exterior": false, "scope": ["GAS", "HYBRID", "PHEV"], "blurb": "Never open on a hot engine. Pressurised coolant causes severe burns."},
+    {"id": "oil_dipstick", "name": "Oil dipstick", "tier": "TEMP_GET_HOME", "zone": "hood", "mirrored": false, "exterior": false, "scope": ["GAS", "HYBRID", "PHEV"], "blurb": "Yellow or orange loop on the engine. Check only with the engine off and cooled for a few minutes."},
+    {"id": "engine", "name": "Engine", "tier": "MECHANIC_ONLY", "zone": "hood", "mirrored": false, "exterior": false, "scope": ["GAS", "HYBRID", "PHEV"], "blurb": "Knocking, smoke or a red oil light means switch off and do not restart."},
+    {"id": "brake_fluid", "name": "Brake fluid reservoir", "tier": "MECHANIC_ONLY", "zone": "hood", "mirrored": true, "exterior": false, "blurb": "Small tank at the back of the bay on the driver's side. Read the level through the plastic. Do not open it."},
+    {"id": "hv_cables", "name": "Orange HV cables / inverter", "tier": "MECHANIC_ONLY", "zone": "hood", "mirrored": false, "exterior": false, "scope": ["HYBRID", "PHEV", "EV"], "blurb": "Anything orange carries high voltage. Never touch, unplug or rest tools on it."},
+    {"id": "hv_battery", "name": "High-voltage battery", "tier": "MECHANIC_ONLY", "zone": "overview", "mirrored": false, "exterior": false, "scope": ["HYBRID", "PHEV", "EV"], "blurb": "Sealed pack under the floor or behind the rear seat. Not serviceable outside a trained workshop."},
+    {"id": "charge_port", "name": "Charge port", "tier": "DIY_NOW", "zone": "hood", "mirrored": false, "exterior": true, "scope": ["PHEV", "EV"], "blurb": "Front fender on most plug-in Hondas. The car will not go to READY while a connector is latched in."},
+    {"id": "gas_cap", "name": "Gas cap / fuel door", "tier": "DIY_NOW", "zone": "rear", "mirrored": false, "exterior": true, "scope": ["GAS", "HYBRID", "PHEV"], "blurb": "Rear quarter panel. A loose cap is the most common cause of a steady check-engine light."},
+    {"id": "headlights", "name": "Headlights", "tier": "TEMP_GET_HOME", "zone": "overview", "mirrored": false, "exterior": true, "blurb": "One side dark is usually a bulb. Both low beams dark points to a fuse."},
+    {"id": "wipers", "name": "Wipers", "tier": "TEMP_GET_HOME", "zone": "overview", "mirrored": false, "exterior": true, "blurb": "If they stop dead, the motor fuse is the one roadside check worth making."},
+    {"id": "tires", "name": "Tires", "tier": "TEMP_GET_HOME", "zone": "overview", "mirrored": false, "exterior": true, "blurb": "Look for a visibly flat or bulging tire before driving on a pressure warning."}
+  ],
+  "situations": [
+    {"id": "stopped", "title": "Car Stopped on Road", "blurb": "It died, lost power or you had to pull over. Start here if you are stuck right now.", "priority": true, "source": "stopCauses", "prompt": "What happened just before it stopped?"},
+    {"id": "no_start", "title": "Car Won't Start", "blurb": "You press Start or turn the key and it will not fire up.", "priority": false, "source": "startMatcher", "prompt": "What do you hear or see when you try to start?"},
+    {"id": "stopped_working", "title": "Something Stopped Working", "blurb": "Charger socket, wipers, headlights, shifter or hood will not cooperate.", "priority": false, "source": "stoppedWorking", "prompt": "Which thing stopped working?"},
+    {"id": "warning_light", "title": "Warning Light Came On", "blurb": "A symbol or message lit up on the dash and you want to know if it is safe to drive.", "priority": false, "source": "warningLights", "prompt": "Which light or message is showing?"},
+    {"id": "under_hood", "title": "Under-Hood Visual Checks", "blurb": "Open the hood safely and look at fluids, battery and fuses without touching anything risky.", "priority": false, "source": "underHoodChecks", "prompt": "What do you want to look at?"}
+  ],
+  "stopCauses": [
+    {"id": "smoke", "title": "Smoke, flames or a burning smell", "detail": "Any smoke from the hood, dash or wheels, or a sharp electrical or burning smell.", "tier": "MECHANIC_ONLY", "sequenceId": "smoke", "partId": "engine", "overrides": {"EV": {"partId": "hv_battery"}}},
+    {"id": "overheat", "title": "Overheated: temp gauge at H or steam", "detail": "Red thermometer light, gauge pinned hot, or steam from the front.", "tier": "MECHANIC_ONLY", "sequenceId": "overheat", "partId": "coolant_reservoir"},
+    {"id": "oil_stop", "title": "Red oil light, then it stalled", "detail": "The red oil-can light came on, possibly with ticking or clatter.", "tier": "MECHANIC_ONLY", "sequenceId": "oil_pressure", "partId": "engine", "scope": ["GAS", "HYBRID", "PHEV"]},
+    {"id": "knocking", "title": "Loud knocking or a bang", "detail": "Heavy metallic knocking, grinding or a single loud bang before losing power.", "tier": "MECHANIC_ONLY", "sequenceId": "knocking", "partId": "engine", "overrides": {"EV": {"detail": "Grinding, clunking or a bang from the drive unit before losing power.", "partId": "hv_cables"}}},
+    {"id": "charging_stop", "title": "Battery light on, then electrics faded", "detail": "Red battery symbol, dimming lights and gauges, then the engine cut out.", "tier": "MECHANIC_ONLY", "sequenceId": "charging", "partId": "battery_12v"},
+    {"id": "hv_stop", "title": "Hybrid / EV system warning, power cut", "detail": "A power-system warning appeared and the car slowed or refused to go to READY.", "tier": "MECHANIC_ONLY", "sequenceId": "hv_warning", "partId": "hv_cables", "scope": ["HYBRID", "PHEV", "EV"]},
+    {"id": "ev_depleted", "title": "Drive battery ran flat", "detail": "Range showed zero, power was reduced, then the car rolled to a stop.", "tier": "MECHANIC_ONLY", "sequenceId": "ev_depleted", "partId": "hv_battery", "scope": ["EV"]},
+    {"id": "fuel_empty", "title": "Ran out of fuel", "detail": "Gauge on empty, sputtering, then a quiet stall with no warning lights first.", "tier": "TEMP_GET_HOME", "sequenceId": "fuel_empty", "partId": "gas_cap", "scope": ["GAS", "HYBRID", "PHEV"]},
+    {"id": "flat_tire", "title": "Flat or damaged tire", "detail": "Thumping, pulling to one side, or a visibly flat tire.", "tier": "TEMP_GET_HOME", "sequenceId": "flat_tire", "partId": "tires"}
+  ],
+  "startMatcher": {
+    "intro": "Try to start once, listen, then pick the closest match. The strip shows the rhythm to listen for.",
+    "options": [
+      {"id": "single_click", "title": "Single Click", "detail": "One solid clunk from under the hood, then nothing. Dash lights stay bright.", "tier": "TEMP_GET_HOME", "sequenceId": "single_click", "partId": "battery_12v", "pattern": [0], "loop": 1800, "sound": "clunk",
+       "overrides": {"EV": {"detail": "One relay clunk, the dash lights up, but READY never appears.", "sequenceId": "ev_no_ready", "tier": "MECHANIC_ONLY", "partId": "hv_cables"}}},
+      {"id": "rapid_click", "title": "Rapid Clicking", "detail": "Fast machine-gun ticking while you hold Start. Dash lights dim or flicker.", "tier": "TEMP_GET_HOME", "sequenceId": "weak_battery", "partId": "battery_12v", "pattern": [0, 110, 220, 330, 440, 550, 660, 770, 880, 990], "loop": 1600, "sound": "tick",
+       "overrides": {"EV": {"detail": "Relays chatter and the screens flicker or reboot when you press the button."}}},
+      {"id": "silent", "title": "Silent / Dead Dash", "detail": "No sound at all. Dash and dome light are dark or very faint.", "tier": "TEMP_GET_HOME", "sequenceId": "dead_dash", "partId": "battery_12v", "pattern": [], "loop": 1800, "sound": "none"},
+      {"id": "fob", "title": "Key Fob Not Detected", "detail": "Dash is alive but shows a key symbol or 'Keyless remote not detected'.", "tier": "DIY_NOW", "sequenceId": "fob_dead", "partId": "start_button", "pattern": [0, 260], "loop": 2000, "sound": "chime",
+       "overrides": {"NO_PUSH": {"detail": "Keyed ignition: the key will not turn, or a green key light blinks and the engine cuts out.", "sequenceId": "key_not_recognised"}}}
+    ]
+  },
+  "stoppedWorking": [
+    {"id": "socket", "title": "12V socket / phone charger dead", "detail": "Nothing plugged into the accessory socket gets power.", "tier": "TEMP_GET_HOME", "sequenceId": "fuse_socket", "partId": "socket_12v"},
+    {"id": "wipers", "title": "Wipers stopped", "detail": "Front wipers will not move on any speed.", "tier": "TEMP_GET_HOME", "sequenceId": "fuse_wipers", "partId": "wipers", "driveLimit": "Do not drive in rain until the wipers work."},
+    {"id": "headlights", "title": "Headlights out", "detail": "Both low beams are dark, or one side has gone out.", "tier": "TEMP_GET_HOME", "sequenceId": "fuse_headlights", "partId": "headlights", "driveLimit": "Do not drive at night until both headlights work."},
+    {"id": "park", "title": "Stuck in Park", "detail": "The selector will not move out of P.", "tier": "DIY_NOW", "sequenceId": "shift_park", "partId": "shifter"},
+    {"id": "hood", "title": "Can't open the hood", "detail": "You pulled the lever but the hood only pops a finger-width.", "tier": "DIY_NOW", "sequenceId": "hood_open", "partId": "hood_latch"},
+    {"id": "fob_weak", "title": "Key fob buttons dead", "detail": "Lock and unlock buttons do nothing; the car may not see the fob.", "tier": "DIY_NOW", "sequenceId": "fob_dead", "partId": "start_button", "pushStart": true},
+    {"id": "windows", "title": "Power windows or locks dead", "detail": "One or all windows or door locks stopped responding.", "tier": "MECHANIC_ONLY", "sequenceId": "look_only_fuse", "partId": "cabin_fuse"}
+  ],
+  "warningLights": [
+    {"id": "cel_blink", "abbr": "CEL", "name": "Check Engine Light: BLINKING", "lamp": "Amber, flashing", "meaning": "Active engine misfire. Unburnt fuel is damaging the catalytic converter right now.", "action": "Ease off, pull over safely and switch off. Do not keep driving.", "tier": "MECHANIC_ONLY", "sequenceId": "cel_blinking", "partId": "engine", "scope": ["GAS", "HYBRID", "PHEV"], "keywords": "check engine mil flashing misfire malfunction"},
+    {"id": "cel_steady", "abbr": "CEL", "name": "Check Engine Light: steady", "lamp": "Amber, steady", "meaning": "The engine computer logged a fault. A loose fuel cap is the most common harmless cause.", "action": "Tighten the fuel cap, drive normally, and have the code read within a few days.", "tier": "DIY_NOW", "sequenceId": "fuel_cap", "partId": "gas_cap", "scope": ["GAS", "HYBRID", "PHEV"], "keywords": "check engine mil steady malfunction emissions"},
+    {"id": "oil_pressure", "abbr": "OIL", "name": "Oil Pressure Light", "lamp": "Red", "meaning": "The engine has lost oil pressure. Seconds of running can destroy it.", "action": "Stop the engine immediately in a safe place. Do not restart.", "tier": "MECHANIC_ONLY", "sequenceId": "oil_pressure", "partId": "engine", "scope": ["GAS", "HYBRID", "PHEV"], "keywords": "oil can pressure low red"},
+    {"id": "coolant_temp", "abbr": "TEMP", "name": "Coolant Overheat", "lamp": "Red, or gauge at H", "meaning": "The engine or drive system is overheating.", "action": "Pull over and let it cool. Never open a hot radiator cap.", "tier": "MECHANIC_ONLY", "sequenceId": "overheat", "partId": "coolant_reservoir", "keywords": "temperature thermometer hot overheat coolant"},
+    {"id": "brake", "abbr": "BRAKE", "name": "Brake Warning", "lamp": "Red", "meaning": "Parking brake is on, brake fluid is low, or the brake system has a fault.", "action": "Release the parking brake fully. If the light stays on, stop and do not drive.", "tier": "MECHANIC_ONLY", "sequenceId": "brake_warning", "partId": "brake_fluid", "keywords": "brake system fluid parking handbrake exclamation"},
+    {"id": "charging", "abbr": "BATT", "name": "Charging System Light", "lamp": "Red", "meaning": "The 12V battery is not being charged. The car is running on stored power only.", "action": "Switch off every accessory and stop somewhere safe before it dies in traffic.", "tier": "MECHANIC_ONLY", "sequenceId": "charging", "partId": "battery_12v", "keywords": "battery alternator charge 12v"},
+    {"id": "eps", "abbr": "EPS", "name": "Power Steering (EPS)", "lamp": "Amber", "meaning": "Electric steering assist has a fault. Steering can suddenly become very heavy.", "action": "Stop safely. Restart once; if it returns, do not drive.", "tier": "MECHANIC_ONLY", "sequenceId": "stop_and_call", "partId": "tires", "keywords": "steering wheel exclamation assist"},
+    {"id": "srs", "abbr": "SRS", "name": "Airbag / SRS", "lamp": "Red or amber", "meaning": "Airbags or seat-belt tensioners may not deploy in a crash.", "action": "The car drives normally, but nothing here is a roadside fix. Book a mechanic now.", "tier": "MECHANIC_ONLY", "sequenceId": "book_mechanic", "partId": "cabin_fuse", "keywords": "airbag supplemental restraint seatbelt"},
+    {"id": "trans", "abbr": "D", "name": "Blinking D / Transmission", "lamp": "Green D flashing, or amber", "meaning": "The transmission has detected a fault and may slip or hold one gear.", "action": "Avoid hard acceleration and stop safely. Do not continue a long trip.", "tier": "MECHANIC_ONLY", "sequenceId": "stop_and_call", "partId": "shifter", "scope": ["GAS", "HYBRID", "PHEV"], "keywords": "transmission gearbox d indicator flashing cvt"},
+    {"id": "hv_system", "abbr": "PWR", "name": "Hybrid / EV Power System", "lamp": "Red or amber", "meaning": "A fault in the high-voltage battery, inverter or motors.", "action": "Stop safely, switch off, step away from the car and call for help.", "tier": "MECHANIC_ONLY", "sequenceId": "hv_warning", "partId": "hv_cables", "scope": ["HYBRID", "PHEV", "EV"], "keywords": "ima power system electric high voltage ready turtle"},
+    {"id": "abs", "abbr": "ABS", "name": "Anti-lock Brakes (ABS)", "lamp": "Amber", "meaning": "Normal brakes still work, but the wheels can lock under hard braking.", "action": "Drive gently with long following gaps, straight to a shop.", "tier": "TEMP_GET_HOME", "sequenceId": "drive_gently", "partId": "tires", "driveLimit": "Do not drive in rain, snow or heavy traffic. Leave double the usual gap.", "keywords": "antilock anti-lock brake"},
+    {"id": "vsa", "abbr": "VSA", "name": "Stability Assist (VSA)", "lamp": "Amber", "meaning": "Stability and traction control are off or have a fault.", "action": "Check you did not press VSA OFF. If it stays lit, drive gently to a shop.", "tier": "TEMP_GET_HOME", "sequenceId": "drive_gently", "partId": "tires", "driveLimit": "Do not drive in rain or on loose surfaces. Corner slowly.", "keywords": "stability traction skid"},
+    {"id": "tpms", "abbr": "TPMS", "name": "Low Tire Pressure", "lamp": "Amber", "meaning": "At least one tire is well below its recommended pressure.", "action": "Look at all four tires. If none is flat, drive slowly to the nearest air pump.", "tier": "TEMP_GET_HOME", "sequenceId": "tpms", "partId": "tires", "driveLimit": "Keep under 50 mph (80 km/h) and avoid highways until the pressures are set.", "keywords": "tyre tire pressure flat horseshoe"},
+    {"id": "fuel_cap", "abbr": "CAP", "name": "Tighten Fuel Cap message", "lamp": "Amber message", "meaning": "The fuel system is not sealed, usually after refuelling.", "action": "Tighten the cap until it clicks three times. The message clears after some driving.", "tier": "DIY_NOW", "sequenceId": "fuel_cap", "partId": "gas_cap", "scope": ["GAS", "HYBRID", "PHEV"], "keywords": "gas cap fuel loose evap"},
+    {"id": "fob_low", "abbr": "KEY", "name": "Keyless Remote Not Detected", "lamp": "Amber message", "meaning": "The fob battery is weak or the fob is out of range.", "action": "Touch the fob to the Start button with the brake pressed.", "tier": "DIY_NOW", "sequenceId": "fob_dead", "partId": "start_button", "pushStart": true, "keywords": "key fob remote battery smart entry"},
+    {"id": "washer", "abbr": "WASH", "name": "Washer Fluid Low", "lamp": "Amber", "meaning": "The windshield washer tank is nearly empty.", "action": "Top up through the blue cap with washer fluid.", "tier": "DIY_NOW", "sequenceId": "washer_fill", "partId": "washer_fluid", "keywords": "windshield washer fluid low"},
+    {"id": "minder", "abbr": "MM", "name": "Maintenance Minder wrench", "lamp": "Amber wrench + code", "meaning": "Scheduled service is due. The code beside it (such as B12) says what.", "action": "Decode it in the Maintenance Minder tab and book the service.", "tier": "TEMP_GET_HOME", "sequenceId": "service_visit", "partId": "engine", "driveLimit": "Fine for normal driving. Book the service before oil life reaches 0%.", "overrides": {"EV": {"partId": "tires"}}, "keywords": "wrench service oil life maintenance"}
+  ],
+  "underHoodChecks": [
+    {"id": "open_hood", "title": "Open the hood", "detail": "Footwell lever first, then the safety catch under the front lip.", "tier": "DIY_NOW", "sequenceId": "hood_open", "partId": "hood_latch"},
+    {"id": "washer", "title": "Washer fluid", "detail": "Blue cap. The one fluid you can top up yourself at the roadside.", "tier": "DIY_NOW", "sequenceId": "washer_fill", "partId": "washer_fluid"},
+    {"id": "battery", "title": "12V battery terminals", "detail": "Look for loose clamps and corrosion. Eyes only, no tools.", "tier": "TEMP_GET_HOME", "sequenceId": "battery_look", "partId": "battery_12v"},
+    {"id": "oil", "title": "Engine oil level", "detail": "Dipstick check with the engine off and cooled for a few minutes.", "tier": "TEMP_GET_HOME", "sequenceId": "oil_look", "partId": "oil_dipstick", "scope": ["GAS", "HYBRID", "PHEV"]},
+    {"id": "fuses", "title": "Under-hood fuse box", "detail": "Find the box, read the lid diagram, inspect a fuse without swapping it.", "tier": "TEMP_GET_HOME", "sequenceId": "fusebox_look", "partId": "engine_fuse"},
+    {"id": "coolant", "title": "Coolant level", "detail": "Read the reservoir through the plastic. Cool engine only; caps stay shut.", "tier": "MECHANIC_ONLY", "sequenceId": "coolant_look", "partId": "coolant_reservoir"},
+    {"id": "brake_fluid", "title": "Brake fluid level", "detail": "Read the level through the tank. A low level means a leak or worn pads.", "tier": "MECHANIC_ONLY", "sequenceId": "brake_fluid_look", "partId": "brake_fluid"},
+    {"id": "hv_orange", "title": "Spot the orange HV cables", "detail": "Learn where the high-voltage parts are so you never touch them.", "tier": "MECHANIC_ONLY", "sequenceId": "hv_identify", "partId": "hv_cables", "scope": ["HYBRID", "PHEV", "EV"]}
+  ],
+  "maintenanceMinder": {
+    "tier": "TEMP_GET_HOME",
+    "sequenceId": "service_visit",
+    "intro": "Type the code shown next to the wrench, such as B12 or A137. One letter, then any sub-items.",
+    "evNote": "Full EVs have no engine oil or spark plugs. Oil items (A, B oil change) and item 4 do not apply, and the Prologue follows its own service schedule in the owner's manual.",
+    "main": {
+      "A": {"title": "Replace engine oil", "detail": "Oil change only.", "partId": "oil_dipstick", "ice": true},
+      "B": {"title": "Replace engine oil and filter, inspect brakes", "detail": "Oil and filter, front and rear brake inspection, parking brake adjustment, plus a check of steering, suspension, hoses, fluid levels and exhaust.", "partId": "oil_dipstick", "ice": true, "evTitle": "Inspect brakes and chassis", "evPartId": "brake_fluid"}
+    },
+    "sub": {
+      "1": {"title": "Rotate tires", "detail": "Rotate the tires and set pressures.", "partId": "tires"},
+      "2": {"title": "Replace air cleaner and cabin filter, inspect drive belt", "detail": "Engine air cleaner element, dust and pollen filter, drive belt inspection.", "partId": "engine", "evPartId": "cabin_fuse", "evTitle": "Replace cabin dust and pollen filter"},
+      "3": {"title": "Replace transmission fluid", "detail": "Transmission fluid, and transfer case fluid if equipped.", "partId": "shifter"},
+      "4": {"title": "Replace spark plugs, inspect valve clearance", "detail": "Spark plugs, valve clearance, and the timing belt and water pump on engines that have a belt.", "partId": "engine", "ice": true},
+      "5": {"title": "Replace engine coolant", "detail": "Drain and refill the cooling system.", "partId": "coolant_reservoir"},
+      "6": {"title": "Replace rear differential fluid", "detail": "All-wheel-drive models only.", "partId": "tires"},
+      "7": {"title": "Replace brake fluid", "detail": "Flush and replace the brake fluid.", "partId": "brake_fluid"}
+    }
+  },
+  "solveSequences": {
+    "fob_dead": {"title": "Start with a dead key fob", "tier": "DIY_NOW", "partId": "start_button", "verdict": "Safe to do now. The fob has a backup chip that works with no battery when it touches the Start button.",
+      "steps": [
+        {"t": "Press the brake firmly", "d": "Sit in the driver's seat with every door closed and hold the brake pedal down hard with your right foot.", "part": "brake_pedal", "motion": "press"},
+        {"t": "Touch the fob to the Start button", "d": "Hold the back of the fob (the side with the Honda logo) flat against the START/STOP button. When the button flashes or beeps, press it with the fob within about 10 seconds.", "part": "start_button", "motion": "touch"},
+        {"t": "Replace the fob battery soon", "d": "Most Honda fobs take one CR2032 coin cell. The built-in metal key still unlocks the driver's door in the meantime.", "part": "start_button", "motion": "look"}
+      ]},
+    "key_not_recognised": {"title": "Key will not turn or is not recognised", "tier": "DIY_NOW", "partId": "start_button", "verdict": "Safe to do now. A locked steering column or an unread key chip are the usual causes.",
+      "steps": [
+        {"t": "Free the steering lock", "d": "Rock the steering wheel gently left and right while turning the key. Do not force the key.", "part": "start_button", "motion": "clicks"},
+        {"t": "Confirm Park and press the brake", "d": "The key will not turn to START unless the selector is fully in P (or the clutch is down on a manual).", "part": "brake_pedal", "motion": "press"},
+        {"t": "Green key light blinking? Try the spare key", "d": "A blinking key light means the immobilizer did not read the chip. Remove other keys and fobs from the ring and try again, or use the spare. If your trim has a START button, hold the fob against it instead.", "part": "start_button", "motion": "look"}
+      ]},
+    "fuel_cap": {"title": "Tighten the fuel cap", "tier": "DIY_NOW", "partId": "gas_cap", "scope": ["GAS", "HYBRID", "PHEV"], "verdict": "Safe to do now, as long as the light is steady. A blinking check-engine light is a different, stop-now problem.", "stopIf": "The check-engine light starts blinking, or the engine shakes or loses power.",
+      "steps": [
+        {"t": "Park and switch off", "d": "Stop somewhere level and safe, shift to Park and turn the engine off.", "part": "shifter", "motion": "look"},
+        {"t": "Open the fuel door", "d": "The fuel door is on the rear quarter panel. Release it from the driver's floor lever or by pressing the door edge on newer cars.", "part": "gas_cap", "motion": "look"},
+        {"t": "Tighten until 3 clicks", "d": "Remove the cap, check the rubber seal is clean, refit it and turn clockwise until you hear three clicks. Capless fillers (many 2016-on Hondas) have no cap: just check the flap closes fully and nothing is stuck in it.", "part": "gas_cap", "motion": "clicks"},
+        {"t": "Drive normally", "d": "The light or message can take several trips over a few days to clear. If it is still on after that, have the code read.", "part": "gas_cap", "motion": "look"}
+      ]},
+    "hood_open": {"title": "Open the hood safely", "tier": "DIY_NOW", "partId": "hood_latch", "verdict": "Safe to do now. Two releases: one inside, one under the hood lip. If you see steam, wait until it stops before opening.",
+      "steps": [
+        {"t": "Pull the footwell lever", "d": "Reach low on the {driverSide} side of the dash, near the driver's door. Pull the lever with the hood symbol toward you until the hood pops up slightly.", "part": "hood_latch", "motion": "pull"},
+        {"t": "Slide the front safety catch", "d": "Go to the front of the car. Slip your fingers under the centre of the raised hood edge, find the small lever and push it sideways while lifting.", "part": "hood_catch", "motion": "slide"},
+        {"t": "Raise and secure the hood", "d": "Lift the hood fully. If it has a prop rod, unclip it and seat the tip in the marked hole. Keep hands clear of fans and belts, which can start on their own.", "part": "hood_catch", "motion": "look"}
+      ]},
+    "shift_park": {"title": "Shift out of Park", "tier": "DIY_NOW", "partId": "shifter", "verdict": "Safe to do now. The shift interlock only releases with the ignition on and the brake pressed firmly.", "stopIf": "It still will not move. Do not force the lever; the shift-lock override is a job for roadside assistance.",
+      "steps": [
+        {"t": "Switch the ignition ON", "d": "Start the car, or turn the ignition to ON. The selector is locked whenever the car is off.", "part": "start_button", "motion": "touch"},
+        {"t": "Press the brake firmly", "d": "Push the brake pedal all the way down and hold it. A light touch is often not enough to release the lock.", "part": "brake_pedal", "motion": "press"},
+        {"t": "Move the selector", "d": "With the brake held, squeeze the release button and move the selector out of P. On a slope, the car's weight can jam it: keep the brake down and try again without forcing.", "part": "shifter", "motion": "pull"},
+        {"t": "Check your brake lights", "d": "If it is still stuck, ask someone to confirm the brake lights come on. No brake lights means the interlock signal is missing, which is a mechanic job.", "part": "shifter", "motion": "look"}
+      ]},
+    "washer_fill": {"title": "Top up washer fluid", "tier": "DIY_NOW", "partId": "washer_fluid", "verdict": "Safe to do now. The washer tank is the only under-hood filler you should open at the roadside.",
+      "steps": [
+        {"t": "Open the hood", "d": "Pull the footwell lever on the {driverSide} side, then release the front safety catch.", "part": "hood_latch", "motion": "pull"},
+        {"t": "Find the blue cap", "d": "Look for a blue cap with a windshield-and-spray symbol near a front corner of the bay. Do not confuse it with the coolant reservoir.", "part": "washer_fluid", "motion": "look"},
+        {"t": "Pour in washer fluid", "d": "Flip the cap open and fill with washer fluid until you can see the level in the neck. Plain water works briefly in warm weather. Snap the cap shut.", "part": "washer_fluid", "motion": "pour"}
+      ]},
+    "fuse_socket": {"title": "Check the 12V socket fuse", "tier": "TEMP_GET_HOME", "partId": "socket_12v", "fuse": {"match": "accessory power socket"}, "verdict": "Caution. You may inspect this accessory fuse and swap it once with an identical-amp spare.", "driveLimit": "Safe to drive. Do not plug the same charger back in if it blew the fuse.", "stopIf": "The new fuse blows, or you smell burning plastic near the socket.",
+      "steps": [
+        {"t": "Unplug everything and switch off", "d": "Remove the charger from the socket, turn the ignition OFF and take out the key or fob.", "part": "socket_12v", "motion": "pull"},
+        {"t": "Open the cabin fuse box", "d": "Kneel at the open driver's door and look under the dash on the {driverSide} side. Unclip the small cover if there is one.", "part": "cabin_fuse", "motion": "look"},
+        {"t": "Find the accessory socket fuse", "d": "On the label, find the fuse named for the accessory power socket. In this guide's layout it is {fuse}. Your lid diagram is the authority if they differ.", "part": "cabin_fuse", "motion": "look", "fuse": true},
+        {"t": "Pull it and inspect the wire", "d": "Use the plastic puller. Hold the fuse to the light: an intact fuse has one unbroken U-shaped wire; a blown one has a gap or a dark smear.", "part": "cabin_fuse", "motion": "swap", "fuse": true},
+        {"t": "Swap once, same amps", "d": "If it is blown, fit a spare with the SAME number printed on top ({fuseAmp}). Never a higher one. Push it fully home and test the socket.", "part": "cabin_fuse", "motion": "swap", "fuse": true}
+      ]},
+    "fuse_wipers": {"title": "Check the wiper fuse", "tier": "TEMP_GET_HOME", "partId": "wipers", "fuse": {"match": "wiper motor"}, "verdict": "Caution. You may inspect the wiper fuse and swap it once with an identical-amp spare.", "driveLimit": "Do not drive in rain until the wipers work.", "stopIf": "The new fuse blows, the wipers are frozen to the glass, or the motor hums without moving.",
+      "steps": [
+        {"t": "Free the blades and switch off", "d": "Make sure the blades are not frozen or jammed by snow or leaves. Turn the wiper switch and the ignition OFF.", "part": "wipers", "motion": "look"},
+        {"t": "Open the hood", "d": "Pull the footwell lever on the {driverSide} side, then release the front safety catch.", "part": "hood_latch", "motion": "pull"},
+        {"t": "Open the under-hood fuse box", "d": "Find the black box beside the 12V battery. Press the tabs and lift off the lid; the diagram is inside it.", "part": "engine_fuse", "motion": "look"},
+        {"t": "Find and inspect the wiper fuse", "d": "Match the wiper circuit name on the lid. In this guide's layout it is {fuse}. Pull it with the plastic puller and check the U-shaped wire.", "part": "engine_fuse", "motion": "swap", "fuse": true},
+        {"t": "Swap once, same amps", "d": "If it is blown, fit a spare with the SAME number ({fuseAmp}). Refit the lid, then test the wipers on a wet windshield.", "part": "engine_fuse", "motion": "swap", "fuse": true}
+      ]},
+    "fuse_headlights": {"title": "Check the headlight fuse", "tier": "TEMP_GET_HOME", "partId": "headlights", "fuse": {"match": "headlight"}, "verdict": "Caution. One dark headlight is usually a bulb for a shop. If both went out, you may inspect the fuse and swap it once with an identical-amp spare.", "driveLimit": "Do not drive at night until both headlights work.", "stopIf": "The new fuse blows, or the lights flicker with a hot-plastic smell.",
+      "steps": [
+        {"t": "See which lights are out", "d": "Switch on low beams and walk to the front. One side dark points to a bulb or LED unit. Both dark points to a fuse or switch.", "part": "headlights", "motion": "look"},
+        {"t": "Switch off and open the hood", "d": "Turn the lights and ignition OFF. Pull the footwell lever on the {driverSide} side, then release the front catch.", "part": "hood_latch", "motion": "pull"},
+        {"t": "Open the under-hood fuse box", "d": "Black box beside the 12V battery. Press the tabs, lift the lid and read the diagram inside it.", "part": "engine_fuse", "motion": "look"},
+        {"t": "Find and inspect the headlight fuse", "d": "Match the headlight circuit for the dark side. In this guide's layout the first one is {fuse}. Pull it with the plastic puller and check the wire.", "part": "engine_fuse", "motion": "swap", "fuse": true},
+        {"t": "Swap once, same amps", "d": "If it is blown, fit a spare with the SAME number ({fuseAmp}). Do not touch headlight bulbs or LED units themselves.", "part": "engine_fuse", "motion": "swap", "fuse": true}
+      ]},
+    "look_only_fuse": {"title": "Windows or locks: look, do not swap", "tier": "MECHANIC_ONLY", "partId": "cabin_fuse", "verdict": "Mechanic only. These circuits sit beside safety systems in the cabin fuse box, so this is a look-and-report check. No fuse swaps.", "stopIf": "A window is stuck open in bad weather: cover it and call for help rather than pulling fuses.",
+      "steps": [
+        {"t": "Check the lock-out switch", "d": "Make sure the window lock button on the driver's door is not pressed in. Try each window from the driver's master switch.", "part": "cabin_fuse", "motion": "look"},
+        {"t": "Look at the cabin fuse box", "d": "With the ignition OFF, look under the dash on the {driverSide} side. Note any fuse that looks dark or melted, but leave every fuse in place.", "part": "cabin_fuse", "motion": "look"},
+        {"t": "Report what you saw", "d": "Tell the mechanic which windows or locks failed and whether they failed together. That pattern is the most useful clue.", "part": "cabin_fuse", "motion": "look"}
+      ]},
+    "single_click": {"title": "Single click, no crank", "tier": "TEMP_GET_HOME", "partId": "battery_12v", "scope": ["GAS", "HYBRID", "PHEV"], "verdict": "Caution. One clunk with bright dash lights points to the starter or a poor battery connection. You can look, but not repair.", "driveLimit": "If it does start, drive straight to a shop and do not switch off on the way.", "stopIf": "You smell burning, see smoke near the battery, or the click turns into grinding.",
+      "steps": [
+        {"t": "Confirm Park and brake", "d": "Make sure the selector is fully in P and press the brake hard. Try once more. Then try once in N.", "part": "shifter", "motion": "press"},
+        {"t": "Open the hood", "d": "Pull the footwell lever on the {driverSide} side, then release the front safety catch.", "part": "hood_latch", "motion": "pull"},
+        {"t": "Look at the battery clamps", "d": "Without touching metal, look for a clamp that is visibly loose or coated in white-green crust. Do not use tools and never bridge the two posts.", "part": "battery_12v", "motion": "look"},
+        {"t": "Call roadside assistance", "d": "Report: single click, dash lights bright. That tells them to bring a starter test, not just jump leads.", "part": "battery_12v", "motion": "look"}
+      ]},
+    "weak_battery": {"title": "Rapid clicking: weak 12V battery", "tier": "TEMP_GET_HOME", "partId": "battery_12v", "verdict": "Caution. Rapid clicking almost always means the 12V battery is too weak. You can check connections by eye; boosting is for roadside assistance.", "driveLimit": "After a boost, drive at least 30 minutes without switching off, straight to a battery test.", "stopIf": "The battery case is swollen, cracked, leaking or smells of rotten eggs. Step back and call for help.",
+      "steps": [
+        {"t": "Switch everything off", "d": "Turn off headlights, heater fan, heated seats and unplug chargers. Wait two minutes, then try once more.", "part": "start_button", "motion": "touch"},
+        {"t": "Open the hood", "d": "Pull the footwell lever on the {driverSide} side, then release the front safety catch.", "part": "hood_latch", "motion": "pull"},
+        {"t": "Look at the 12V battery", "d": "Check by eye for loose clamps, heavy corrosion or a swollen case. Do not touch the posts or use tools.", "part": "battery_12v", "motion": "look"},
+        {"t": "Keep clear of orange cables", "d": "On this electrified Honda only the small 12V battery is ever boosted, and only at the points shown in the owner's manual. Never connect anything to orange cables or the drive battery.", "part": "hv_cables", "motion": "look", "scope": ["HYBRID", "PHEV", "EV"]},
+        {"t": "Ask for a boost", "d": "Call roadside assistance and say: rapid clicking, weak 12V battery. Let them connect the leads.", "part": "battery_12v", "motion": "look"}
+      ]},
+    "dead_dash": {"title": "Silent with a dead dash", "tier": "TEMP_GET_HOME", "partId": "battery_12v", "verdict": "Caution. A completely dark dash means the 12V battery is flat or disconnected. You can look for the cause; boosting is for roadside assistance.", "driveLimit": "After a boost, drive straight to a battery test and do not switch off on the way.", "stopIf": "You see melted plastic, a swollen battery or smell burning.",
+      "steps": [
+        {"t": "Check the obvious", "d": "Were lights left on? Is the selector in P? Does the dome light work at all? A faint glow still means a flat battery.", "part": "start_button", "motion": "look"},
+        {"t": "Open the hood", "d": "Pull the footwell lever on the {driverSide} side, then release the front safety catch. The lever is mechanical and works with no power.", "part": "hood_latch", "motion": "pull"},
+        {"t": "Look at the battery clamps", "d": "A clamp that has come off or sits loose on its post explains a totally dead car. Look only; do not refit it with bare hands or tools.", "part": "battery_12v", "motion": "look"},
+        {"t": "Keep clear of orange cables", "d": "The drive battery cannot be boosted and its orange cables must never be touched. Only the 12V battery is involved here.", "part": "hv_cables", "motion": "look", "scope": ["HYBRID", "PHEV", "EV"]},
+        {"t": "Call roadside assistance", "d": "Report: no dash lights, no sounds. Mention anything you saw at the battery.", "part": "battery_12v", "motion": "look"}
+      ]},
+    "ev_no_ready": {"title": "Dash on, but no READY", "tier": "MECHANIC_ONLY", "partId": "hv_cables", "scope": ["EV"], "verdict": "Mechanic only. If the basics below do not bring up READY, the high-voltage system is refusing to connect and must be diagnosed by a trained technician.", "stopIf": "Any warning mentions the battery, power system or electrical fault.",
+      "steps": [
+        {"t": "Unplug the charge connector", "d": "The car will not go to READY while a charge connector is latched in. Unlock the car, release and remove it, and close the port door.", "part": "charge_port", "motion": "pull"},
+        {"t": "Brake down, then press Start", "d": "Hold the brake pedal firmly, press the power button once and wait five seconds for the READY indicator.", "part": "brake_pedal", "motion": "press"},
+        {"t": "Stop there and call", "d": "No READY after two tries means stop. Do not open the hood to investigate. Ask for a flatbed tow and quote any message on the screen.", "part": "hv_cables", "motion": "look"}
+      ]},
+    "battery_look": {"title": "Look at the 12V battery", "tier": "TEMP_GET_HOME", "partId": "battery_12v", "verdict": "Caution. A visual check only: no tools, no touching the posts.", "driveLimit": "If the clamps look loose or crusted, drive only as far as a shop.", "stopIf": "The case is swollen, cracked or wet, or you smell rotten eggs.",
+      "steps": [
+        {"t": "Engine off, hood open", "d": "Switch off, pull the footwell lever on the {driverSide} side and release the front safety catch.", "part": "hood_latch", "motion": "pull"},
+        {"t": "Find the 12V battery", "d": "A rectangular box with two cable clamps, usually to one side of the bay. On some hybrids it is in the trunk instead.", "part": "battery_12v", "motion": "look"},
+        {"t": "Check clamps and case", "d": "Clamps should sit square and tight on the posts with no white, blue or green crust. The case should be flat-sided and dry.", "part": "battery_12v", "motion": "look"}
+      ]},
+    "oil_look": {"title": "Check engine oil level", "tier": "TEMP_GET_HOME", "partId": "oil_dipstick", "scope": ["GAS", "HYBRID", "PHEV"], "verdict": "Caution. A level check only, on a cooled engine. If the red oil light was on, skip this and call for a tow.", "driveLimit": "Level below the lower mark: drive only to the nearest shop or parts store, gently.", "stopIf": "The red oil-pressure light is on, or the dipstick comes out dry.",
+      "steps": [
+        {"t": "Park level, engine off, wait", "d": "Park on flat ground, switch off and wait about three minutes for the oil to drain down. Parts of the engine stay hot.", "part": "engine", "motion": "look"},
+        {"t": "Open the hood", "d": "Pull the footwell lever on the {driverSide} side, then release the front safety catch.", "part": "hood_latch", "motion": "pull"},
+        {"t": "Pull, wipe, dip, read", "d": "Pull the yellow or orange loop, wipe the stick clean, push it fully back in, then pull again. The oil film should sit between the two marks.", "part": "oil_dipstick", "motion": "pull"},
+        {"t": "Seat the dipstick", "d": "Push it all the way home. Low oil is a reason to visit a shop soon; adding the wrong oil at the roadside is not required.", "part": "oil_dipstick", "motion": "press"}
+      ]},
+    "fusebox_look": {"title": "Look inside the under-hood fuse box", "tier": "TEMP_GET_HOME", "partId": "engine_fuse", "verdict": "Caution. Looking is fine. Only accessory, wiper and headlight fuses may ever be swapped, once, with the exact same amps.", "driveLimit": "No limit from looking. Refit the lid until it clicks before driving.", "stopIf": "You see melted plastic, scorched terminals or water inside the box.",
+      "steps": [
+        {"t": "Ignition off, hood open", "d": "Switch off and remove the key or fob. Pull the footwell lever on the {driverSide} side and release the front safety catch.", "part": "hood_latch", "motion": "pull"},
+        {"t": "Lift the lid", "d": "Find the black box beside the 12V battery, squeeze the tabs and lift the lid off. The circuit diagram is moulded or printed inside.", "part": "engine_fuse", "motion": "pull"},
+        {"t": "Read, do not pull", "d": "Compare the diagram with the tray. Large square fuses and relays are never roadside items. Tap any fuse in the tray on the right to see what a blown one looks like.", "part": "engine_fuse", "motion": "look", "fuse": true}
+      ]},
+    "coolant_look": {"title": "Read the coolant level", "tier": "MECHANIC_ONLY", "partId": "coolant_reservoir", "verdict": "Mechanic only, cool visual check. You may read the level through the plastic. Never open the radiator cap or reservoir on a hot engine.", "stopIf": "The engine is hot, the level is below MIN, or you see coolant on the ground.",
+      "steps": [
+        {"t": "Wait until it is cool", "d": "Leave the car switched off for at least 30 minutes. The upper hose and the hood should be comfortable to touch from outside.", "part": "coolant_reservoir", "motion": "look"},
+        {"t": "Open the hood", "d": "Pull the footwell lever on the {driverSide} side, then release the front safety catch.", "part": "hood_latch", "motion": "pull"},
+        {"t": "Read MIN and MAX", "d": "Find the translucent tank with MIN and MAX lines. The coloured fluid should sit between them. Leave every cap closed.", "part": "coolant_reservoir", "motion": "look"},
+        {"t": "Do not open the radiator cap", "d": "The metal cap on the radiator holds scalding, pressurised coolant. Opening it is never a roadside job.", "part": "radiator_cap", "motion": "look", "scope": ["GAS", "HYBRID", "PHEV"]}
+      ]},
+    "brake_fluid_look": {"title": "Read the brake fluid level", "tier": "MECHANIC_ONLY", "partId": "brake_fluid", "verdict": "Mechanic only, visual check. Read the level through the tank; do not open it or top it up.", "stopIf": "The level is at or below MIN, or the pedal feels soft or sinks.",
+      "steps": [
+        {"t": "Open the hood", "d": "Pull the footwell lever on the {driverSide} side, then release the front safety catch.", "part": "hood_latch", "motion": "pull"},
+        {"t": "Find the small tank at the back", "d": "The brake fluid reservoir sits high at the rear of the bay on the {driverSide} side, in front of the driver.", "part": "brake_fluid", "motion": "look"},
+        {"t": "Read the level through the plastic", "d": "Fluid should be between MIN and MAX. Low fluid means worn pads or a leak. Either way, a mechanic needs to see it before you drive far.", "part": "brake_fluid", "motion": "look"}
+      ]},
+    "hv_identify": {"title": "Identify high-voltage parts", "tier": "MECHANIC_ONLY", "partId": "hv_cables", "scope": ["HYBRID", "PHEV", "EV"], "verdict": "Mechanic only. This is a look-from-a-distance tour so you know what must never be touched.", "stopIf": "Any orange cable is damaged, crushed or exposed. Step away and call for help.",
+      "steps": [
+        {"t": "Switch off and open the hood", "d": "Power the car fully off and keep the fob at least a few metres away. Pull the footwell lever on the {driverSide} side, then the front catch.", "part": "hood_latch", "motion": "pull"},
+        {"t": "Spot the orange cables", "d": "Thick bright-orange cables and the finned metal box they plug into (the inverter) carry hundreds of volts. Look only. Keep hands, tools and jump leads away.", "part": "hv_cables", "motion": "look"},
+        {"t": "Know where the pack is", "d": "The drive battery is sealed under the floor or behind the rear seat. Nothing on it is serviceable outside a trained workshop.", "part": "hv_battery", "motion": "look"}
+      ]},
+    "overheat": {"title": "Overheating", "tier": "MECHANIC_ONLY", "partId": "coolant_reservoir", "verdict": "Stop. Do not keep driving an overheating car, and never open a hot radiator cap.", "stopIf": "Always. Driving on can warp the engine within minutes.",
+      "steps": [
+        {"t": "Pull over and switch off the A/C", "d": "Hazard lights on. Get well off the road. If you see steam or spray, switch the engine off straight away.", "part": "start_button", "motion": "touch"},
+        {"t": "Keep back and wait", "d": "Do not open the hood while steam is escaping. Wait until it stops completely, then at least another 30 minutes.", "part": "coolant_reservoir", "motion": "look"},
+        {"t": "Never open the radiator cap", "d": "Hot coolant is under pressure and will spray. The cap stays shut, even when the gauge has dropped.", "part": "radiator_cap", "motion": "look", "scope": ["GAS", "HYBRID", "PHEV"]},
+        {"t": "Cool visual check only", "d": "Once cool, you may read the reservoir level through the plastic and look for puddles underneath. Report what you see.", "part": "coolant_reservoir", "motion": "look"},
+        {"t": "Call for a tow", "d": "Tell them the car overheated. Do not restart to 'see if it is OK'.", "part": "coolant_reservoir", "motion": "look"}
+      ]},
+    "oil_pressure": {"title": "Red oil pressure light", "tier": "MECHANIC_ONLY", "partId": "engine", "scope": ["GAS", "HYBRID", "PHEV"], "verdict": "Stop. A red oil light means the engine is running without lubrication. Do not restart it.", "stopIf": "Always. Restarting to move a few metres can finish the engine.",
+      "steps": [
+        {"t": "Stop the engine now", "d": "Hazard lights on, coast to a safe place and switch off immediately.", "part": "start_button", "motion": "touch"},
+        {"t": "Do not restart", "d": "Even if the light goes out, leave the engine off. Topping up oil does not make it safe to drive.", "part": "engine", "motion": "look"},
+        {"t": "Optional cool visual", "d": "After several minutes you may read the dipstick and look under the car for fresh oil. Note what you find.", "part": "oil_dipstick", "motion": "look"},
+        {"t": "Call for a tow", "d": "Say: red oil pressure light, engine switched off. Ask for a flatbed or wheel-lift tow.", "part": "engine", "motion": "look"}
+      ]},
+    "brake_warning": {"title": "Red brake warning", "tier": "MECHANIC_ONLY", "partId": "brake_fluid", "verdict": "Stop. Unless the light goes out when the parking brake is fully released, the car is not safe to drive.", "stopIf": "The light stays on, the pedal feels soft, or stopping distances feel longer.",
+      "steps": [
+        {"t": "Release the parking brake fully", "d": "Push the lever or pedal all the way off, or press the electric parking brake switch with your foot on the brake. Light out? You are done.", "part": "brake_pedal", "motion": "press"},
+        {"t": "Stop somewhere safe", "d": "If the light stays on, slow down early using gentle pedal pressure and park well off the road.", "part": "brake_pedal", "motion": "press"},
+        {"t": "Read the brake fluid level", "d": "With the hood open, read the small tank on the {driverSide} side through the plastic. Do not open or top up.", "part": "brake_fluid", "motion": "look"},
+        {"t": "Call for a tow", "d": "Do not drive on a red brake warning. Report the fluid level and how the pedal feels.", "part": "brake_fluid", "motion": "look"}
+      ]},
+    "cel_blinking": {"title": "Blinking check-engine light", "tier": "MECHANIC_ONLY", "partId": "engine", "scope": ["GAS", "HYBRID", "PHEV"], "verdict": "Stop. A blinking check-engine light is an active misfire that overheats the catalytic converter and can start a fire.", "stopIf": "Always. Do not drive on to the next exit under load.",
+      "steps": [
+        {"t": "Ease off immediately", "d": "Lift off the accelerator, hazard lights on, and move to a safe place at low load.", "part": "engine", "motion": "look"},
+        {"t": "Switch off", "d": "Park, switch the engine off and let it sit. Do not park over dry grass: the exhaust may be extremely hot.", "part": "start_button", "motion": "touch"},
+        {"t": "Call for a tow", "d": "Say: check-engine light flashing, engine misfiring. Tightening the fuel cap does not fix a blinking light.", "part": "engine", "motion": "look"}
+      ]},
+    "charging": {"title": "Charging system warning", "tier": "MECHANIC_ONLY", "partId": "battery_12v", "verdict": "Stop. The car is running on a draining 12V battery and will shut down without warning, taking power steering and lights with it.", "stopIf": "Always treat as stop-now if lights are dimming or gauges are dropping out.",
+      "steps": [
+        {"t": "Shed electrical load", "d": "Switch off A/C, heated seats, rear defogger and audio. Keep headlights on only if it is dark.", "part": "start_button", "motion": "touch"},
+        {"t": "Get off the road", "d": "Head for the first safe place to stop, not your destination. Do not switch off until you are parked: it may not restart.", "part": "battery_12v", "motion": "look"},
+        {"t": "Look, do not touch", "d": "With the engine off you may look for a loose battery clamp or a snapped belt at the front of the engine. Do not reach in.", "part": "battery_12v", "motion": "look"},
+        {"t": "Call for help", "d": "Say: red battery light, electrics fading. A boost alone will not fix a charging fault.", "part": "battery_12v", "motion": "look"}
+      ]},
+    "knocking": {"title": "Loud knocking or a bang", "tier": "MECHANIC_ONLY", "partId": "engine", "verdict": "Stop. Heavy mechanical knocking means parts are failing. Every extra second of running adds damage.", "stopIf": "Always.",
+      "steps": [
+        {"t": "Switch off straight away", "d": "Hazard lights on, coast to safety and switch off. Do not rev it to hear the noise again.", "part": "start_button", "motion": "touch"},
+        {"t": "Look underneath from a distance", "d": "Check for fluid pouring out or parts hanging down. Do not crawl under the car at the roadside.", "part": "engine", "motion": "look", "scope": ["GAS", "HYBRID", "PHEV"]},
+        {"t": "Call for a tow", "d": "Describe the sound (knock, grind, bang) and when it happened. Do not restart.", "part": "engine", "motion": "look", "scope": ["GAS", "HYBRID", "PHEV"]},
+        {"t": "Call for a flatbed tow", "d": "Describe the sound and when it happened. Do not power the car back on. Electric drive units must be towed with all wheels off the ground.", "part": "hv_cables", "motion": "look", "scope": ["EV"]}
+      ]},
+    "smoke": {"title": "Smoke or a burning smell", "tier": "MECHANIC_ONLY", "partId": "engine", "verdict": "Stop and get out. Treat any smoke or burning smell as a possible fire.", "stopIf": "Always. Call emergency services if you see flames or thick smoke.",
+      "steps": [
+        {"t": "Stop and switch off", "d": "Hazard lights on, pull well off the road, shift to Park and switch off.", "part": "start_button", "motion": "touch"},
+        {"t": "Everyone out and away", "d": "Get all passengers out on the side away from traffic and move at least 30 metres (100 feet) upwind.", "part": "shifter", "motion": "look"},
+        {"t": "Do not open the hood", "d": "Opening it feeds a fire with air. If you see flames, call emergency services. Do not go back for belongings.", "part": "hood_catch", "motion": "look"},
+        {"t": "Tell responders it is electrified", "d": "Say clearly that this is a hybrid or electric Honda with a high-voltage battery. Battery fires can re-ignite.", "part": "hv_battery", "motion": "look", "scope": ["HYBRID", "PHEV", "EV"]},
+        {"t": "Arrange a tow", "d": "Even if the smell fades, do not drive. Report where the smoke came from: hood, dash or a wheel.", "part": "hood_catch", "motion": "look"}
+      ]},
+    "hv_warning": {"title": "Hybrid / EV power-system warning", "tier": "MECHANIC_ONLY", "partId": "hv_cables", "scope": ["HYBRID", "PHEV", "EV"], "verdict": "Stop. High-voltage faults are never a roadside fix. Do not open covers or touch orange cables.", "stopIf": "Always.",
+      "steps": [
+        {"t": "Stop and power off", "d": "Hazard lights on, park safely, shift to P and switch the car fully off.", "part": "start_button", "motion": "touch"},
+        {"t": "Hands off anything orange", "d": "Do not open the hood to investigate. Orange cables, the inverter and the battery case stay untouched.", "part": "hv_cables", "motion": "look"},
+        {"t": "Call for a flatbed tow", "d": "Quote the exact message on the dash. Ask for a flatbed, and tell the operator the car is a hybrid or EV.", "part": "hv_battery", "motion": "look"}
+      ]},
+    "ev_depleted": {"title": "Drive battery depleted", "tier": "MECHANIC_ONLY", "partId": "hv_battery", "scope": ["EV"], "verdict": "Stop. A flat drive battery cannot be boosted like a 12V battery. The car needs a flatbed to a charger.", "stopIf": "Always. Do not let anyone tow it with the driven wheels on the ground.",
+      "steps": [
+        {"t": "Make the car safe", "d": "Hazard lights on. Shift to P and set the parking brake while 12V power remains.", "part": "shifter", "motion": "press"},
+        {"t": "Call for a flatbed", "d": "Ask to be taken to the nearest working fast charger. Tell them it is a battery-electric vehicle.", "part": "hv_battery", "motion": "look"},
+        {"t": "Locate the charge port", "d": "While you wait, note where the charge port is so charging can start as soon as you arrive.", "part": "charge_port", "motion": "look"}
+      ]},
+    "fuel_empty": {"title": "Out of fuel", "tier": "TEMP_GET_HOME", "partId": "gas_cap", "scope": ["GAS", "HYBRID", "PHEV"], "verdict": "Caution. Adding the correct fuel is safe. If it still will not start afterwards, stop cranking and call for help.", "driveLimit": "Drive directly to a fuel station and fill up.", "stopIf": "It stalled with warning lights on, or you smell fuel around the car.",
+      "steps": [
+        {"t": "Confirm it is fuel", "d": "Gauge on E, low-fuel light on, and no red warning lights before the stall. Otherwise go back and pick the matching symptom.", "part": "gas_cap", "motion": "look"},
+        {"t": "Add fuel", "d": "Add at least 5 litres (1.5 gallons) of the fuel printed inside the fuel door. Capless fillers need the funnel stored with the tool kit.", "part": "gas_cap", "motion": "pour"},
+        {"t": "Prime, then start", "d": "Switch the ignition ON for five seconds, OFF, then ON again before cranking. Crank for no more than ten seconds at a time.", "part": "start_button", "motion": "touch"}
+      ]},
+    "flat_tire": {"title": "Flat or damaged tire", "tier": "TEMP_GET_HOME", "partId": "tires", "verdict": "Caution. Do not drive on a flat. A compact spare or sealant kit is a short, slow, temporary fix.", "driveLimit": "On a compact spare or sealant: under 50 mph (80 km/h), directly to a tire shop. Do not drive at night on an unlit shoulder to change a wheel; call for help instead.", "stopIf": "The sidewall is torn, the wheel is bent, or you are on a narrow shoulder next to fast traffic.",
+      "steps": [
+        {"t": "Stop on firm, level ground", "d": "Hazard lights on. Get as far from traffic as you can, even if it means rolling slowly on the flat for a short distance.", "part": "tires", "motion": "look"},
+        {"t": "Look at the damage", "d": "A nail in the tread can often be sealed. A cut or bulge in the sidewall cannot: that tire is finished.", "part": "tires", "motion": "look"},
+        {"t": "Decide: spare, kit or tow", "d": "If you are not completely sure how to use the jack, or traffic is close, call roadside assistance. That is the safe choice, not the lazy one.", "part": "tires", "motion": "look"}
+      ]},
+    "tpms": {"title": "Low tire pressure light", "tier": "TEMP_GET_HOME", "partId": "tires", "verdict": "Caution. If no tire is visibly flat, you can drive slowly to an air pump.", "driveLimit": "Keep under 50 mph (80 km/h) and avoid highways until the pressures are set.", "stopIf": "A tire looks flat, the steering pulls, or you hear thumping.",
+      "steps": [
+        {"t": "Walk around the car", "d": "Compare all four tires. A tire that bulges at the bottom much more than the others is the low one.", "part": "tires", "motion": "look"},
+        {"t": "Find the pressure label", "d": "The correct pressures are on the sticker in the driver's door jamb, not on the tire sidewall.", "part": "tires", "motion": "look"},
+        {"t": "Inflate, then recalibrate", "d": "Set all four at the nearest pump. On many Hondas you then start TPMS calibration from the settings menu; the light clears after some driving.", "part": "tires", "motion": "look"}
+      ]},
+    "drive_gently": {"title": "Drive gently to a shop", "tier": "TEMP_GET_HOME", "partId": "tires", "verdict": "Caution. The car still stops and steers, but a safety aid is offline. Drive as if the road were icy.", "driveLimit": "Do not drive in rain or heavy traffic. Leave double the usual gap and corner slowly.", "stopIf": "The red BRAKE light joins it, or the pedal feels different.",
+      "steps": [
+        {"t": "Restart once", "d": "Park safely, switch off, wait 30 seconds and restart. A light that stays off was likely a momentary sensor glitch; still mention it at your next service.", "part": "start_button", "motion": "touch"},
+        {"t": "Look at the tires", "d": "A badly under-inflated or mismatched tire can trigger ABS and stability warnings.", "part": "tires", "motion": "look"},
+        {"t": "Go straight to a shop", "d": "Brake early and gently. Without the system, wheels can lock or slide in an emergency stop.", "part": "brake_pedal", "motion": "press"}
+      ]},
+    "stop_and_call": {"title": "Stop and call for help", "tier": "MECHANIC_ONLY", "partId": "shifter", "verdict": "Stop. This fault can make the car hard to control or cause expensive damage. There is no roadside fix.", "stopIf": "Always.",
+      "steps": [
+        {"t": "Stop somewhere safe", "d": "Hazard lights on. Slow down gradually and park well off the road.", "part": "shifter", "motion": "look"},
+        {"t": "Restart once", "d": "Switch off, wait 30 seconds, restart. If the warning comes back, leave the car switched off.", "part": "start_button", "motion": "touch"},
+        {"t": "Call for a tow", "d": "Quote the exact light or message and what the car was doing when it appeared.", "part": "shifter", "motion": "look"}
+      ]},
+    "book_mechanic": {"title": "Book a mechanic", "tier": "MECHANIC_ONLY", "partId": "cabin_fuse", "verdict": "Mechanic only. Airbag circuits can fire if disturbed, so no fuses, connectors or seats are touched at the roadside.", "stopIf": "You are tempted to pull the SRS fuse to clear the light. Don't.",
+      "steps": [
+        {"t": "Leave the SRS fuse alone", "d": "Do not pull or swap any airbag-related fuse and do not unplug yellow connectors under the seats.", "part": "cabin_fuse", "motion": "look"},
+        {"t": "Check under the front seats", "d": "Look, without touching, for a bottle or bag jammed against the wiring under the seat. Mention it to the mechanic.", "part": "cabin_fuse", "motion": "look"},
+        {"t": "Book a diagnostic", "d": "Everyone must wear seat belts. Book the earliest appointment; airbags may not deploy until it is fixed.", "part": "cabin_fuse", "motion": "look"}
+      ]},
+    "service_visit": {"title": "Scheduled service due", "tier": "TEMP_GET_HOME", "partId": "engine", "verdict": "Caution. This is a service reminder, not a breakdown. It is fine to drive, but book the work soon.", "driveLimit": "Fine for normal driving. Book the service before oil life reaches 0%.", "stopIf": "A red warning light appears alongside the wrench.",
+      "steps": [
+        {"t": "Note the full code", "d": "Write down the letter and every number shown beside the wrench, plus the oil-life percentage.", "part": "start_button", "motion": "look"},
+        {"t": "See where the work happens", "d": "The highlighted area on the car is what the shop will service for this item. Nothing here needs doing at the roadside.", "part": "engine", "motion": "look"},
+        {"t": "Book the service", "d": "Give the shop the exact code. They reset the Maintenance Minder once the work is done.", "part": "engine", "motion": "look"}
+      ]}
+  }
+}
